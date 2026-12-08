@@ -4,7 +4,6 @@ This repository accompanies the manuscript:
 
 > **Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein–Cyclic Peptide Complex Modeling**  
 > Kunying Niu, Rui Zhan, You Xu, and Jing Huang\*  
-> \*Corresponding author: Jing Huang (`huangjing@westlake.edu.cn`)
 
 ---
 
