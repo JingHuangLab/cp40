@@ -9,7 +9,7 @@ This repository accompanies the manuscript:
 
 ## Overview
 
-In this work, we introduce *cp40*, a post-cutoff benchmark dataset of **40** experimentally resolved protein–cyclic peptide complex structures spanning diverse cyclization chemistries, and systematically evaluate five training-free AF3 modeling strategies (**Naive**, **SMILES**, **Cyclic Offset**, **Cyclic Template**, and **Cyclic Bond**).
+In this work, we introduce *cp40*, a post-cutoff benchmark dataset of **40** experimentally resolved protein–cyclic peptide complex structures spanning diverse cyclization chemistries, and systematically evaluate five training-free AF3 modeling strategies (*Naive*, *SMILES*, *Cyclic Offset*, *Cyclic Template*, and *Cyclic Bond*).
 
 This repository provides:
 1. The cleaned, processed experimental benchmark structures (`cp40/`).
