@@ -1,0 +1,91 @@
+{
+  "dialect": "alphafold3",
+  "version": 4,
+  "name": "9GFI",
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "LTPEVGELIEKVRKAHQETFPALCQLGKYTTNNSSEQRVSLDIDLWDKFSELSTKCIIKTVEFAKQLPGFTTLTIADQITLLKAACLDILILRICTRYTPEQDTMTFSDGLTLNRTQMHNAGFGPLTDLVFAFANQLLPLEMDDAETGLLSAICLICGDRQDLEQPDRVDMLQEPLLEALKVYVRKRRPSRPHMFPKMLMKITDLRSISAKGAERVITLKMEIPGSMPPLIQEMLE",
+        "modifications": []
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "HKILLRLX",
+        "modifications": [
+          {
+            "ptmType": "NLE",
+            "ptmPosition": 5
+          },
+          {
+            "ptmType": "LEU-WO-OXT",
+            "ptmPosition": 8
+          }
+        ],
+        "unpairedMsa": ">query\nHKILLRLX\n",
+        "pairedMsa": ">query\nHKILLRLX\n",
+        "templates": []
+      }
+    },
+    {
+      "ligand": {
+        "id": "C",
+        "ccdCodes": [
+          "HRG-WO-OXT"
+        ]
+      }
+    },
+    {
+      "ligand": {
+        "id": "D",
+        "ccdCodes": [
+          "A1IM7"
+        ]
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "bondedAtomPairs": [
+    [
+      [
+        "C",
+        1,
+        "N"
+      ],
+      [
+        "B",
+        8,
+        "C"
+      ]
+    ],
+    [
+      [
+        "C",
+        1,
+        "C"
+      ],
+      [
+        "D",
+        1,
+        "N"
+      ]
+    ],
+    [
+      [
+        "C",
+        1,
+        "NH2"
+      ],
+      [
+        "B",
+        5,
+        "CE"
+      ]
+    ]
+  ],
+  "userCCDPath": "combined_ccd.cif"
+}

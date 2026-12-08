@@ -1,0 +1,603 @@
+data_MVA-WO-OXT
+#
+_chem_comp.id MVA-WO-OXT
+_chem_comp.name N-METHYLVALINE
+_chem_comp.type 'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C6 H13 N O'
+_chem_comp.mon_nstd_parent_comp_id VAL
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 131.173
+_chem_comp.one_letter_code V
+_chem_comp.three_letter_code MVA
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag Y
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+MVA N N N 0 1 N N N Y Y N 2.302 33.720 20.379 -0.221 -1.592 -0.317 N MVA 1
+MVA CN CN C 0 1 N N N N N N 2.140 32.333 19.874 -1.035 -2.384 0.616 CN MVA 2
+MVA CA CA C 0 1 N N S Y N N 3.419 34.046 21.268 0.072 -0.264 0.237 CA MVA 3
+MVA CB CB C 0 1 N N N N N N 3.436 33.107 22.557 1.362 0.275 -0.385 CB MVA 4
+MVA CG1 CG1 C 0 1 N N N N N N 4.442 33.606 23.582 1.667 1.659 0.192 CG1 MVA 5
+MVA CG2 CG2 C 0 1 N N N N N N 2.092 33.174 23.311 2.517 -0.676 -0.068 CG2 MVA 6
+MVA C C C 0 1 N N N Y N Y 4.699 33.893 20.424 -1.066 0.673 -0.075 C MVA 7
+MVA O O O 0 1 N N N Y N Y 5.302 32.805 20.434 -1.754 0.484 -1.050 O MVA 8
+MVA H HN H 0 1 N Y N Y Y N 2.411 34.299 19.571 0.629 -2.079 -0.558 H MVA 10
+MVA HN1 HN1 H 0 1 N N N N N N 1.253 32.280 19.226 -0.463 -2.576 1.524 HN1 MVA 11
+MVA HN2 HN2 H 0 1 N N N N N N 3.032 32.046 19.298 -1.941 -1.832 0.866 HN2 MVA 12
+MVA HN3 HN3 H 0 1 N N N N N N 2.015 31.646 20.724 -1.304 -3.331 0.149 HN3 MVA 13
+MVA HA HA H 0 1 N N N Y N N 3.331 35.071 21.658 0.194 -0.340 1.318 HA MVA 14
+MVA HB HB H 0 1 N N N N N N 3.667 32.098 22.184 1.240 0.351 -1.465 HB MVA 15
+MVA HG11 HG11 H 0 0 N N N N N N 4.433 32.942 24.459 2.586 2.042 -0.251 HG11 MVA 16
+MVA HG12 HG12 H 0 0 N N N N N N 5.448 33.611 23.136 0.844 2.336 -0.034 HG12 MVA 17
+MVA HG13 HG13 H 0 0 N N N N N N 4.173 34.626 23.893 1.789 1.583 1.273 HG13 MVA 18
+MVA HG21 HG21 H 0 0 N N N N N N 2.133 32.518 24.193 2.300 -1.662 -0.479 HG21 MVA 19
+MVA HG22 HG22 H 0 0 N N N N N N 1.903 34.209 23.632 3.436 -0.293 -0.511 HG22 MVA 20
+MVA HG23 HG23 H 0 0 N N N N N N 1.281 32.843 22.645 2.639 -0.752 1.013 HG23 MVA 21
+MVA HXT HXT H 0 1 N Y N Y N Y 0.789 -0.094 -0.520 -2.056 2.291 0.488 HXT MVA 22
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+MVA N CN SING N N 1
+MVA N CA SING N N 2
+MVA N H SING N N 3
+MVA CN HN1 SING N N 4
+MVA CN HN2 SING N N 5
+MVA CN HN3 SING N N 6
+MVA CA CB SING N N 7
+MVA CA C SING N N 8
+MVA CA HA SING N N 9
+MVA CB CG1 SING N N 10
+MVA CB CG2 SING N N 11
+MVA CB HB SING N N 12
+MVA CG1 HG11 SING N N 13
+MVA CG1 HG12 SING N N 14
+MVA CG1 HG13 SING N N 15
+MVA CG2 HG21 SING N N 16
+MVA CG2 HG22 SING N N 17
+MVA CG2 HG23 SING N N 18
+MVA C O DOUB N N 19
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+MVA SMILES ACDLabs 12.01 'O=C(O)C(NC)C(C)C'
+MVA SMILES_CANONICAL CACTVS 3.370 'CN[C@@H](C(C)C)C(O)=O'
+MVA SMILES CACTVS 3.370 'CN[CH](C(C)C)C(O)=O'
+MVA SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.0 'CC(C)[C@@H](C(=O)O)NC'
+MVA SMILES 'OpenEye OEToolkits' 1.7.0 'CC(C)C(C(=O)O)NC'
+MVA InChI InChI 1.03 'InChI=1S/C6H13NO2/c1-4(2)5(7-3)6(8)9/h4-5,7H,1-3H3,(H,8,9)/t5-/m0/s1'
+MVA InChIKey InChI 1.03 AKCRVYNORCOYQT-YFKPBYRVSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+MVA 'SYSTEMATIC NAME' ACDLabs 12.01 N-methyl-L-valine
+MVA 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.7.0 '(2S)-3-methyl-2-(methylamino)butanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+MVA 'Create component' 1999-07-08 RCSB
+MVA 'Modify leaving atom flag' 2011-02-07 RCSB
+MVA 'Modify descriptor' 2011-06-04 RCSB
+MVA 'Modify backbone' 2023-11-03 PDBE
+MVA 'Modify PCM' 2024-09-27 PDBE
+#
+_pdbx_chem_comp_pcm.pcm_id 1
+_pdbx_chem_comp_pcm.comp_id MVA
+_pdbx_chem_comp_pcm.modified_residue_id VAL
+_pdbx_chem_comp_pcm.type Methylation
+_pdbx_chem_comp_pcm.category 'Named protein modification'
+_pdbx_chem_comp_pcm.position 'Amino-acid backbone'
+_pdbx_chem_comp_pcm.polypeptide_position 'Any position'
+_pdbx_chem_comp_pcm.comp_id_linking_atom ?
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom ?
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession PTM-0726
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession ?
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+MVA N N 4.299 0.750 1
+MVA CN C 3.000 1.500 2
+MVA CA C 5.598 0.000 3
+MVA CB C 5.598 -1.500 4
+MVA CG1 C 6.897 -2.250 5
+MVA CG2 C 4.299 -2.250 6
+MVA C C 6.897 0.750 7
+MVA O O 8.196 0.000 8
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+MVA N CN SINGLE NONE 1
+MVA CA N SINGLE BEGINDASH 2
+MVA CA CB SINGLE NONE 3
+MVA CA C SINGLE NONE 4
+MVA CB CG1 SINGLE NONE 5
+MVA CB CG2 SINGLE NONE 6
+MVA C O DOUBLE NONE 7
+#
+_pdbe_chem_comp_substructure.comp_id MVA
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+MVA O F1 1
+MVA C F1 1
+MVA CA F1 1
+MVA N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id MVA
+_pdbe_chem_comp_rdkit_properties.exactmw 131.095
+_pdbe_chem_comp_rdkit_properties.amw 131.175
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 2
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 6
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 9
+_pdbe_chem_comp_rdkit_properties.NumAtoms 22
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.833
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 73.479
+_pdbe_chem_comp_rdkit_properties.tpsa 49.330
+_pdbe_chem_comp_rdkit_properties.CrippenClogP 0.315
+_pdbe_chem_comp_rdkit_properties.CrippenMR 35.321
+_pdbe_chem_comp_rdkit_properties.chi0v 4.264
+_pdbe_chem_comp_rdkit_properties.chi1v 1.855
+_pdbe_chem_comp_rdkit_properties.chi2v 0.542
+_pdbe_chem_comp_rdkit_properties.chi3v 0.542
+_pdbe_chem_comp_rdkit_properties.chi4v 0.204
+_pdbe_chem_comp_rdkit_properties.chi0n 17.264
+_pdbe_chem_comp_rdkit_properties.chi1n 8.211
+_pdbe_chem_comp_rdkit_properties.chi2n 0.542
+_pdbe_chem_comp_rdkit_properties.chi3n 0.542
+_pdbe_chem_comp_rdkit_properties.chi4n 0.204
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 1.115
+_pdbe_chem_comp_rdkit_properties.kappa2 3.455
+_pdbe_chem_comp_rdkit_properties.kappa3 2.464
+_pdbe_chem_comp_rdkit_properties.Phi 0.428
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+MVA UniChem ChEBI 44212
+MVA UniChem ZINC ZINC000000403087
+MVA UniChem fdasrs 8JVQ5G9K5V
+MVA UniChem HMDB HMDB0061716
+MVA UniChem Nikkaji J441.119F
+MVA UniChem MetaboLights MTBLC44212
+MVA UniChem ChemicalBook CB3758414
+MVA UniChem ChemicalBook CB9229080
+MVA UniChem eMolecules 31266207
+MVA UniChem SureChEMBL SCHEMBL43661
+MVA UniChem 'PubChem TPHARMA' 16153874
+MVA UniChem PubChem 444080
+MVA UniChem PubChem 6951141
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+MVA N 1.483 -0.659 0.038 ETKDGv3 1
+MVA CN 2.737 -0.132 -0.512 ETKDGv3 2
+MVA CA 0.313 0.093 -0.460 ETKDGv3 3
+MVA CB -1.001 -0.698 -0.190 ETKDGv3 4
+MVA CG1 -2.219 -0.020 -0.834 ETKDGv3 5
+MVA CG2 -1.256 -0.948 1.305 ETKDGv3 6
+MVA C 0.271 1.467 0.165 ETKDGv3 7
+MVA O -0.092 2.459 -0.522 ETKDGv3 8
+MVA H 1.411 -1.650 -0.290 ETKDGv3 10
+MVA HN1 2.898 0.919 -0.189 ETKDGv3 11
+MVA HN2 2.739 -0.187 -1.623 ETKDGv3 12
+MVA HN3 3.587 -0.736 -0.131 ETKDGv3 13
+MVA HA 0.401 0.211 -1.566 ETKDGv3 14
+MVA HB -0.900 -1.694 -0.677 ETKDGv3 15
+MVA HG11 -2.039 0.148 -1.917 ETKDGv3 16
+MVA HG12 -3.115 -0.669 -0.731 ETKDGv3 17
+MVA HG13 -2.435 0.955 -0.349 ETKDGv3 18
+MVA HG21 -0.379 -1.440 1.775 ETKDGv3 19
+MVA HG22 -1.466 0.003 1.838 ETKDGv3 20
+MVA HG23 -2.132 -1.618 1.432 ETKDGv3 21
+MVA HXT 0.579 2.556 1.934 ETKDGv3 22
+#
+
+data_7TK-WO-O1
+#
+_chem_comp.id 7TK-WO-O1
+_chem_comp.name '(3S)-3-azanyl-4-oxidanylidene-4-pyrrolidin-1-yl-butanoic acid'
+_chem_comp.type 'L-peptide linking'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C8 H14 N2 O2'
+_chem_comp.mon_nstd_parent_comp_id ASP
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 2021-10-25
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 186.208
+_chem_comp.one_letter_code D
+_chem_comp.three_letter_code 7TK
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code 7VO2
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site PDBJ
+_chem_comp.pdbx_pcm N
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+7TK N N1 N 0 1 N N N N N N 26.006 -25.255 3.443 1.588 1.916 -0.545 N 7TK 1
+7TK CA C1 C 0 1 N N S N N N 24.990 -25.711 2.500 0.775 0.704 -0.381 CA 7TK 2
+7TK C C2 C 0 1 N N N N N N 23.677 -25.920 3.267 -0.605 1.085 0.091 C 7TK 3
+7TK O O1 O 0 1 N N N N N N 23.229 -27.050 3.460 -0.790 2.164 0.614 O 7TK 4
+7TK CB C3 C 0 1 N N N N N N 25.482 -27.033 1.892 1.431 -0.215 0.652 CB 7TK 5
+7TK CG C4 C 0 1 N N N N N N 26.824 -26.976 1.181 2.759 -0.695 0.125 CG 7TK 6
+7TK OD1 O2 O 0 1 N N N N N N 27.849 -27.358 1.747 3.141 -0.339 -0.965 OD1 7TK 7
+7TK N5 N2 N 0 1 N N N N N N 23.038 -24.840 3.758 -1.633 0.228 -0.068 N5 7TK 8
+7TK C4 C5 C 0 1 N N N N N N 21.928 -24.962 4.722 -3.023 0.471 0.344 C4 7TK 9
+7TK C3 C6 C 0 1 N N N N N N 21.508 -23.523 4.977 -3.834 -0.792 -0.014 C3 7TK 10
+7TK C2 C7 C 0 1 N N N N N N 22.750 -22.736 4.709 -2.745 -1.894 -0.093 C2 7TK 11
+7TK C1 C8 C 0 1 N N N N N N 23.303 -23.417 3.476 -1.550 -1.106 -0.690 C1 7TK 12
+7TK H1 H1 H 0 1 N N N N N N 25.714 -24.393 3.857 1.672 2.416 0.327 H1 7TK 14
+7TK H2 H2 H 0 1 N N N N N N 26.130 -25.943 4.158 2.497 1.692 -0.922 H2 7TK 15
+7TK H4 H4 H 0 1 N N N N N N 24.839 -24.970 1.701 0.701 0.183 -1.336 H4 7TK 16
+7TK H5 H5 H 0 1 N N N N N N 24.729 -27.371 1.165 1.586 0.334 1.581 H5 7TK 17
+7TK H6 H6 H 0 1 N N N N N N 25.562 -27.769 2.705 0.784 -1.072 0.839 H6 7TK 18
+7TK H7 H7 H 0 1 N N N N N N 21.098 -25.542 4.292 -3.065 0.646 1.419 H7 7TK 19
+7TK H8 H8 H 0 1 N N N N N N 22.268 -25.442 5.652 -3.423 1.332 -0.190 H8 7TK 20
+7TK H9 H9 H 0 1 N N N N N N 21.177 -23.390 6.017 -4.558 -1.020 0.768 H9 7TK 21
+7TK H10 H10 H 0 1 N N N N N N 20.700 -23.224 4.294 -4.333 -0.670 -0.976 H10 7TK 22
+7TK H11 H11 H 0 1 N N N N N N 23.454 -22.804 5.551 -2.507 -2.279 0.899 H11 7TK 23
+7TK H12 H12 H 0 1 N N N N N N 22.517 -21.680 4.510 -3.052 -2.700 -0.759 H12 7TK 24
+7TK H13 H13 H 0 1 N N N N N N 24.381 -23.227 3.365 -1.649 -1.026 -1.773 H13 7TK 25
+7TK H14 H14 H 0 1 N N N N N N 22.777 -23.086 2.568 -0.609 -1.589 -0.429 H14 7TK 26
+7TK H15 H15 H 0 1 N N N N N N 27.752 -26.609 -0.438 4.361 -1.799 0.486 H15 7TK 27
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+7TK CG OD1 DOUB N N 1
+7TK CG CB SING N N 2
+7TK CB CA SING N N 3
+7TK CA C SING N N 4
+7TK CA N SING N N 5
+7TK C O DOUB N N 6
+7TK C N5 SING N N 7
+7TK C1 N5 SING N N 8
+7TK C1 C2 SING N N 9
+7TK N5 C4 SING N N 10
+7TK C2 C3 SING N N 11
+7TK C4 C3 SING N N 12
+7TK N H1 SING N N 14
+7TK N H2 SING N N 15
+7TK CA H4 SING N N 16
+7TK CB H5 SING N N 17
+7TK CB H6 SING N N 18
+7TK C4 H7 SING N N 19
+7TK C4 H8 SING N N 20
+7TK C3 H9 SING N N 21
+7TK C3 H10 SING N N 22
+7TK C2 H11 SING N N 23
+7TK C2 H12 SING N N 24
+7TK C1 H13 SING N N 25
+7TK C1 H14 SING N N 26
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+7TK InChI InChI 1.03 'InChI=1S/C8H14N2O3/c9-6(5-7(11)12)8(13)10-3-1-2-4-10/h6H,1-5,9H2,(H,11,12)/t6-/m0/s1'
+7TK InChIKey InChI 1.03 MGJPXVYXTDEHEJ-LURJTMIESA-N
+7TK SMILES_CANONICAL CACTVS 3.385 'N[C@@H](CC(O)=O)C(=O)N1CCCC1'
+7TK SMILES CACTVS 3.385 'N[CH](CC(O)=O)C(=O)N1CCCC1'
+7TK SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'C1CCN(C1)C(=O)[C@H](CC(=O)O)N'
+7TK SMILES 'OpenEye OEToolkits' 2.0.7 'C1CCN(C1)C(=O)C(CC(=O)O)N'
+#
+_pdbx_chem_comp_identifier.comp_id 7TK
+_pdbx_chem_comp_identifier.type 'SYSTEMATIC NAME'
+_pdbx_chem_comp_identifier.program 'OpenEye OEToolkits'
+_pdbx_chem_comp_identifier.program_version 2.0.7
+_pdbx_chem_comp_identifier.identifier '(3~{S})-3-azanyl-4-oxidanylidene-4-pyrrolidin-1-yl-butanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+7TK 'Create component' 2021-10-25 PDBJ
+7TK 'Initial release' 2023-07-26 RCSB
+7TK 'Modify PCM' 2024-09-27 PDBE
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+7TK N N 4.299 0.578 1
+7TK CA C 5.598 -0.172 2
+7TK C C 6.897 0.578 3
+7TK O O 8.196 -0.172 4
+7TK CB C 5.598 -1.672 5
+7TK CG C 4.299 -2.422 6
+7TK OD1 O 4.299 -3.922 7
+7TK N5 N 6.897 2.078 8
+7TK C4 C 5.684 2.960 9
+7TK C3 C 6.147 4.387 10
+7TK C2 C 7.647 4.387 11
+7TK C1 C 8.111 2.960 12
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+7TK CG OD1 DOUBLE NONE 1
+7TK CG CB SINGLE NONE 2
+7TK CB CA SINGLE NONE 3
+7TK CA C SINGLE NONE 4
+7TK CA N SINGLE BEGINDASH 5
+7TK C O DOUBLE NONE 6
+7TK C N5 SINGLE NONE 7
+7TK C1 N5 SINGLE NONE 8
+7TK C1 C2 SINGLE NONE 9
+7TK N5 C4 SINGLE NONE 10
+7TK C2 C3 SINGLE NONE 11
+7TK C4 C3 SINGLE NONE 12
+#
+loop_
+_pdbe_chem_comp_substructure.comp_id
+_pdbe_chem_comp_substructure.substructure_name
+_pdbe_chem_comp_substructure.id
+_pdbe_chem_comp_substructure.substructure_type
+_pdbe_chem_comp_substructure.substructure_smiles
+_pdbe_chem_comp_substructure.substructure_inchis
+_pdbe_chem_comp_substructure.substructure_inchikeys
+7TK MurckoScaffold S1 scaffold C1CCNC1 InChI=1S/C4H9N/c1-2-4-5-3-1/h5H,1-4H2 RWRDLPDLKQPQOW-UHFFFAOYSA-N
+7TK amide F1 fragment CC(N)=O InChI=1S/C2H5NO/c1-2(3)4/h1H3,(H2,3,4) DLFVBJFMPXGRIB-UHFFFAOYSA-N
+7TK peptide F2 fragment NCC=O InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2 LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+7TK N5 S1 1
+7TK C4 S1 1
+7TK C3 S1 1
+7TK C2 S1 1
+7TK C1 S1 1
+7TK N5 F1 1
+7TK C F1 1
+7TK O F1 1
+7TK CA F1 1
+7TK O F2 1
+7TK C F2 1
+7TK CA F2 1
+7TK N F2 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id 7TK
+_pdbe_chem_comp_rdkit_properties.exactmw 186.100
+_pdbe_chem_comp_rdkit_properties.amw 186.211
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 5
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 4
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 4
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 13
+_pdbe_chem_comp_rdkit_properties.NumAtoms 27
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 5
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 1
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.750
+_pdbe_chem_comp_rdkit_properties.NumRings 1
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 1
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 1
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 1
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 1
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 1
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 96.377
+_pdbe_chem_comp_rdkit_properties.tpsa 83.630
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -0.589
+_pdbe_chem_comp_rdkit_properties.CrippenMR 46.042
+_pdbe_chem_comp_rdkit_properties.chi0v 6.119
+_pdbe_chem_comp_rdkit_properties.chi1v 3.007
+_pdbe_chem_comp_rdkit_properties.chi2v 1.024
+_pdbe_chem_comp_rdkit_properties.chi3v 1.024
+_pdbe_chem_comp_rdkit_properties.chi4v 0.553
+_pdbe_chem_comp_rdkit_properties.chi0n 20.119
+_pdbe_chem_comp_rdkit_properties.chi1n 9.809
+_pdbe_chem_comp_rdkit_properties.chi2n 1.024
+_pdbe_chem_comp_rdkit_properties.chi3n 1.024
+_pdbe_chem_comp_rdkit_properties.chi4n 0.553
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -1.100
+_pdbe_chem_comp_rdkit_properties.kappa1 2.108
+_pdbe_chem_comp_rdkit_properties.kappa2 4.226
+_pdbe_chem_comp_rdkit_properties.kappa3 2.695
+_pdbe_chem_comp_rdkit_properties.Phi 0.685
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+7TK UniChem 'PubChem TPHARMA' 16288265
+7TK UniChem PubChem 11206225
+7TK UniChem BindingDb 50243412
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+7TK N 2.354 -0.420 1.649 ETKDGv3 1
+7TK CA 1.456 -0.289 0.497 ETKDGv3 2
+7TK C 0.044 -0.709 0.854 ETKDGv3 3
+7TK O -0.129 -1.718 1.591 ETKDGv3 4
+7TK CB 1.969 -1.129 -0.684 ETKDGv3 5
+7TK CG 3.303 -0.641 -1.156 ETKDGv3 6
+7TK OD1 4.360 -1.191 -0.746 ETKDGv3 7
+7TK N5 -1.104 -0.021 0.323 ETKDGv3 8
+7TK C4 -1.045 1.095 -0.607 ETKDGv3 9
+7TK C3 -2.484 1.352 -1.033 ETKDGv3 10
+7TK C2 -3.357 0.648 0.001 ETKDGv3 11
+7TK C1 -2.467 -0.402 0.652 ETKDGv3 12
+7TK H1 2.380 -1.416 1.969 ETKDGv3 14
+7TK H2 1.978 0.156 2.437 ETKDGv3 15
+7TK H4 1.456 0.780 0.194 ETKDGv3 16
+7TK H5 2.044 -2.200 -0.389 ETKDGv3 17
+7TK H6 1.252 -1.064 -1.531 ETKDGv3 18
+7TK H7 -0.629 1.988 -0.093 ETKDGv3 19
+7TK H8 -0.421 0.837 -1.490 ETKDGv3 20
+7TK H9 -2.706 2.441 -1.076 ETKDGv3 21
+7TK H10 -2.662 0.903 -2.035 ETKDGv3 22
+7TK H11 -4.251 0.186 -0.471 ETKDGv3 23
+7TK H12 -3.688 1.383 0.768 ETKDGv3 24
+7TK H13 -2.683 -1.409 0.234 ETKDGv3 25
+7TK H14 -2.613 -0.410 1.754 ETKDGv3 26
+7TK H15 4.270 0.801 -2.337 ETKDGv3 27
+#

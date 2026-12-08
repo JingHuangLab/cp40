@@ -1,0 +1,1508 @@
+data_GLY-WO-OXT
+#
+_chem_comp.id GLY-WO-OXT
+_chem_comp.name GLYCINE
+_chem_comp.type 'PEPTIDE LINKING'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C2 H5 N O'
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 75.067
+_chem_comp.one_letter_code G
+_chem_comp.three_letter_code GLY
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+GLY N N N 0 1 N N N Y Y N 25.463 35.609 47.047 1.931 0.090 -0.034 N GLY 1
+GLY CA CA C 0 1 N N N Y N N 25.329 37.024 46.850 0.761 -0.799 -0.008 CA GLY 2
+GLY C C C 0 1 N N N Y N Y 26.081 37.335 45.572 -0.498 0.029 -0.005 C GLY 3
+GLY O O O 0 1 N N N Y N Y 27.024 36.627 45.222 -0.429 1.235 -0.023 O GLY 4
+GLY H H H 0 1 N N N Y Y N 25.494 35.150 46.159 1.910 0.738 0.738 H GLY 6
+GLY H2 HN2 H 0 1 N Y N Y Y N 26.307 35.421 47.549 2.788 -0.442 -0.037 H2 GLY 7
+GLY HA2 HA1 H 0 1 N N N Y N N 24.270 37.305 46.757 0.772 -1.440 -0.889 HA2 GLY 8
+GLY HA3 HA2 H 0 1 N N N Y N N 25.731 37.590 47.703 0.793 -1.415 0.891 HA3 GLY 9
+GLY HXT HXT H 0 1 N Y N Y N Y 26.236 38.300 44.090 -2.477 -0.002 0.019 HXT GLY 10
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+GLY N CA SING N N 1
+GLY N H SING N N 2
+GLY N H2 SING N N 3
+GLY CA C SING N N 4
+GLY CA HA2 SING N N 5
+GLY CA HA3 SING N N 6
+GLY C O DOUB N N 7
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+GLY SMILES ACDLabs 10.04 'O=C(O)CN'
+GLY SMILES_CANONICAL CACTVS 3.341 'NCC(O)=O'
+GLY SMILES CACTVS 3.341 'NCC(O)=O'
+GLY SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'C(C(=O)O)N'
+GLY SMILES 'OpenEye OEToolkits' 1.5.0 'C(C(=O)O)N'
+GLY InChI InChI 1.03 'InChI=1S/C2H5NO2/c3-1-2(4)5/h1,3H2,(H,4,5)'
+GLY InChIKey InChI 1.03 DHMQDGOQFOQNFH-UHFFFAOYSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+GLY 'SYSTEMATIC NAME' ACDLabs 10.04 glycine
+GLY 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.5.0 '2-aminoethanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+GLY 'Create component' 1999-07-08 RCSB
+GLY 'Modify descriptor' 2011-06-04 RCSB
+GLY 'Modify backbone' 2023-11-03 PDBE
+GLY 'Modify PCM' 2024-09-27 PDBE
+#
+loop_
+_pdbx_chem_comp_pcm.pcm_id
+_pdbx_chem_comp_pcm.comp_id
+_pdbx_chem_comp_pcm.modified_residue_id
+_pdbx_chem_comp_pcm.type
+_pdbx_chem_comp_pcm.category
+_pdbx_chem_comp_pcm.position
+_pdbx_chem_comp_pcm.polypeptide_position
+_pdbx_chem_comp_pcm.comp_id_linking_atom
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession
+1 GLY GLU Glycylation 'Amino acid' 'Amino-acid side chain' 'Any position' N CD PTM-0708 ?
+2 GLY LYS Glycylation 'Amino acid' 'Amino-acid side chain' 'Any position' C NZ ? ?
+3 GLY 0AF Glycylation 'Amino acid' 'Amino-acid side chain' 'Any position' N CH2 ? ?
+#
+_pdbe_chem_comp_drugbank_details.comp_id GLY
+_pdbe_chem_comp_drugbank_details.drugbank_id DB00145
+_pdbe_chem_comp_drugbank_details.type 'small molecule'
+_pdbe_chem_comp_drugbank_details.name Glycine
+_pdbe_chem_comp_drugbank_details.description
+'A non-essential amino acid. It is found primarily in gelatin and silk fibroin and used therapeutically as a nutrient. It is also a fast inhibitory neurotransmitter.'
+_pdbe_chem_comp_drugbank_details.cas_number 56-40-6
+_pdbe_chem_comp_drugbank_details.mechanism_of_action
+"In the CNS, there exist strychnine-sensitive glycine binding sites as well as strychnine-insensitive glycine binding sites. The strychnine-insensitive glycine-binding site is located on the NMDA receptor complex. The strychnine-sensitive glycine receptor complex is comprised of a chloride channel and is a member of the ligand-gated ion channel superfamily. The putative antispastic activity of supplemental glycine could be mediated by glycine's binding to strychnine-sensitive binding sites in the spinal cord. This would result in increased chloride conductance and consequent enhancement of inhibitory neurotransmission. The ability of glycine to potentiate NMDA receptor-mediated neurotransmission raised the possibility of its use in the management of neuroleptic-resistant negative symptoms in schizophrenia. Animal studies indicate that supplemental glycine protects against endotoxin-induced lethality, hypoxia-reperfusion injury after liver transplantation, and D-galactosamine-mediated liver injury. Neutrophils are thought to participate in these pathologic processes via invasion of tissue and releasing such reactive oxygen species as superoxide. In vitro studies have shown that neutrophils contain a glycine-gated chloride channel that can attenuate increases in intracellular calcium and diminsh neutrophil oxidant production. This research is ealy-stage, but suggests that supplementary glycine may turn out to be useful in processes where neutrophil infiltration contributes to toxicity, such as ARDS."
+#
+loop_
+_pdbe_chem_comp_synonyms.comp_id
+_pdbe_chem_comp_synonyms.name
+_pdbe_chem_comp_synonyms.provenance
+_pdbe_chem_comp_synonyms.type
+GLY 'Aminoacetic acid' DrugBank ?
+GLY 'Aminoethanoic acid' DrugBank ?
+GLY Gly DrugBank ?
+GLY Glycine DrugBank ?
+GLY Glycocoll DrugBank ?
+GLY Gyn-Hydralin DrugBank 'International brand'
+#
+_pdbe_chem_comp_drugbank_classification.comp_id GLY
+_pdbe_chem_comp_drugbank_classification.drugbank_id DB00145
+_pdbe_chem_comp_drugbank_classification.parent 'Alpha amino acids'
+_pdbe_chem_comp_drugbank_classification.kingdom 'Organic compounds'
+_pdbe_chem_comp_drugbank_classification.class 'Carboxylic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.superclass 'Organic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.description
+'This compound belongs to the class of organic compounds known as alpha amino acids. These are amino acids in which the amino group is attached to the carbon atom immediately adjacent to the carboxylate group (alpha carbon).'
+#
+loop_
+_pdbe_chem_comp_drugbank_targets.comp_id
+_pdbe_chem_comp_drugbank_targets.drugbank_id
+_pdbe_chem_comp_drugbank_targets.name
+_pdbe_chem_comp_drugbank_targets.organism
+_pdbe_chem_comp_drugbank_targets.uniprot_id
+_pdbe_chem_comp_drugbank_targets.pharmacologically_active
+_pdbe_chem_comp_drugbank_targets.ordinal
+GLY DB00145 'Glutamate receptor ionotropic, NMDA 2A' Humans Q12879 yes 1
+GLY DB00145 '2-amino-3-ketobutyrate coenzyme A ligase, mitochondrial' Humans O75600 unknown 2
+GLY DB00145 '5-aminolevulinate synthase, non-specific, mitochondrial' Humans P13196 unknown 3
+GLY DB00145 '5-aminolevulinate synthase, erythroid-specific, mitochondrial' Humans P22557 unknown 4
+GLY DB00145 'Glycine--tRNA ligase' Humans P41250 unknown 5
+GLY DB00145 'Bile acid-CoA:amino acid N-acyltransferase' Humans Q14032 unknown 6
+GLY DB00145 'N-arachidonyl glycine receptor' Humans Q14330 unknown 7
+GLY DB00145 'Glutathione synthetase' Humans P48637 unknown 8
+GLY DB00145 'Glutamate receptor ionotropic, NMDA 2C' Humans Q14957 unknown 9
+GLY DB00145 'Serine hydroxymethyltransferase' Humans Q53ET4 unknown 10
+GLY DB00145 'Glycine N-acyltransferase' Humans Q6IB77 unknown 11
+GLY DB00145 'Serine hydroxymethyltransferase, mitochondrial' Humans P34897 unknown 12
+GLY DB00145 'Glycine N-acyltransferase-like protein 2' Humans Q8WU03 unknown 13
+GLY DB00145 'Glycine N-acyltransferase-like protein 1' Humans Q969I3 unknown 14
+GLY DB00145 'Alanine--glyoxylate aminotransferase 2, mitochondrial' Humans Q9BYV1 unknown 15
+GLY DB00145 'Peroxisomal sarcosine oxidase' Humans Q9P0Z9 unknown 16
+GLY DB00145 'Glutamate receptor ionotropic, NMDA 3B' Humans O60391 unknown 17
+GLY DB00145 'Glycine receptor subunit alpha-1' Humans P23415 unknown 18
+GLY DB00145 'Alanine--glyoxylate aminotransferase' Humans P21549 unknown 19
+GLY DB00145 'Glycine receptor subunit beta' Humans P48167 unknown 20
+GLY DB00145 'Serine hydroxymethyltransferase, cytosolic' Humans P34896 unknown 21
+GLY DB00145 'Glycine receptor subunit alpha-3' Humans O75311 unknown 22
+GLY DB00145 'Glycine receptor subunit alpha-2' Humans P23416 unknown 23
+GLY DB00145 'Glycine N-methyltransferase' Humans Q14749 unknown 24
+GLY DB00145 'Glycine amidinotransferase, mitochondrial' Humans P50440 unknown 25
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+GLY N N 6.897 0.347 1
+GLY CA C 5.598 1.097 2
+GLY C C 4.299 0.347 3
+GLY O O 3.000 1.097 4
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+GLY N CA SINGLE NONE 1
+GLY CA C SINGLE NONE 2
+GLY C O DOUBLE NONE 3
+#
+_pdbe_chem_comp_substructure.comp_id GLY
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+GLY O F1 1
+GLY C F1 1
+GLY CA F1 1
+GLY N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id GLY
+_pdbe_chem_comp_rdkit_properties.exactmw 75.032
+_pdbe_chem_comp_rdkit_properties.amw 75.067
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 2
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 5
+_pdbe_chem_comp_rdkit_properties.NumAtoms 10
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.500
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 36.627
+_pdbe_chem_comp_rdkit_properties.tpsa 63.320
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -0.970
+_pdbe_chem_comp_rdkit_properties.CrippenMR 16.690
+_pdbe_chem_comp_rdkit_properties.chi0v 2.264
+_pdbe_chem_comp_rdkit_properties.chi1v 0.882
+_pdbe_chem_comp_rdkit_properties.chi2v 0.091
+_pdbe_chem_comp_rdkit_properties.chi3v 0.091
+_pdbe_chem_comp_rdkit_properties.chi4v 0
+_pdbe_chem_comp_rdkit_properties.chi0n 7.264
+_pdbe_chem_comp_rdkit_properties.chi1n 3.185
+_pdbe_chem_comp_rdkit_properties.chi2n 0.091
+_pdbe_chem_comp_rdkit_properties.chi3n 0.091
+_pdbe_chem_comp_rdkit_properties.chi4n 0
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 0.733
+_pdbe_chem_comp_rdkit_properties.kappa2 1.722
+_pdbe_chem_comp_rdkit_properties.kappa3 3.430
+_pdbe_chem_comp_rdkit_properties.Phi 0.253
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+GLY UniChem DrugBank DB00145
+GLY UniChem 'Guide to Pharmacology' 4084
+GLY UniChem 'Guide to Pharmacology' 4635
+GLY UniChem 'Guide to Pharmacology' 727
+GLY UniChem 'KEGG LIGAND' C00037
+GLY UniChem ChEBI 15428
+GLY UniChem ChEBI 57305
+GLY UniChem ZINC ZINC000004658552
+GLY UniChem fdasrs TE7660XO1C
+GLY UniChem PharmGKB PA449789
+GLY UniChem HMDB HMDB0000123
+GLY UniChem NMRShiftDB 10016953
+GLY UniChem ACTor 18875-39-3
+GLY UniChem ACTor 52955-63-2
+GLY UniChem ACTor 56-40-6
+GLY UniChem Recon gly
+GLY UniChem Nikkaji J1.163K
+GLY UniChem BindingDb 18133
+GLY UniChem DrugCentral 1319
+GLY UniChem MetaboLights MTBLC15428
+GLY UniChem MetaboLights MTBLC57305
+GLY UniChem BRENDA 106407
+GLY UniChem BRENDA 12424
+GLY UniChem BRENDA 12579
+GLY UniChem BRENDA 145939
+GLY UniChem BRENDA 163
+GLY UniChem BRENDA 31081
+GLY UniChem BRENDA 38017
+GLY UniChem BRENDA 39418
+GLY UniChem BRENDA 72
+GLY UniChem Rhea 57305
+GLY UniChem ChemicalBook CB5336487
+GLY UniChem DailyMed GLYCINE
+GLY UniChem ClinicalTrials GLYCINE
+GLY UniChem rxnorm GLYCINE
+GLY UniChem MedChemExpress HY-Y0966
+GLY UniChem 'Probes And Drugs' PD010204
+GLY UniChem CCDC AZUGAG
+GLY UniChem 'EPA CompTox Dashboard' DTXSID9020667
+GLY UniChem eMolecules 483675
+GLY UniChem SureChEMBL SCHEMBL6163
+GLY UniChem 'PubChem TPHARMA' 14747327
+GLY UniChem 'PubChem TPHARMA' 16410314
+GLY UniChem PubChem 5257127
+GLY UniChem PubChem 750
+GLY UniChem Mcule MCULE-2415764032
+GLY UniChem ACTor 25718-94-9
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+GLY N -1.547 0.221 -0.223 ETKDGv3 1
+GLY CA -0.286 -0.383 -0.644 ETKDGv3 2
+GLY C 0.854 0.118 0.191 ETKDGv3 3
+GLY O 1.484 1.153 -0.157 ETKDGv3 4
+GLY H -1.468 1.261 -0.309 ETKDGv3 6
+GLY H2 -1.708 -0.002 0.786 ETKDGv3 7
+GLY HA2 -0.357 -1.487 -0.548 ETKDGv3 8
+GLY HA3 -0.102 -0.145 -1.714 ETKDGv3 9
+GLY HXT 1.944 -0.200 1.957 ETKDGv3 10
+#
+
+data_CYS-WO-OXT
+#
+_chem_comp.id CYS-WO-OXT
+_chem_comp.name CYSTEINE
+_chem_comp.type 'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C3 H7 N O S'
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces BTC
+_chem_comp.formula_weight 121.158
+_chem_comp.one_letter_code C
+_chem_comp.three_letter_code CYS
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+CYS N N N 0 1 N N N Y Y N 22.585 13.716 37.715 1.585 0.483 -0.081 N CYS 1
+CYS CA CA C 0 1 N N R Y N N 22.372 13.468 39.168 0.141 0.450 0.186 CA CYS 2
+CYS C C C 0 1 N N N Y N Y 21.806 14.686 39.893 -0.095 0.006 1.606 C CYS 3
+CYS O O O 0 1 N N N Y N Y 22.614 15.553 40.277 0.685 -0.742 2.143 O CYS 4
+CYS CB CB C 0 1 N N N N N N 23.683 13.019 39.828 -0.533 -0.530 -0.774 CB CYS 5
+CYS SG SG S 0 1 N N N N N N 25.202 13.440 38.921 -0.247 0.004 -2.484 SG CYS 6
+CYS H H H 0 1 N N N Y Y N 22.963 12.902 37.230 1.928 -0.454 0.063 H CYS 8
+CYS H2 HN2 H 0 1 N Y N Y Y N 23.171 14.537 37.565 1.693 0.682 -1.065 H2 CYS 9
+CYS HA HA H 0 1 N N N Y N N 21.614 12.654 39.253 -0.277 1.446 0.042 HA CYS 10
+CYS HB2 1HB H 0 1 N N N N N N 23.739 13.412 40.869 -0.114 -1.526 -0.630 HB2 CYS 11
+CYS HB3 2HB H 0 1 N N N N N N 23.651 11.923 40.031 -1.604 -0.554 -0.575 HB3 CYS 12
+CYS HG HG H 0 1 N N N N N N 26.013 13.162 39.329 -0.904 -0.965 -3.145 HG CYS 13
+CYS HXT HXT H 0 1 N Y N Y N Y 20.212 15.505 40.527 -1.326 0.158 3.186 HXT CYS 14
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+CYS N CA SING N N 1
+CYS N H SING N N 2
+CYS N H2 SING N N 3
+CYS CA C SING N N 4
+CYS CA CB SING N N 5
+CYS CA HA SING N N 6
+CYS C O DOUB N N 7
+CYS CB SG SING N N 9
+CYS CB HB2 SING N N 10
+CYS CB HB3 SING N N 11
+CYS SG HG SING N N 12
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+CYS SMILES ACDLabs 10.04 'O=C(O)C(N)CS'
+CYS SMILES_CANONICAL CACTVS 3.341 'N[C@@H](CS)C(O)=O'
+CYS SMILES CACTVS 3.341 'N[CH](CS)C(O)=O'
+CYS SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'C([C@@H](C(=O)O)N)S'
+CYS SMILES 'OpenEye OEToolkits' 1.5.0 'C(C(C(=O)O)N)S'
+CYS InChI InChI 1.03 'InChI=1S/C3H7NO2S/c4-2(1-7)3(5)6/h2,7H,1,4H2,(H,5,6)/t2-/m0/s1'
+CYS InChIKey InChI 1.03 XUJNEKJLAYXESH-REOHCLBHSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+CYS 'SYSTEMATIC NAME' ACDLabs 10.04 L-cysteine
+CYS 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.5.0 '(2R)-2-amino-3-sulfanyl-propanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+CYS 'Create component' 1999-07-08 RCSB
+CYS 'Modify descriptor' 2011-06-04 RCSB
+CYS 'Modify backbone' 2023-11-03 PDBE
+CYS 'Modify PCM' 2024-09-27 PDBE
+#
+loop_
+_pdbx_chem_comp_pcm.pcm_id
+_pdbx_chem_comp_pcm.comp_id
+_pdbx_chem_comp_pcm.modified_residue_id
+_pdbx_chem_comp_pcm.type
+_pdbx_chem_comp_pcm.category
+_pdbx_chem_comp_pcm.position
+_pdbx_chem_comp_pcm.polypeptide_position
+_pdbx_chem_comp_pcm.comp_id_linking_atom
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession
+1 CYS CYS Cysteinylation 'Amino acid' 'Amino-acid side chain' 'Any position' SG SG PTM-0415 ?
+2 CYS ZRF Cysteinylation 'Amino acid' 'Amino-acid side chain' 'Any position' N CB2 ? ?
+#
+_pdbe_chem_comp_drugbank_details.comp_id CYS
+_pdbe_chem_comp_drugbank_details.drugbank_id DB00151
+_pdbe_chem_comp_drugbank_details.type 'small molecule'
+_pdbe_chem_comp_drugbank_details.name Cysteine
+_pdbe_chem_comp_drugbank_details.description
+'A thiol-containing non-essential amino acid that is oxidized to form cystine.'
+_pdbe_chem_comp_drugbank_details.cas_number 52-90-4
+_pdbe_chem_comp_drugbank_details.mechanism_of_action
+"Cysteine can usually be synthesized by the human body under normal physiological conditions if a sufficient quantity of methionine is available. Cysteine is typically synthesized in the human body when there is sufficient methionine available. Cysteine exhibits antioxidant properties and participates in redox reactions. Cysteine's antioxidant properties are typically expressed in the tripeptide glutathione, which occurs in humans as well as other organisms. Glutathione (GSH) typically requires biosynthesis from its constituent amino acids, cysteine, glycine, and glutamic acid, due to its limited systemic availability. Glutamic acid and glycine are readily available in the diets of most industrialized countries, but the availability of cysteine can be the limiting substrate. In human metabolism, cysteine is also involved in the generation of sulfide present in iron-sulfur clusters and nitrogenase by acting as a precursor. In a 1994 report released by five top cigarette companies, cysteine is one of the 599 additives to cigarettes. Its use or purpose, however, is unknown, like most cigarette additives. Its inclusion in cigarettes could offer two benefits: Acting as an expectorant, since smoking increases mucus production in the lungs; and increasing the beneficial antioxidant glutathione (which is diminished in smokers)."
+#
+loop_
+_pdbe_chem_comp_synonyms.comp_id
+_pdbe_chem_comp_synonyms.name
+_pdbe_chem_comp_synonyms.provenance
+_pdbe_chem_comp_synonyms.type
+CYS '(2R)-2-amino-3-mercaptopropanoic acid' DrugBank ?
+CYS '(2R)-2-amino-3-sulfanylpropanoic acid' DrugBank ?
+CYS '(R)-2-Amino-3-mercaptopropanoic acid' DrugBank ?
+CYS Cisteinum DrugBank ?
+CYS Cys DrugBank ?
+CYS Cysteine DrugBank ?
+CYS Cysteinum DrugBank ?
+CYS 'Free Cysteine' DrugBank ?
+CYS 'L-2-Amino-3-mercaptopropionic acid' DrugBank ?
+CYS L-Cys DrugBank ?
+CYS L-cysteine DrugBank ?
+CYS Nouress DrugBank 'International brand'
+#
+_pdbe_chem_comp_drugbank_classification.comp_id CYS
+_pdbe_chem_comp_drugbank_classification.drugbank_id DB00151
+_pdbe_chem_comp_drugbank_classification.parent 'Cysteine and derivatives'
+_pdbe_chem_comp_drugbank_classification.kingdom 'Organic compounds'
+_pdbe_chem_comp_drugbank_classification.class 'Carboxylic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.superclass 'Organic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.description
+'This compound belongs to the class of organic compounds known as cysteine and derivatives. These are compounds containing cysteine or a derivative thereof resulting from reaction of cysteine at the amino group or the carboxy group, or from the replacement of any hydrogen of glycine by a heteroatom.'
+#
+loop_
+_pdbe_chem_comp_drugbank_targets.comp_id
+_pdbe_chem_comp_drugbank_targets.drugbank_id
+_pdbe_chem_comp_drugbank_targets.name
+_pdbe_chem_comp_drugbank_targets.organism
+_pdbe_chem_comp_drugbank_targets.uniprot_id
+_pdbe_chem_comp_drugbank_targets.pharmacologically_active
+_pdbe_chem_comp_drugbank_targets.ordinal
+CYS DB00151 'Glutamate--cysteine ligase regulatory subunit' Humans P48507 unknown 1
+CYS DB00151 'Glutamate--cysteine ligase catalytic subunit' Humans P48506 unknown 2
+CYS DB00151 'Aspartate aminotransferase, cytoplasmic' Humans P17174 unknown 3
+CYS DB00151 'Aspartate aminotransferase, mitochondrial' Humans P00505 unknown 4
+CYS DB00151 'Cystathionine gamma-lyase' Humans P32929 unknown 5
+CYS DB00151 'Cystathionine beta-synthase' Humans P35520 unknown 6
+CYS DB00151 'Cysteine--tRNA ligase, cytoplasmic' Humans P49589 unknown 7
+CYS DB00151 'Methylated-DNA--protein-cysteine methyltransferase' Humans P16455 unknown 8
+CYS DB00151 'Glutathione synthetase' Humans P48637 unknown 9
+CYS DB00151 'Probable cysteine--tRNA ligase, mitochondrial' Humans Q9HA77 unknown 10
+CYS DB00151 'Cysteine sulfinic acid decarboxylase' Humans Q9Y600 unknown 11
+CYS DB00151 'Cysteine desulfurase' Humans Q9Y697 unknown 12
+CYS DB00151 'Cysteine dioxygenase type 1' Humans Q16878 unknown 13
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+CYS N N 3.805 1.215 1
+CYS CA C 5.104 0.465 2
+CYS C C 6.404 1.215 3
+CYS O O 7.702 0.465 4
+CYS CB C 5.104 -1.035 5
+CYS SG S 6.404 -1.785 6
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+CYS CA N SINGLE BEGINDASH 1
+CYS CA C SINGLE NONE 2
+CYS CA CB SINGLE NONE 3
+CYS C O DOUBLE NONE 4
+CYS CB SG SINGLE NONE 6
+#
+_pdbe_chem_comp_substructure.comp_id CYS
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+CYS O F1 1
+CYS C F1 1
+CYS CA F1 1
+CYS N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id CYS
+_pdbe_chem_comp_rdkit_properties.exactmw 121.020
+_pdbe_chem_comp_rdkit_properties.amw 121.161
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 4
+_pdbe_chem_comp_rdkit_properties.NumHBD 3
+_pdbe_chem_comp_rdkit_properties.NumHBA 4
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 7
+_pdbe_chem_comp_rdkit_properties.NumAtoms 14
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 4
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.667
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 56.638
+_pdbe_chem_comp_rdkit_properties.tpsa 63.320
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -0.672
+_pdbe_chem_comp_rdkit_properties.CrippenMR 29.464
+_pdbe_chem_comp_rdkit_properties.chi0v 3.988
+_pdbe_chem_comp_rdkit_properties.chi1v 1.744
+_pdbe_chem_comp_rdkit_properties.chi2v 0.483
+_pdbe_chem_comp_rdkit_properties.chi3v 0.483
+_pdbe_chem_comp_rdkit_properties.chi4v 0.125
+_pdbe_chem_comp_rdkit_properties.chi0n 10.172
+_pdbe_chem_comp_rdkit_properties.chi1n 4.547
+_pdbe_chem_comp_rdkit_properties.chi2n 0.290
+_pdbe_chem_comp_rdkit_properties.chi3n 0.290
+_pdbe_chem_comp_rdkit_properties.chi4n 0.042
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.220
+_pdbe_chem_comp_rdkit_properties.kappa1 1.387
+_pdbe_chem_comp_rdkit_properties.kappa2 2.873
+_pdbe_chem_comp_rdkit_properties.kappa3 2.472
+_pdbe_chem_comp_rdkit_properties.Phi 0.569
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+CYS UniChem DrugBank DB00151
+CYS UniChem 'Guide to Pharmacology' 4782
+CYS UniChem 'KEGG LIGAND' C00097
+CYS UniChem ChEBI 17561
+CYS UniChem ChEBI 35235
+CYS UniChem ZINC ZINC000000895042
+CYS UniChem eMolecules 484930
+CYS UniChem fdasrs K848JZ4886
+CYS UniChem PharmGKB PA449173
+CYS UniChem HMDB HMDB0000574
+CYS UniChem 'PubChem TPHARMA' 14747569
+CYS UniChem NMRShiftDB 60018683
+CYS UniChem ACTor 62488-11-3
+CYS UniChem Recon 'cys_L'
+CYS UniChem 'EPA CompTox Dashboard' DTXSID8022876
+CYS UniChem DrugCentral 769
+CYS UniChem MetaboLights MTBLC17561
+CYS UniChem MetaboLights MTBLC35235
+CYS UniChem BRENDA 136826
+CYS UniChem BRENDA 138051
+CYS UniChem BRENDA 153
+CYS UniChem BRENDA 336
+CYS UniChem BRENDA 553
+CYS UniChem BRENDA 74
+CYS UniChem Rhea 35235
+CYS UniChem ChemicalBook CB7388480
+CYS UniChem DailyMed CYSTEINE
+CYS UniChem ClinicalTrials CYSTEINE
+CYS UniChem ClinicalTrials 'CYSTEINE HYDROCHLORIDE'
+CYS UniChem ClinicalTrials L-CYSTEINE
+CYS UniChem ClinicalTrials 'L-CYSTEINE HYDROCHLORIDE'
+CYS UniChem rxnorm CYSTEINE
+CYS UniChem rxnorm 'CYSTEINE HYDROCHLORIDE'
+CYS UniChem rxnorm ELCYS
+CYS UniChem MedChemExpress HY-Y0337
+CYS UniChem 'Probes And Drugs' PD007726
+CYS UniChem CCDC LCYSTN
+CYS UniChem BindingDb 50109609
+CYS UniChem SureChEMBL SCHEMBL3349
+CYS UniChem 'PubChem TPHARMA' 15119851
+CYS UniChem PubChem 5862
+CYS UniChem PubChem 6419722
+CYS UniChem Mcule MCULE-1896679526
+CYS UniChem Mcule MCULE-6337217524
+CYS UniChem ACTor 345909-32-2
+CYS UniChem ACTor 4371-52-2
+CYS UniChem Nikkaji J9.167G
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+CYS N -0.843 -0.376 1.373 ETKDGv3 1
+CYS CA -0.538 -0.417 -0.058 ETKDGv3 2
+CYS C 0.873 -0.889 -0.283 ETKDGv3 3
+CYS O 1.168 -1.499 -1.345 ETKDGv3 4
+CYS CB -0.766 0.962 -0.703 ETKDGv3 5
+CYS SG 0.204 2.282 0.105 ETKDGv3 6
+CYS H -0.753 -1.346 1.756 ETKDGv3 8
+CYS H2 -1.849 -0.113 1.489 ETKDGv3 9
+CYS HA -1.228 -1.141 -0.550 ETKDGv3 10
+CYS HB2 -1.842 1.227 -0.624 ETKDGv3 11
+CYS HB3 -0.509 0.926 -1.783 ETKDGv3 12
+CYS HG 1.401 1.915 -0.540 ETKDGv3 13
+CYS HXT 2.819 -0.916 0.506 ETKDGv3 14
+#
+
+data_VAL-WO-OXT
+#
+_chem_comp.id VAL-WO-OXT
+_chem_comp.name VALINE
+_chem_comp.type "L-PEPTIDE LINKING"
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula "C5 H11 N O1"
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2023-11-03
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 117.146
+_chem_comp.one_letter_code V
+_chem_comp.three_letter_code VAL
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+VAL N N N 0 1 N N N Y Y N 11.009 2.661 48.464 1.564 -0.642 0.454 N VAL 1
+VAL CA CA C 0 1 N N S Y N N 10.415 3.985 48.550 0.145 -0.698 0.079 CA VAL 2
+VAL C C C 0 1 N N N Y N Y 10.002 4.429 49.975 -0.037 -0.093 -1.288 C VAL 3
+VAL O O O 0 1 N N N Y N Y 9.312 3.707 50.680 0.703 0.784 -1.664 O VAL 4
+VAL CB CB C 0 1 N N N N N N 9.230 4.107 47.566 -0.682 0.086 1.098 CB VAL 5
+VAL CG1 CG1 C 0 1 N N N N N N 8.585 5.457 47.708 -0.497 -0.528 2.487 CG1 VAL 6
+VAL CG2 CG2 C 0 1 N N N N N N 9.689 3.877 46.132 -0.218 1.543 1.119 CG2 VAL 7
+VAL H H H 0 1 N N N Y Y N 11.281 2.368 47.525 1.825 0.332 0.455 H VAL 9
+VAL H2 HN2 H 0 1 N Y N Y Y N 10.386 1.968 48.881 1.624 -0.959 1.410 H2 VAL 10
+VAL HA HA H 0 1 N N N Y N N 11.226 4.692 48.259 -0.186 -1.736 0.064 HA VAL 11
+VAL HB HB H 0 1 N N N N N N 8.478 3.321 47.813 -1.736 0.044 0.820 HB VAL 12
+VAL HG11 1HG1 H 0 0 N N N N N N 7.729 5.545 46.997 -1.087 0.031 3.214 HG11 VAL 13
+VAL HG12 2HG1 H 0 0 N N N N N N 8.279 5.666 48.759 -0.828 -1.566 2.472 HG12 VAL 14
+VAL HG13 3HG1 H 0 0 N N N N N N 9.319 6.287 47.584 0.555 -0.486 2.765 HG13 VAL 15
+VAL HG21 1HG2 H 0 0 N N N N N N 8.833 3.965 45.421 0.835 1.585 1.397 HG21 VAL 16
+VAL HG22 2HG2 H 0 0 N N N N N N 10.527 4.557 45.853 -0.350 1.981 0.130 HG22 VAL 17
+VAL HG23 3HG2 H 0 0 N N N N N N 10.218 2.902 46.020 -0.808 2.103 1.845 HG23 VAL 18
+VAL HXT HXT H 0 1 N Y N Y N Y 10.123 5.911 51.236 -1.139 -0.140 -2.967 HXT VAL 19
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+VAL N CA SING N N 1
+VAL N H SING N N 2
+VAL N H2 SING N N 3
+VAL CA C SING N N 4
+VAL CA CB SING N N 5
+VAL CA HA SING N N 6
+VAL C O DOUB N N 7
+VAL CB CG1 SING N N 9
+VAL CB CG2 SING N N 10
+VAL CB HB SING N N 11
+VAL CG1 HG11 SING N N 12
+VAL CG1 HG12 SING N N 13
+VAL CG1 HG13 SING N N 14
+VAL CG2 HG21 SING N N 15
+VAL CG2 HG22 SING N N 16
+VAL CG2 HG23 SING N N 17
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+VAL SMILES ACDLabs 10.04 O=C(O)C(N)C(C)C
+VAL SMILES_CANONICAL CACTVS 3.341 CC(C)[C@H](N)C(O)=O
+VAL SMILES CACTVS 3.341 CC(C)[CH](N)C(O)=O
+VAL SMILES_CANONICAL "OpenEye OEToolkits" 1.5.0 CC(C)[C@@H](C(=O)O)N
+VAL SMILES "OpenEye OEToolkits" 1.5.0 CC(C)C(C(=O)O)N
+VAL InChI InChI 1.03 InChI=1S/C5H11NO2/c1-3(2)4(6)5(7)8/h3-4H,6H2,1-2H3,(H,7,8)/t4-/m0/s1
+VAL InChIKey InChI 1.03 KZSNJWFQEVHDMF-BYPYZUCNSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+VAL "SYSTEMATIC NAME" ACDLabs 10.04 L-valine
+VAL "SYSTEMATIC NAME" "OpenEye OEToolkits" 1.5.0 "(2S)-2-amino-3-methyl-butanoic acid"
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+VAL 'Create component' 1999-07-08 RCSB
+VAL 'Modify descriptor' 2011-06-04 RCSB
+VAL 'Modify backbone' 2023-11-03 PDBE
+#
+_pdbe_chem_comp_drugbank_details.comp_id VAL
+_pdbe_chem_comp_drugbank_details.drugbank_id DB00161
+_pdbe_chem_comp_drugbank_details.type 'small molecule'
+_pdbe_chem_comp_drugbank_details.name Valine
+_pdbe_chem_comp_drugbank_details.description
+'Valine is a branched-chain essential amino acid that has stimulant activity. It promotes muscle growth and tissue repair. It is a precursor in the penicillin biosynthetic pathway.'
+_pdbe_chem_comp_drugbank_details.cas_number 72-18-4
+_pdbe_chem_comp_drugbank_details.mechanism_of_action
+'(Applies to Valine, Leucine and Isoleucine) This group of essential amino acids are identified as the branched-chain amino acids, BCAAs. Because this arrangement of carbon atoms cannot be made by humans, these amino acids are an essential element in the diet. The catabolism of all three compounds initiates in muscle and yields NADH and FADH2 which can be utilized for ATP generation. The catabolism of all three of these amino acids uses the same enzymes in the first two steps. The first step in each case is a transamination using a single BCAA aminotransferase, with a-ketoglutarate as amine acceptor. As a result, three different a-keto acids are produced and are oxidized using a common branched-chain a-keto acid dehydrogenase, yielding the three different CoA derivatives. Subsequently the metabolic pathways diverge, producing many intermediates. The principal product from valine is propionylCoA, the glucogenic precursor of succinyl-CoA. Isoleucine catabolism terminates with production of acetylCoA and propionylCoA; thus isoleucine is both glucogenic and ketogenic. Leucine gives rise to acetylCoA and acetoacetylCoA, and is thus classified as strictly ketogenic. There are a number of genetic diseases associated with faulty catabolism of the BCAAs. The most common defect is in the branched-chain a-keto acid dehydrogenase. Since there is only one dehydrogenase enzyme for all three amino acids, all three a-keto acids accumulate and are excreted in the urine. The disease is known as Maple syrup urine disease because of the characteristic odor of the urine in afflicted individuals. Mental retardation in these cases is extensive. Unfortunately, since these are essential amino acids, they cannot be heavily restricted in the diet; ultimately, the life of afflicted individuals is short and development is abnormal The main neurological problems are due to poor formation of myelin in the CNS.'
+#
+loop_
+_pdbe_chem_comp_synonyms.comp_id
+_pdbe_chem_comp_synonyms.name
+_pdbe_chem_comp_synonyms.provenance
+_pdbe_chem_comp_synonyms.type
+VAL '(2S)-2-Amino-3-methylbutanoic acid' DrugBank ?
+VAL (S)-Valine DrugBank ?
+VAL '2-Amino-3-methylbutyric acid' DrugBank ?
+VAL 'L-(+)-alpha-Aminoisovaleric acid' DrugBank ?
+VAL 'L-alpha-Amino-beta-methylbutyric acid' DrugBank ?
+VAL L-valin DrugBank ?
+VAL L-valine DrugBank ?
+VAL Val DrugBank ?
+VAL Valine DrugBank ?
+#
+_pdbe_chem_comp_drugbank_classification.comp_id VAL
+_pdbe_chem_comp_drugbank_classification.drugbank_id DB00161
+_pdbe_chem_comp_drugbank_classification.parent 'Valine and derivatives'
+_pdbe_chem_comp_drugbank_classification.kingdom 'Organic compounds'
+_pdbe_chem_comp_drugbank_classification.class 'Carboxylic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.superclass 'Organic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.description
+'This compound belongs to the class of organic compounds known as valine and derivatives. These are compounds containing valine or a derivative thereof resulting from reaction of valine at the amino group or the carboxy group, or from the replacement of any hydrogen of glycine by a heteroatom.'
+#
+loop_
+_pdbe_chem_comp_drugbank_targets.comp_id
+_pdbe_chem_comp_drugbank_targets.drugbank_id
+_pdbe_chem_comp_drugbank_targets.name
+_pdbe_chem_comp_drugbank_targets.organism
+_pdbe_chem_comp_drugbank_targets.uniprot_id
+_pdbe_chem_comp_drugbank_targets.pharmacologically_active
+_pdbe_chem_comp_drugbank_targets.ordinal
+VAL DB00161 'Propionyl-CoA carboxylase beta chain, mitochondrial' Humans P05166 unknown 1
+VAL DB00161 'Branched-chain-amino-acid aminotransferase, cytosolic' Humans P54687 unknown 2
+VAL DB00161 'Valine--tRNA ligase' Humans P26640 unknown 3
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+VAL N N 3.805 0.750 1
+VAL CA C 5.104 0.000 2
+VAL C C 5.104 -1.500 3
+VAL O O 6.404 -2.250 4
+VAL CB C 6.404 0.750 5
+VAL CG1 C 7.702 0.000 6
+VAL CG2 C 6.404 2.250 7
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+VAL CA N SINGLE BEGINWEDGE 1
+VAL CA C SINGLE NONE 2
+VAL CA CB SINGLE NONE 3
+VAL C O DOUBLE NONE 4
+VAL CB CG1 SINGLE NONE 6
+VAL CB CG2 SINGLE NONE 7
+#
+_pdbe_chem_comp_substructure.comp_id VAL
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+VAL O F1 1
+VAL C F1 1
+VAL CA F1 1
+VAL N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id VAL
+_pdbe_chem_comp_rdkit_properties.exactmw 117.079
+_pdbe_chem_comp_rdkit_properties.amw 117.148
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 5
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 8
+_pdbe_chem_comp_rdkit_properties.NumAtoms 19
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.800
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 64.152
+_pdbe_chem_comp_rdkit_properties.tpsa 63.320
+_pdbe_chem_comp_rdkit_properties.CrippenClogP 0.054
+_pdbe_chem_comp_rdkit_properties.CrippenMR 30.449
+_pdbe_chem_comp_rdkit_properties.chi0v 3.764
+_pdbe_chem_comp_rdkit_properties.chi1v 1.632
+_pdbe_chem_comp_rdkit_properties.chi2v 0.430
+_pdbe_chem_comp_rdkit_properties.chi3v 0.430
+_pdbe_chem_comp_rdkit_properties.chi4v 0.102
+_pdbe_chem_comp_rdkit_properties.chi0n 14.764
+_pdbe_chem_comp_rdkit_properties.chi1n 6.935
+_pdbe_chem_comp_rdkit_properties.chi2n 0.430
+_pdbe_chem_comp_rdkit_properties.chi3n 0.430
+_pdbe_chem_comp_rdkit_properties.chi4n 0.102
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 1.011
+_pdbe_chem_comp_rdkit_properties.kappa2 2.668
+_pdbe_chem_comp_rdkit_properties.kappa3 1.930
+_pdbe_chem_comp_rdkit_properties.Phi 0.337
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+VAL UniChem DrugBank DB00161
+VAL UniChem 'Guide to Pharmacology' 4794
+VAL UniChem 'KEGG LIGAND' C00183
+VAL UniChem ChEBI 16414
+VAL UniChem ChEBI 57762
+VAL UniChem ZINC ZINC000000895099
+VAL UniChem fdasrs HG18B9YRS7
+VAL UniChem PharmGKB PA451843
+VAL UniChem HMDB HMDB0000883
+VAL UniChem 'PubChem TPHARMA' 15119814
+VAL UniChem PubChem 6287
+VAL UniChem PubChem 6971018
+VAL UniChem PubChem 88733505
+VAL UniChem Recon 'val_L'
+VAL UniChem DrugCentral 4128
+VAL UniChem MetaboLights MTBLC16414
+VAL UniChem MetaboLights MTBLC57762
+VAL UniChem BRENDA 1079
+VAL UniChem BRENDA 1210
+VAL UniChem BRENDA 171028
+VAL UniChem BRENDA 229599
+VAL UniChem BRENDA 246
+VAL UniChem BRENDA 260102
+VAL UniChem BRENDA 260436
+VAL UniChem BRENDA 835
+VAL UniChem Rhea 57762
+VAL UniChem ChemicalBook CB3381690
+VAL UniChem ChemicalBook CB4875617
+VAL UniChem DailyMed VALINE
+VAL UniChem ClinicalTrials L-VALINE
+VAL UniChem ClinicalTrials VALINE
+VAL UniChem rxnorm VALINE
+VAL UniChem MedChemExpress HY-N0717
+VAL UniChem 'Probes And Drugs' PD010194
+VAL UniChem CCDC LVALIN
+VAL UniChem eMolecules 514495
+VAL UniChem SureChEMBL SCHEMBL8516
+VAL UniChem 'PubChem TPHARMA' 15218854
+VAL UniChem Mcule MCULE-2507309072
+VAL UniChem Mcule MCULE-9143825935
+VAL UniChem NMRShiftDB 20026335
+VAL UniChem ACTor 16872-32-5
+VAL UniChem Nikkaji J9.179K
+VAL UniChem BindingDb 50463208
+VAL UniChem 'EPA CompTox Dashboard' DTXSID40883233
+VAL UniChem BRENDA 171029
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+VAL N 0.478 -1.437 0.910 ETKDGv3 1
+VAL CA 0.608 -0.633 -0.311 ETKDGv3 2
+VAL C 1.871 0.194 -0.300 ETKDGv3 3
+VAL O 2.442 0.474 -1.388 ETKDGv3 4
+VAL CB -0.649 0.245 -0.555 ETKDGv3 5
+VAL CG1 -1.892 -0.627 -0.785 ETKDGv3 6
+VAL CG2 -0.916 1.257 0.572 ETKDGv3 7
+VAL H 0.547 -0.826 1.756 ETKDGv3 9
+VAL H2 1.279 -2.109 0.952 ETKDGv3 10
+VAL HA 0.691 -1.338 -1.169 ETKDGv3 11
+VAL HB -0.482 0.825 -1.490 ETKDGv3 12
+VAL HG11 -2.133 -1.218 0.125 ETKDGv3 13
+VAL HG12 -1.721 -1.325 -1.632 ETKDGv3 14
+VAL HG13 -2.766 0.010 -1.037 ETKDGv3 15
+VAL HG21 -0.031 1.906 0.736 ETKDGv3 16
+VAL HG22 -1.767 1.915 0.294 ETKDGv3 17
+VAL HG23 -1.172 0.743 1.522 ETKDGv3 18
+VAL HXT 3.225 1.256 0.904 ETKDGv3 19
+#
+
+data_GLU-WO-OXT
+#
+_chem_comp.id GLU-WO-OXT
+_chem_comp.name 'GLUTAMIC ACID'
+_chem_comp.type 'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C5 H9 N O3'
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 147.129
+_chem_comp.one_letter_code E
+_chem_comp.three_letter_code GLU
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site EBI
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+GLU N N N 0 1 N N N Y Y N 88.261 -7.660 -9.990 1.199 1.867 -0.117 N GLU 1
+GLU CA CA C 0 1 N N S Y N N 87.744 -7.276 -11.334 1.138 0.515 0.453 CA GLU 2
+GLU C C C 0 1 N N N Y N Y 88.474 -6.030 -11.811 2.364 -0.260 0.041 C GLU 3
+GLU O O O 0 1 N N N Y N Y 88.969 -5.292 -10.943 3.010 0.096 -0.916 O GLU 4
+GLU CB CB C 0 1 N N N N N N 86.234 -7.012 -11.267 -0.113 -0.200 -0.062 CB GLU 5
+GLU CG CG C 0 1 N N N N N N 85.437 -8.194 -10.746 -1.360 0.517 0.461 CG GLU 6
+GLU CD CD C 0 1 N N N N N N 83.937 -7.944 -10.707 -2.593 -0.187 -0.046 CD GLU 7
+GLU OE1 OE1 O 0 1 N N N N N N 83.425 -7.140 -11.520 -2.485 -1.161 -0.753 OE1 GLU 8
+GLU OE2 OE2 O 0 1 N N N N N N 83.260 -8.567 -9.862 -3.811 0.269 0.287 OE2 GLU 9
+GLU H H H 0 1 N N N Y Y N 87.785 -8.479 -9.671 1.237 1.834 -1.125 H GLU 11
+GLU H2 HN2 H 0 1 N Y N Y Y N 89.241 -7.847 -10.051 0.421 2.427 0.197 H2 GLU 12
+GLU HA HA H 0 1 N N N Y N N 87.920 -8.099 -12.043 1.098 0.580 1.540 HA GLU 13
+GLU HB2 HB1 H 0 1 N N N N N N 86.064 -6.160 -10.592 -0.117 -0.187 -1.152 HB2 GLU 14
+GLU HB3 HB2 H 0 1 N N N N N N 85.881 -6.781 -12.283 -0.113 -1.231 0.289 HB3 GLU 15
+GLU HG2 HG1 H 0 1 N N N N N N 85.624 -9.052 -11.408 -1.357 0.504 1.551 HG2 GLU 16
+GLU HG3 HG2 H 0 1 N N N N N N 85.775 -8.411 -9.722 -1.360 1.548 0.109 HG3 GLU 17
+GLU HE2 HE2 H 0 1 N N N N N N 82.345 -8.328 -9.951 -4.571 -0.215 -0.062 HE2 GLU 18
+GLU HXT HXT H 0 1 N Y N Y N Y 89.022 -4.994 -13.178 3.530 -1.809 0.435 HXT GLU 19
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+GLU N CA SING N N 1
+GLU N H SING N N 2
+GLU N H2 SING N N 3
+GLU CA C SING N N 4
+GLU CA CB SING N N 5
+GLU CA HA SING N N 6
+GLU C O DOUB N N 7
+GLU CB CG SING N N 9
+GLU CB HB2 SING N N 10
+GLU CB HB3 SING N N 11
+GLU CG CD SING N N 12
+GLU CG HG2 SING N N 13
+GLU CG HG3 SING N N 14
+GLU CD OE1 DOUB N N 15
+GLU CD OE2 SING N N 16
+GLU OE2 HE2 SING N N 17
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+GLU SMILES ACDLabs 12.01 'O=C(O)C(N)CCC(=O)O'
+GLU SMILES_CANONICAL CACTVS 3.370 'N[C@@H](CCC(O)=O)C(O)=O'
+GLU SMILES CACTVS 3.370 'N[CH](CCC(O)=O)C(O)=O'
+GLU SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.0 'C(CC(=O)O)[C@@H](C(=O)O)N'
+GLU SMILES 'OpenEye OEToolkits' 1.7.0 'C(CC(=O)O)C(C(=O)O)N'
+GLU InChI InChI 1.03 'InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)/t3-/m0/s1'
+GLU InChIKey InChI 1.03 WHUUTDBJXJRKMK-VKHMYHEASA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+GLU 'SYSTEMATIC NAME' ACDLabs 12.01 'L-glutamic acid'
+GLU 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.7.0 '(2S)-2-azanylpentanedioic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+GLU 'Create component' 1999-07-08 EBI
+GLU 'Modify leaving atom flag' 2011-01-28 RCSB
+GLU 'Other modification' 2011-02-09 RCSB
+GLU 'Modify descriptor' 2011-06-04 RCSB
+GLU 'Modify backbone' 2023-11-03 PDBE
+GLU 'Modify PCM' 2024-09-27 PDBE
+#
+loop_
+_pdbx_chem_comp_pcm.pcm_id
+_pdbx_chem_comp_pcm.comp_id
+_pdbx_chem_comp_pcm.modified_residue_id
+_pdbx_chem_comp_pcm.type
+_pdbx_chem_comp_pcm.category
+_pdbx_chem_comp_pcm.position
+_pdbx_chem_comp_pcm.polypeptide_position
+_pdbx_chem_comp_pcm.comp_id_linking_atom
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession
+1 GLU GLU Glutamylation 'Amino acid' 'Amino-acid side chain' 'Any position' N CD PTM-0479 ?
+2 GLU LYS Glutamylation 'Amino acid' 'Amino-acid side chain' 'Any position' CD NZ ? ?
+3 GLU CYS Glutamylation 'Amino acid' 'Amino-acid side chain' 'Any position' CD SG ? ?
+4 GLU THR Glutamylation 'Amino acid' 'Amino-acid side chain' 'Any position' CD OG1 ? ?
+#
+_pdbe_chem_comp_drugbank_details.comp_id GLU
+_pdbe_chem_comp_drugbank_details.drugbank_id DB00142
+_pdbe_chem_comp_drugbank_details.type 'small molecule'
+_pdbe_chem_comp_drugbank_details.name 'Glutamic acid'
+_pdbe_chem_comp_drugbank_details.description 'A peptide that is a homopolymer of glutamic acid.'
+_pdbe_chem_comp_drugbank_details.cas_number 56-86-0
+_pdbe_chem_comp_drugbank_details.mechanism_of_action
+"Glutamate activates both ionotropic and metabotropic glutamate receptors. The ionotropic ones being non-NMDA (AMPA and kainate) and NMDA receptors. Free glutamic acid cannot cross the blood-brain barrier in appreciable quantities; instead it is converted into L-glutamine, which the brain uses for fuel and protein synthesis. It is conjectured that glutamate is involved in cognitive functions like learning and memory in the brain, though excessive amounts may cause neuronal damage associated in diseases like amyotrophic lateral sclerosis, lathyrism, and Alzheimer's disease. Also, the drug phencyclidine (more commonly known as PCP) antagonizes glutamate at the NMDA receptor, causing behavior reminiscent of schizophrenia. Glutamate in action is extremely difficult to study due to its transient nature."
+#
+loop_
+_pdbe_chem_comp_synonyms.comp_id
+_pdbe_chem_comp_synonyms.name
+_pdbe_chem_comp_synonyms.provenance
+_pdbe_chem_comp_synonyms.type
+GLU '(2S)-2-Aminopentanedioic acid' DrugBank ?
+GLU '(S)-2-Aminopentanedioic acid' DrugBank ?
+GLU '(S)-Glutamic acid' DrugBank ?
+GLU Glu DrugBank ?
+GLU 'Glutamic acid' DrugBank ?
+GLU L-Glutamate DrugBank ?
+GLU 'L-Glutamic acid' DrugBank ?
+GLU 'L-Glutaminic acid' DrugBank ?
+#
+_pdbe_chem_comp_drugbank_classification.comp_id GLU
+_pdbe_chem_comp_drugbank_classification.drugbank_id DB00142
+_pdbe_chem_comp_drugbank_classification.parent 'Glutamic acid and derivatives'
+_pdbe_chem_comp_drugbank_classification.kingdom 'Organic compounds'
+_pdbe_chem_comp_drugbank_classification.class 'Carboxylic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.superclass 'Organic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.description
+'This compound belongs to the class of organic compounds known as glutamic acid and derivatives. These are compounds containing glutamic acid or a derivative thereof resulting from reaction of glutamic acid at the amino group or the carboxy group, or from the replacement of any hydrogen of glycine by a heteroatom.'
+#
+loop_
+_pdbe_chem_comp_drugbank_targets.comp_id
+_pdbe_chem_comp_drugbank_targets.drugbank_id
+_pdbe_chem_comp_drugbank_targets.name
+_pdbe_chem_comp_drugbank_targets.organism
+_pdbe_chem_comp_drugbank_targets.uniprot_id
+_pdbe_chem_comp_drugbank_targets.pharmacologically_active
+_pdbe_chem_comp_drugbank_targets.ordinal
+GLU DB00142 'Metabotropic glutamate receptor 1' Humans Q13255 unknown 1
+GLU DB00142 'Metabotropic glutamate receptor 4' Humans Q14833 unknown 2
+GLU DB00142 'Glutamate receptor ionotropic, kainate 4' Humans Q16099 unknown 3
+GLU DB00142 'Glutamate receptor ionotropic, kainate 5' Humans Q16478 unknown 4
+GLU DB00142 'Metabotropic glutamate receptor 7' Humans Q14831 unknown 5
+GLU DB00142 'Metabotropic glutamate receptor 8' Humans O00222 unknown 6
+GLU DB00142 'Excitatory amino acid transporter 5' Humans O00341 unknown 7
+GLU DB00142 5-oxoprolinase Humans O14841 unknown 8
+GLU DB00142 'Phosphoribosylformylglycinamidine synthase' Humans O15067 unknown 9
+GLU DB00142 'Branched-chain-amino-acid aminotransferase, mitochondrial' Humans O15382 unknown 10
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 2D' Humans O15399 unknown 11
+GLU DB00142 'Glutaminase kidney isoform, mitochondrial' Humans O94925 unknown 12
+GLU DB00142 'Aspartate aminotransferase, mitochondrial' Humans P00505 unknown 13
+GLU DB00142 'Bifunctional glutamate/proline--tRNA ligase' Humans P07814 unknown 14
+GLU DB00142 'Asparagine synthetase [glutamine-hydrolyzing]' Humans P08243 unknown 15
+GLU DB00142 'Glutamine synthetase' Humans P15104 unknown 16
+GLU DB00142 'Aspartate aminotransferase, cytoplasmic' Humans P17174 unknown 17
+GLU DB00142 'Tyrosine aminotransferase' Humans P17735 unknown 18
+GLU DB00142 'Alanine aminotransferase 1' Humans P24298 unknown 19
+GLU DB00142 'Vitamin K-dependent gamma-carboxylase' Humans P38435 unknown 20
+GLU DB00142 'Excitatory amino acid transporter 1' Humans P43003 unknown 21
+GLU DB00142 'Excitatory amino acid transporter 2' Humans P43004 unknown 22
+GLU DB00142 'Excitatory amino acid transporter 3' Humans P43005 unknown 23
+GLU DB00142 'Glutamate--cysteine ligase catalytic subunit' Humans P48506 unknown 24
+GLU DB00142 'Excitatory amino acid transporter 4' Humans P48664 unknown 25
+GLU DB00142 'Glutamate dehydrogenase 2, mitochondrial' Humans P49448 unknown 26
+GLU DB00142 'GMP synthase [glutamine-hydrolyzing]' Humans P49915 unknown 27
+GLU DB00142 'Branched-chain-amino-acid aminotransferase, cytosolic' Humans P54687 unknown 28
+GLU DB00142 '4-aminobutyrate aminotransferase, mitochondrial' Humans P80404 unknown 29
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 1' Humans Q05586 unknown 30
+GLU DB00142 'Folylpolyglutamate synthase, mitochondrial' Humans Q05932 unknown 31
+GLU DB00142 'Glutamyl aminopeptidase' Humans Q07075 unknown 32
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 2A' Humans Q12879 unknown 33
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 2B' Humans Q13224 unknown 34
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 2C' Humans Q14957 unknown 35
+GLU DB00142 'Nondiscriminating glutamyl-tRNA synthetase EARS2, mitochondrial' Humans Q5JPH6 unknown 36
+GLU DB00142 'Glutamine-dependent NAD(+) synthetase' Humans Q6IA69 unknown 37
+GLU DB00142 'N-acetylglutamate synthase, mitochondrial' Humans Q8N159 unknown 38
+GLU DB00142 'Kynurenine/alpha-aminoadipate aminotransferase, mitochondrial' Humans Q8N5Z0 unknown 39
+GLU DB00142 'Glutamate receptor ionotropic, NMDA 3A' Humans Q8TCU5 unknown 40
+GLU DB00142 'Alanine aminotransferase 2' Humans Q8TD30 unknown 41
+GLU DB00142 'Alpha-aminoadipic semialdehyde synthase, mitochondrial' Humans Q9UDR5 unknown 42
+GLU DB00142 'Glutaminase liver isoform, mitochondrial' Humans Q9UI32 unknown 43
+GLU DB00142 'Aspartyl aminopeptidase' Humans Q9ULA0 unknown 44
+GLU DB00142 'Cystine/glutamate transporter' Humans Q9UPY5 unknown 45
+GLU DB00142 'Carboxypeptidase Q' Humans Q9Y646 unknown 46
+GLU DB00142 'Phosphoserine aminotransferase' Humans Q9Y617 unknown 47
+GLU DB00142 'Glutamate dehydrogenase 1, mitochondrial' Humans P00367 unknown 48
+GLU DB00142 'Glutamate receptor ionotropic, kainate 1' Humans P39086 unknown 49
+GLU DB00142 'Glutamate receptor 1' Humans P42261 unknown 50
+GLU DB00142 'Glutamate--cysteine ligase regulatory subunit' Humans P48507 unknown 51
+GLU DB00142 'Glutamate carboxypeptidase 2' Humans Q04609 unknown 52
+GLU DB00142 'Glutamate decarboxylase 2' Humans Q05329 unknown 53
+GLU DB00142 'Glutamate decarboxylase 1' Humans Q99259 unknown 54
+GLU DB00142 Formimidoyltransferase-cyclodeaminase Humans O95954 unknown 55
+GLU DB00142 'Glutamate receptor 2' Humans P42262 unknown 56
+GLU DB00142 'Glutamate receptor 3' Humans P42263 unknown 57
+GLU DB00142 'Glutamate receptor 4' Humans P48058 unknown 58
+GLU DB00142 'Delta-1-pyrroline-5-carboxylate synthase' Humans P54886 unknown 59
+GLU DB00142 'Glutamate receptor ionotropic, kainate 2' Humans Q13002 unknown 60
+GLU DB00142 'Glutamate receptor ionotropic, kainate 3' Humans Q13003 unknown 61
+GLU DB00142 'Aspartate aminotransferase, cytoplasmic' Humans P17174 unknown 62
+GLU DB00142 'Aspartate aminotransferase, mitochondrial' Humans P00505 unknown 63
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+GLU N N 3.805 2.340 1
+GLU CA C 5.104 1.590 2
+GLU C C 6.404 2.340 3
+GLU O O 7.702 1.590 4
+GLU CB C 5.104 0.090 5
+GLU CG C 6.404 -0.660 6
+GLU CD C 6.404 -2.160 7
+GLU OE1 O 7.702 -2.910 8
+GLU OE2 O 5.104 -2.910 9
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+GLU CA N SINGLE BEGINDASH 1
+GLU CA C SINGLE NONE 2
+GLU CA CB SINGLE NONE 3
+GLU C O DOUBLE NONE 4
+GLU CB CG SINGLE NONE 6
+GLU CG CD SINGLE NONE 7
+GLU CD OE1 DOUBLE NONE 8
+GLU CD OE2 SINGLE NONE 9
+#
+_pdbe_chem_comp_substructure.comp_id GLU
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+GLU O F1 1
+GLU C F1 1
+GLU CA F1 1
+GLU N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id GLU
+_pdbe_chem_comp_rdkit_properties.exactmw 147.053
+_pdbe_chem_comp_rdkit_properties.amw 147.130
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 5
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 4
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 5
+_pdbe_chem_comp_rdkit_properties.NumHBD 3
+_pdbe_chem_comp_rdkit_properties.NumHBA 5
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 10
+_pdbe_chem_comp_rdkit_properties.NumAtoms 19
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 5
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.600
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 70.385
+_pdbe_chem_comp_rdkit_properties.tpsa 100.620
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -0.737
+_pdbe_chem_comp_rdkit_properties.CrippenMR 32.481
+_pdbe_chem_comp_rdkit_properties.chi0v 4.580
+_pdbe_chem_comp_rdkit_properties.chi1v 2.040
+_pdbe_chem_comp_rdkit_properties.chi2v 0.476
+_pdbe_chem_comp_rdkit_properties.chi3v 0.476
+_pdbe_chem_comp_rdkit_properties.chi4v 0.161
+_pdbe_chem_comp_rdkit_properties.chi0n 13.580
+_pdbe_chem_comp_rdkit_properties.chi1n 6.251
+_pdbe_chem_comp_rdkit_properties.chi2n 0.476
+_pdbe_chem_comp_rdkit_properties.chi3n 0.476
+_pdbe_chem_comp_rdkit_properties.chi4n 0.161
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -1.100
+_pdbe_chem_comp_rdkit_properties.kappa1 1.945
+_pdbe_chem_comp_rdkit_properties.kappa2 3.838
+_pdbe_chem_comp_rdkit_properties.kappa3 3.849
+_pdbe_chem_comp_rdkit_properties.Phi 0.746
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+GLU UniChem DrugBank DB00142
+GLU UniChem 'Guide to Pharmacology' 1369
+GLU UniChem 'KEGG LIGAND' C00025
+GLU UniChem ChEBI 16015
+GLU UniChem ZINC ZINC000001482113
+GLU UniChem eMolecules 477277
+GLU UniChem fdasrs 3KX376GY7L
+GLU UniChem PharmGKB PA449776
+GLU UniChem HMDB HMDB0000148
+GLU UniChem PubChem 44272391
+GLU UniChem NMRShiftDB 60006046
+GLU UniChem LINCS LSM-36375
+GLU UniChem ACTor 10549-13-0
+GLU UniChem ACTor 24938-00-9
+GLU UniChem BindingDb 17657
+GLU UniChem 'EPA CompTox Dashboard' DTXSID5020659
+GLU UniChem DrugCentral 1310
+GLU UniChem MetaboLights MTBLC16015
+GLU UniChem BRENDA 110999
+GLU UniChem BRENDA 1163
+GLU UniChem BRENDA 124071
+GLU UniChem BRENDA 124799
+GLU UniChem BRENDA 145025
+GLU UniChem BRENDA 145029
+GLU UniChem BRENDA 145938
+GLU UniChem BRENDA 145941
+GLU UniChem BRENDA 155461
+GLU UniChem BRENDA 202
+GLU UniChem BRENDA 229573
+GLU UniChem BRENDA 229575
+GLU UniChem BRENDA 297
+GLU UniChem BRENDA 3205
+GLU UniChem BRENDA 343
+GLU UniChem BRENDA 41
+GLU UniChem BRENDA 56579
+GLU UniChem ChemicalBook CB02130578
+GLU UniChem ChemicalBook CB4355560
+GLU UniChem DailyMed 'GLUTAMIC ACID'
+GLU UniChem ClinicalTrials 'GLUTAMIC ACID'
+GLU UniChem ClinicalTrials 'L-GLUTAMIC ACID'
+GLU UniChem ClinicalTrials NSC-143503
+GLU UniChem rxnorm 'GLUTAMIC ACID'
+GLU UniChem MedChemExpress HY-14608
+GLU UniChem 'Probes And Drugs' PD008882
+GLU UniChem CCDC LGLUAC
+GLU UniChem Nikkaji J9.171E
+GLU UniChem SureChEMBL SCHEMBL2202
+GLU UniChem 'PubChem TPHARMA' 15297417
+GLU UniChem 'PubChem TPHARMA' 16918839
+GLU UniChem PubChem 33032
+GLU UniChem PubChem 88747398
+GLU UniChem Mcule MCULE-7782530856
+GLU UniChem Mcule MCULE-9447720868
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+GLU N 1.010 -0.362 -1.562 ETKDGv3 1
+GLU CA 0.787 0.247 -0.248 ETKDGv3 2
+GLU C 2.091 0.403 0.490 ETKDGv3 3
+GLU O 2.492 1.549 0.826 ETKDGv3 4
+GLU CB -0.197 -0.600 0.584 ETKDGv3 5
+GLU CG -1.587 -0.719 -0.061 ETKDGv3 6
+GLU CD -2.306 0.595 -0.080 ETKDGv3 7
+GLU OE1 -2.394 1.252 -1.151 ETKDGv3 8
+GLU OE2 -2.854 1.101 1.094 ETKDGv3 9
+GLU H 1.491 -1.284 -1.444 ETKDGv3 11
+GLU H2 1.647 0.257 -2.114 ETKDGv3 12
+GLU HA 0.347 1.258 -0.398 ETKDGv3 13
+GLU HB2 -0.305 -0.156 1.599 ETKDGv3 14
+GLU HB3 0.217 -1.624 0.714 ETKDGv3 15
+GLU HG2 -2.193 -1.440 0.528 ETKDGv3 16
+GLU HG3 -1.502 -1.126 -1.092 ETKDGv3 17
+GLU HE2 -3.333 1.994 1.101 ETKDGv3 18
+GLU HXT 3.733 -0.625 1.300 ETKDGv3 19
+#

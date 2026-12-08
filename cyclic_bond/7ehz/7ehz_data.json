@@ -1,0 +1,79 @@
+{
+  "dialect": "alphafold3",
+  "version": 4,
+  "name": "7EHZ",
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GSGFTSKDTYLSHFNPRDYLEKYYKFGSRHSAESQILKHLLKNLFKIFCLDGVKGDLLIDIGSGPTIYQLLSACESFKEIVVTDYSDQNLQELEKWLKKEPAAFDWSPVVTYVCDLEGNRVKGPEKEEKLRQAVKQVLKCDVTQSQPLGAVPLPPADCVLSTLCLDAACPDLPTYCRALRNLGSLLKPGGFLVIMDALKSSYYMIGEQKFSSLPLGREAVEAAVKEAGYTIEWFEVISQSYSSTMANNEGLFSLVARKL",
+        "modifications": []
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "XFPYRPXX",
+        "modifications": [
+          {
+            "ptmType": "GLY-WO-N",
+            "ptmPosition": 1
+          },
+          {
+            "ptmType": "DI8",
+            "ptmPosition": 7
+          },
+          {
+            "ptmType": "MEA",
+            "ptmPosition": 2
+          },
+          {
+            "ptmType": "XA6-WO-OXT",
+            "ptmPosition": 8
+          }
+        ],
+        "unpairedMsa": ">query\nXFPYRPXX\n",
+        "pairedMsa": ">query\nXFPYRPXX\n",
+        "templates": []
+      }
+    },
+    {
+      "ligand": {
+        "id": "C",
+        "ccdCodes": [
+          "CYS"
+        ]
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "bondedAtomPairs": [
+    [
+      [
+        "C",
+        1,
+        "SG"
+      ],
+      [
+        "B",
+        1,
+        "CA"
+      ]
+    ],
+    [
+      [
+        "C",
+        1,
+        "N"
+      ],
+      [
+        "B",
+        8,
+        "C"
+      ]
+    ]
+  ],
+  "userCCDPath": "combined_ccd.cif"
+}

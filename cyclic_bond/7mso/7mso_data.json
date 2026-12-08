@@ -1,0 +1,102 @@
+{
+  "dialect": "alphafold3",
+  "version": 4,
+  "name": "7MSO",
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GAHMDCHLSDMLQQLHSVNASKPSERGLVRQEEAEDPACIPIFWVSKWVDYSDKYGLGYQLCDNSVGVLFNDSTRLILYNDGDSLQYIERDGTESYLTVSSHPNSLMKKITLLKYFRNYMSEHLLKAGANITPREGDELARLPYLRTWFRTRSAIILHLSNGSVQINFFQDHTKLILCPLMAAVTYIDEKRDFRTYRLSLLEEYGCCKELASRLRYARTMVDKLLSSRSASNRLKAS",
+        "modifications": []
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "XXSX",
+        "modifications": [
+          {
+            "ptmType": "ZO1",
+            "ptmPosition": 1
+          },
+          {
+            "ptmType": "TPO-WO-OXT",
+            "ptmPosition": 4
+          },
+          {
+            "ptmType": "GLN",
+            "ptmPosition": 2
+          }
+        ],
+        "unpairedMsa": ">query\nXXSX\n",
+        "pairedMsa": ">query\nXXSX\n",
+        "templates": []
+      }
+    },
+    {
+      "ligand": {
+        "id": "C",
+        "ccdCodes": [
+          "ZNY-WO-OXT"
+        ]
+      }
+    },
+    {
+      "protein": {
+        "id": "D",
+        "sequence": "X",
+        "modifications": [
+          {
+            "ptmType": "MLL",
+            "ptmPosition": 1
+          }
+        ],
+        "unpairedMsa": ">query\nX\n",
+        "pairedMsa": ">query\nX\n",
+        "templates": []
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "bondedAtomPairs": [
+    [
+      [
+        "C",
+        1,
+        "N"
+      ],
+      [
+        "B",
+        4,
+        "C"
+      ]
+    ],
+    [
+      [
+        "C",
+        1,
+        "C"
+      ],
+      [
+        "D",
+        1,
+        "N"
+      ]
+    ],
+    [
+      [
+        "C",
+        1,
+        "C50"
+      ],
+      [
+        "B",
+        2,
+        "NE2"
+      ]
+    ]
+  ],
+  "userCCDPath": "combined_ccd.cif"
+}

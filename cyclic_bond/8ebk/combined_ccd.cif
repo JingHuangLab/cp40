@@ -1,0 +1,687 @@
+data_LEU-WO-OXT
+#
+_chem_comp.id LEU-WO-OXT
+_chem_comp.name LEUCINE
+_chem_comp.type 'L-PEPTIDE LINKING'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C6 H13 N O'
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 1999-07-08
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 131.173
+_chem_comp.one_letter_code L
+_chem_comp.three_letter_code LEU
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details ?
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code ?
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site EBI
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+LEU N N N 0 1 N N N Y Y N 16.293 15.907 52.123 -1.661 0.627 -0.406 N LEU 1
+LEU CA CA C 0 1 N N S Y N N 15.121 16.772 51.804 -0.205 0.441 -0.467 CA LEU 2
+LEU C C C 0 1 N N N Y N Y 13.865 15.975 51.517 0.180 -0.055 -1.836 C LEU 3
+LEU O O O 0 1 N N N Y N Y 12.808 16.576 51.643 -0.591 -0.731 -2.474 O LEU 4
+LEU CB CB C 0 1 N N N N N N 15.395 17.657 50.575 0.221 -0.583 0.585 CB LEU 5
+LEU CG CG C 0 1 N N N N N N 16.407 18.798 50.632 -0.170 -0.079 1.976 CG LEU 6
+LEU CD1 CD1 C 0 1 N N N N N N 16.398 19.395 52.065 0.256 -1.104 3.029 CD1 LEU 7
+LEU CD2 CD2 C 0 1 N N N N N N 17.792 18.247 50.210 0.526 1.254 2.250 CD2 LEU 8
+LEU H H H 0 1 N N N Y Y N 17.138 16.443 52.316 -2.077 -0.272 -0.592 H LEU 10
+LEU H2 HN2 H 0 1 N Y N Y Y N 16.454 15.223 51.383 -1.884 0.858 0.550 H2 LEU 11
+LEU HA HA H 0 1 N N N Y N N 14.962 17.396 52.714 0.291 1.391 -0.271 HA LEU 12
+LEU HB2 1HB H 0 1 N N N N N N 15.673 16.990 49.725 1.301 -0.722 0.540 HB2 LEU 13
+LEU HB3 2HB H 0 1 N N N N N N 14.421 18.076 50.228 -0.275 -1.534 0.390 HB3 LEU 14
+LEU HG HG H 0 1 N N N N N N 16.148 19.623 49.927 -1.250 0.058 2.021 HG LEU 15
+LEU HD11 1HD1 H 0 0 N N N N N N 17.137 20.228 52.106 -0.022 -0.745 4.019 HD11 LEU 16
+LEU HD12 2HD1 H 0 0 N N N N N N 15.379 19.710 52.390 -0.240 -2.055 2.833 HD12 LEU 17
+LEU HD13 3HD1 H 0 0 N N N N N N 16.577 18.624 52.850 1.336 -1.243 2.984 HD13 LEU 18
+LEU HD21 1HD2 H 0 0 N N N N N N 18.531 19.080 50.251 1.606 1.115 2.205 HD21 LEU 19
+LEU HD22 2HD2 H 0 0 N N N N N N 18.105 17.366 50.817 0.222 1.984 1.500 HD22 LEU 20
+LEU HD23 3HD2 H 0 0 N N N N N N 17.768 17.745 49.214 0.247 1.613 3.241 HD23 LEU 21
+LEU HXT HXT H 0 1 N Y N Y N Y 13.089 14.286 51.031 1.630 -0.064 -3.226 HXT LEU 22
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+LEU N CA SING N N 1
+LEU N H SING N N 2
+LEU N H2 SING N N 3
+LEU CA C SING N N 4
+LEU CA CB SING N N 5
+LEU CA HA SING N N 6
+LEU C O DOUB N N 7
+LEU CB CG SING N N 9
+LEU CB HB2 SING N N 10
+LEU CB HB3 SING N N 11
+LEU CG CD1 SING N N 12
+LEU CG CD2 SING N N 13
+LEU CG HG SING N N 14
+LEU CD1 HD11 SING N N 15
+LEU CD1 HD12 SING N N 16
+LEU CD1 HD13 SING N N 17
+LEU CD2 HD21 SING N N 18
+LEU CD2 HD22 SING N N 19
+LEU CD2 HD23 SING N N 20
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+LEU SMILES ACDLabs 10.04 'O=C(O)C(N)CC(C)C'
+LEU SMILES_CANONICAL CACTVS 3.341 'CC(C)C[C@H](N)C(O)=O'
+LEU SMILES CACTVS 3.341 'CC(C)C[CH](N)C(O)=O'
+LEU SMILES_CANONICAL 'OpenEye OEToolkits' 1.5.0 'CC(C)C[C@@H](C(=O)O)N'
+LEU SMILES 'OpenEye OEToolkits' 1.5.0 'CC(C)CC(C(=O)O)N'
+LEU InChI InChI 1.03 'InChI=1S/C6H13NO2/c1-4(2)3-5(7)6(8)9/h4-5H,3,7H2,1-2H3,(H,8,9)/t5-/m0/s1'
+LEU InChIKey InChI 1.03 ROHFNLRQFUQHCH-YFKPBYRVSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+LEU 'SYSTEMATIC NAME' ACDLabs 10.04 L-leucine
+LEU 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.5.0 '(2S)-2-amino-4-methyl-pentanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+LEU 'Create component' 1999-07-08 EBI
+LEU 'Modify descriptor' 2011-06-04 RCSB
+LEU 'Modify backbone' 2023-11-03 PDBE
+LEU 'Modify PCM' 2024-09-27 PDBE
+#
+_pdbx_chem_comp_pcm.pcm_id 1
+_pdbx_chem_comp_pcm.comp_id LEU
+_pdbx_chem_comp_pcm.modified_residue_id LYS
+_pdbx_chem_comp_pcm.type Leucylation
+_pdbx_chem_comp_pcm.category 'Amino acid'
+_pdbx_chem_comp_pcm.position 'Amino-acid side chain'
+_pdbx_chem_comp_pcm.polypeptide_position 'Any position'
+_pdbx_chem_comp_pcm.comp_id_linking_atom C
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom NZ
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession ?
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession ?
+#
+_pdbe_chem_comp_drugbank_details.comp_id LEU
+_pdbe_chem_comp_drugbank_details.drugbank_id DB00149
+_pdbe_chem_comp_drugbank_details.type 'small molecule'
+_pdbe_chem_comp_drugbank_details.name Leucine
+_pdbe_chem_comp_drugbank_details.description 'An essential branched-chain amino acid important for hemoglobin formation.'
+_pdbe_chem_comp_drugbank_details.cas_number 61-90-5
+_pdbe_chem_comp_drugbank_details.mechanism_of_action
+'This group of essential amino acids are identified as the branched-chain amino acids, BCAAs. Because this arrangement of carbon atoms cannot be made by humans, these amino acids are an essential element in the diet. The catabolism of all three compounds initiates in muscle and yields NADH and FADH2 which can be utilized for ATP generation. The catabolism of all three of these amino acids uses the same enzymes in the first two steps. The first step in each case is a transamination using a single BCAA aminotransferase, with a-ketoglutarate as amine acceptor. As a result, three different a-keto acids are produced and are oxidized using a common branched-chain a-keto acid dehydrogenase, yielding the three different CoA derivatives. Subsequently the metabolic pathways diverge, producing many intermediates. The principal product from valine is propionylCoA, the glucogenic precursor of succinyl-CoA. Isoleucine catabolism terminates with production of acetylCoA and propionylCoA; thus isoleucine is both glucogenic and ketogenic. Leucine gives rise to acetylCoA and acetoacetylCoA, and is thus classified as strictly ketogenic. There are a number of genetic diseases associated with faulty catabolism of the BCAAs. The most common defect is in the branched-chain a-keto acid dehydrogenase. Since there is only one dehydrogenase enzyme for all three amino acids, all three a-keto acids accumulate and are excreted in the urine. The disease is known as Maple syrup urine disease because of the characteristic odor of the urine in afflicted individuals. Mental retardation in these cases is extensive. Unfortunately, since these are essential amino acids, they cannot be heavily restricted in the diet; ultimately, the life of afflicted individuals is short and development is abnormal The main neurological problems are due to poor formation of myelin in the CNS.'
+#
+loop_
+_pdbe_chem_comp_synonyms.comp_id
+_pdbe_chem_comp_synonyms.name
+_pdbe_chem_comp_synonyms.provenance
+_pdbe_chem_comp_synonyms.type
+LEU '(2S)-2-Amino-4-methylpentanoic acid' DrugBank ?
+LEU '(2S)-alpha-2-Amino-4-methylvaleric acid' DrugBank ?
+LEU (2S)-alpha-Leucine DrugBank ?
+LEU (S)-(+)-Leucine DrugBank ?
+LEU (S)-Leucine DrugBank ?
+LEU '2-Amino-4-methylvaleric acid' DrugBank ?
+LEU L DrugBank ?
+LEU L-Leucine DrugBank ?
+LEU Leu DrugBank ?
+LEU Leucine DrugBank ?
+#
+_pdbe_chem_comp_drugbank_classification.comp_id LEU
+_pdbe_chem_comp_drugbank_classification.drugbank_id DB00149
+_pdbe_chem_comp_drugbank_classification.parent 'Leucine and derivatives'
+_pdbe_chem_comp_drugbank_classification.kingdom 'Organic compounds'
+_pdbe_chem_comp_drugbank_classification.class 'Carboxylic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.superclass 'Organic acids and derivatives'
+_pdbe_chem_comp_drugbank_classification.description
+'This compound belongs to the class of organic compounds known as leucine and derivatives. These are compounds containing leucine or a derivative thereof resulting from reaction of leucine at the amino group or the carboxy group, or from the replacement of any hydrogen of glycine by a heteroatom.'
+#
+loop_
+_pdbe_chem_comp_drugbank_targets.comp_id
+_pdbe_chem_comp_drugbank_targets.drugbank_id
+_pdbe_chem_comp_drugbank_targets.name
+_pdbe_chem_comp_drugbank_targets.organism
+_pdbe_chem_comp_drugbank_targets.uniprot_id
+_pdbe_chem_comp_drugbank_targets.pharmacologically_active
+_pdbe_chem_comp_drugbank_targets.ordinal
+LEU DB00149 'Leucine--tRNA ligase, mitochondrial' Humans Q15031 unknown 1
+LEU DB00149 'tRNA wybutosine-synthesizing protein 4' Humans O60294 unknown 2
+LEU DB00149 'Leucine carboxyl methyltransferase 1' Humans Q9UIC8 unknown 3
+LEU DB00149 'Leucine--tRNA ligase, cytoplasmic' Humans Q9P2J5 unknown 4
+LEU DB00149 'Branched-chain-amino-acid aminotransferase, mitochondrial' Humans O15382 unknown 5
+LEU DB00149 'Branched-chain-amino-acid aminotransferase, cytosolic' Humans P54687 unknown 6
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+LEU N N 4.299 1.500 1
+LEU CA C 5.598 0.750 2
+LEU C C 6.897 1.500 3
+LEU O O 8.196 0.750 4
+LEU CB C 5.598 -0.750 5
+LEU CG C 4.299 -1.500 6
+LEU CD1 C 4.299 -3.000 7
+LEU CD2 C 3.000 -0.750 8
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+LEU CA N SINGLE BEGINDASH 1
+LEU CA C SINGLE NONE 2
+LEU CA CB SINGLE NONE 3
+LEU C O DOUBLE NONE 4
+LEU CB CG SINGLE NONE 6
+LEU CG CD1 SINGLE NONE 7
+LEU CG CD2 SINGLE NONE 8
+#
+_pdbe_chem_comp_substructure.comp_id LEU
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+LEU O F1 1
+LEU C F1 1
+LEU CA F1 1
+LEU N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id LEU
+_pdbe_chem_comp_rdkit_properties.exactmw 131.095
+_pdbe_chem_comp_rdkit_properties.amw 131.175
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 6
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 9
+_pdbe_chem_comp_rdkit_properties.NumAtoms 22
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.833
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 73.327
+_pdbe_chem_comp_rdkit_properties.tpsa 63.320
+_pdbe_chem_comp_rdkit_properties.CrippenClogP 0.444
+_pdbe_chem_comp_rdkit_properties.CrippenMR 35.066
+_pdbe_chem_comp_rdkit_properties.chi0v 4.264
+_pdbe_chem_comp_rdkit_properties.chi1v 1.882
+_pdbe_chem_comp_rdkit_properties.chi2v 0.437
+_pdbe_chem_comp_rdkit_properties.chi3v 0.437
+_pdbe_chem_comp_rdkit_properties.chi4v 0.169
+_pdbe_chem_comp_rdkit_properties.chi0n 17.264
+_pdbe_chem_comp_rdkit_properties.chi1n 8.185
+_pdbe_chem_comp_rdkit_properties.chi2n 0.437
+_pdbe_chem_comp_rdkit_properties.chi3n 0.437
+_pdbe_chem_comp_rdkit_properties.chi4n 0.169
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 1.115
+_pdbe_chem_comp_rdkit_properties.kappa2 3.455
+_pdbe_chem_comp_rdkit_properties.kappa3 3.968
+_pdbe_chem_comp_rdkit_properties.Phi 0.428
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+LEU UniChem DrugBank DB00149
+LEU UniChem 'Guide to Pharmacology' 3312
+LEU UniChem 'KEGG LIGAND' C00123
+LEU UniChem ChEBI 15603
+LEU UniChem ChEBI 57427
+LEU UniChem ZINC ZINC000003645145
+LEU UniChem eMolecules 514488
+LEU UniChem fdasrs GMW67QNF9C
+LEU UniChem SureChEMBL SCHEMBL3889
+LEU UniChem HMDB HMDB0000687
+LEU UniChem 'PubChem TPHARMA' 15146625
+LEU UniChem NMRShiftDB 20026342
+LEU UniChem ACTor 21675-61-6
+LEU UniChem ACTor 25248-98-0
+LEU UniChem ACTor 70-45-1
+LEU UniChem Recon 'leu_L'
+LEU UniChem DrugCentral 1557
+LEU UniChem MetaboLights MTBLC15603
+LEU UniChem MetaboLights MTBLC57427
+LEU UniChem BRENDA 113715
+LEU UniChem BRENDA 124073
+LEU UniChem BRENDA 124800
+LEU UniChem BRENDA 127
+LEU UniChem BRENDA 145030
+LEU UniChem BRENDA 145056
+LEU UniChem BRENDA 145944
+LEU UniChem BRENDA 145970
+LEU UniChem BRENDA 229581
+LEU UniChem BRENDA 260104
+LEU UniChem BRENDA 260438
+LEU UniChem BRENDA 421
+LEU UniChem BRENDA 424
+LEU UniChem BRENDA 46202
+LEU UniChem BRENDA 641
+LEU UniChem BRENDA 95409
+LEU UniChem Rhea 57427
+LEU UniChem ChemicalBook CB64796923
+LEU UniChem ChemicalBook CB8742186
+LEU UniChem DailyMed LEUCINE
+LEU UniChem ClinicalTrials L-LEUCINE
+LEU UniChem ClinicalTrials LEUCINE
+LEU UniChem rxnorm LEUCINE
+LEU UniChem MedChemExpress HY-N0486
+LEU UniChem 'Probes And Drugs' PD008452
+LEU UniChem CCDC LEUCIN
+LEU UniChem 'PubChem TPHARMA' 15218991
+LEU UniChem PubChem 6106
+LEU UniChem PubChem 7045798
+LEU UniChem Mcule MCULE-4930237913
+LEU UniChem ACTor 71000-80-1
+LEU UniChem Nikkaji J1.167C
+LEU UniChem BindingDb 50219348
+LEU UniChem 'EPA CompTox Dashboard' DTXSID9023203
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+LEU N 2.131 1.616 -0.722 ETKDGv3 1
+LEU CA 1.231 0.762 0.055 ETKDGv3 2
+LEU C 1.991 -0.430 0.567 ETKDGv3 3
+LEU O 2.649 -1.154 -0.228 ETKDGv3 4
+LEU CB 0.039 0.325 -0.825 ETKDGv3 5
+LEU CG -0.997 -0.575 -0.104 ETKDGv3 6
+LEU CD1 -2.032 -1.089 -1.113 ETKDGv3 7
+LEU CD2 -1.708 0.165 1.039 ETKDGv3 8
+LEU H 1.608 2.479 -1.001 ETKDGv3 10
+LEU H2 2.902 1.941 -0.093 ETKDGv3 11
+LEU HA 0.854 1.349 0.921 ETKDGv3 12
+LEU HB2 0.439 -0.218 -1.710 ETKDGv3 13
+LEU HB3 -0.479 1.232 -1.209 ETKDGv3 14
+LEU HG -0.482 -1.464 0.321 ETKDGv3 15
+LEU HD11 -2.755 -1.767 -0.612 ETKDGv3 16
+LEU HD12 -1.530 -1.663 -1.921 ETKDGv3 17
+LEU HD13 -2.590 -0.242 -1.568 ETKDGv3 18
+LEU HD21 -2.512 -0.470 1.467 ETKDGv3 19
+LEU HD22 -0.998 0.391 1.860 ETKDGv3 20
+LEU HD23 -2.158 1.113 0.673 ETKDGv3 21
+LEU HXT 2.447 -1.553 2.282 ETKDGv3 22
+#
+
+data_MK8-WO-OXT
+#
+_chem_comp.id MK8-WO-OXT
+_chem_comp.name 2-methyl-L-norleucine
+_chem_comp.type 'L-peptide linking'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C7 H15 N O'
+_chem_comp.mon_nstd_parent_comp_id LEU
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 2010-04-16
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 145.199
+_chem_comp.one_letter_code L
+_chem_comp.three_letter_code MK8
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code 3MK8
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site RCSB
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+MK8 C C C 0 1 N N N Y N Y 8.622 -1.151 -8.108 1.985 -0.419 -0.058 C MK8 1
+MK8 N N N 0 1 N N N Y Y N 8.403 -1.737 -5.778 0.633 1.427 -0.877 N MK8 2
+MK8 O O O 0 1 N N N Y N Y 7.967 -1.505 -9.087 2.007 -1.609 0.151 O MK8 3
+MK8 CA CA C 0 1 N N S Y N N 7.941 -0.782 -6.794 0.704 0.354 0.124 CA MK8 4
+MK8 CB CB C 0 1 N N N N N N 8.353 0.634 -6.352 -0.489 -0.587 -0.051 CB MK8 5
+MK8 CD CD C 0 1 N N N N N N 8.390 1.576 -8.735 -2.981 -0.721 -0.165 CD MK8 6
+MK8 CE CE C 0 1 N N N N N N 7.778 2.634 -9.639 -4.280 0.086 -0.105 CE MK8 7
+MK8 CG CG C 0 1 N N N N N N 7.841 1.713 -7.315 -1.788 0.220 0.010 CG MK8 8
+MK8 CB1 CB1 C 0 1 N N N N N N 6.423 -0.861 -6.956 0.672 0.964 1.527 CB1 MK8 9
+MK8 H HN H 0 1 N N N Y Y N 7.974 -1.524 -4.900 1.375 2.097 -0.742 HN MK8 11
+MK8 H2 HNA H 0 1 N Y N Y Y N 8.152 -2.665 -6.054 0.653 1.049 -1.813 HNA MK8 12
+MK8 HB HB H 0 1 N N N N N N 7.932 0.826 -5.354 -0.418 -1.088 -1.016 HB MK8 13
+MK8 HBA HBA H 0 1 N N N N N N 9.451 0.685 -6.320 -0.486 -1.330 0.746 HBA MK8 14
+MK8 HD HD H 0 1 N N N N N N 9.482 1.704 -8.715 -2.978 -1.465 0.632 HD MK8 15
+MK8 HDA HDA H 0 1 N N N N N N 8.141 0.578 -9.125 -2.910 -1.223 -1.130 HDA MK8 16
+MK8 HE HE H 0 1 N N N N N N 8.181 2.525 -10.657 -5.130 -0.585 -0.229 HE MK8 17
+MK8 HEA HEA H 0 1 N N N N N N 6.685 2.509 -9.662 -4.352 0.587 0.861 HEA MK8 18
+MK8 HEB HEB H 0 1 N N N N N N 8.025 3.634 -9.252 -4.284 0.829 -0.901 HEB MK8 19
+MK8 HG HG H 0 1 N N N N N N 8.147 2.694 -6.923 -1.859 0.721 0.975 HG MK8 20
+MK8 HGA HGA H 0 1 N N N N N N 6.745 1.636 -7.363 -1.791 0.963 -0.787 HGA MK8 21
+MK8 HB1 HB1 H 0 1 N N N N N N 5.938 -0.594 -6.006 1.522 1.634 1.652 HB1 MK8 22
+MK8 HB1A HB1A H 0 0 N N N N N N 6.101 -0.161 -7.741 -0.254 1.523 1.659 HB1A MK8 23
+MK8 HB1B HB1B H 0 0 N N N N N N 6.137 -1.885 -7.238 0.724 0.168 2.270 HB1B MK8 24
+MK8 HXT HXT H 0 1 N Y N Y N Y 10.318 -1.341 -9.077 3.899 -0.324 -0.550 HXT MK8 25
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+MK8 C CA SING N N 1
+MK8 N H SING N N 3
+MK8 N H2 SING N N 4
+MK8 O C DOUB N N 5
+MK8 CA N SING N N 6
+MK8 CA CB SING N N 7
+MK8 CB HB SING N N 8
+MK8 CB HBA SING N N 9
+MK8 CD CG SING N N 10
+MK8 CD HD SING N N 11
+MK8 CD HDA SING N N 12
+MK8 CE CD SING N N 13
+MK8 CE HE SING N N 14
+MK8 CE HEA SING N N 15
+MK8 CE HEB SING N N 16
+MK8 CG CB SING N N 17
+MK8 CG HG SING N N 18
+MK8 CG HGA SING N N 19
+MK8 CB1 CA SING N N 20
+MK8 CB1 HB1 SING N N 21
+MK8 CB1 HB1A SING N N 22
+MK8 CB1 HB1B SING N N 23
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+MK8 SMILES ACDLabs 12.01 'O=C(O)C(N)(CCCC)C'
+MK8 SMILES_CANONICAL CACTVS 3.370 'CCCC[C@](C)(N)C(O)=O'
+MK8 SMILES CACTVS 3.370 'CCCC[C](C)(N)C(O)=O'
+MK8 SMILES_CANONICAL 'OpenEye OEToolkits' 1.7.0 'CCCC[C@@](C)(C(=O)O)N'
+MK8 SMILES 'OpenEye OEToolkits' 1.7.0 'CCCCC(C)(C(=O)O)N'
+MK8 InChI InChI 1.03 'InChI=1S/C7H15NO2/c1-3-4-5-7(2,8)6(9)10/h3-5,8H2,1-2H3,(H,9,10)/t7-/m0/s1'
+MK8 InChIKey InChI 1.03 LKZQHZQXROBVOO-ZETCQYMHSA-N
+#
+loop_
+_pdbx_chem_comp_identifier.comp_id
+_pdbx_chem_comp_identifier.type
+_pdbx_chem_comp_identifier.program
+_pdbx_chem_comp_identifier.program_version
+_pdbx_chem_comp_identifier.identifier
+MK8 'SYSTEMATIC NAME' ACDLabs 12.01 2-methyl-L-norleucine
+MK8 'SYSTEMATIC NAME' 'OpenEye OEToolkits' 1.7.0 '(2S)-2-azanyl-2-methyl-hexanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+MK8 'Create component' 2010-04-16 RCSB
+MK8 'Modify descriptor' 2011-06-04 RCSB
+MK8 'Other modification' 2017-03-01 RCSB
+MK8 'Modify backbone' 2023-11-03 PDBE
+MK8 'Modify PCM' 2024-09-27 PDBE
+#
+loop_
+_pdbx_chem_comp_pcm.pcm_id
+_pdbx_chem_comp_pcm.comp_id
+_pdbx_chem_comp_pcm.modified_residue_id
+_pdbx_chem_comp_pcm.type
+_pdbx_chem_comp_pcm.category
+_pdbx_chem_comp_pcm.position
+_pdbx_chem_comp_pcm.polypeptide_position
+_pdbx_chem_comp_pcm.comp_id_linking_atom
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession
+1 MK8 LEU Norleucine 'Named protein modification' 'Amino-acid side chain' 'Any position' ? ? ? ?
+2 MK8 LEU Methylation 'Named protein modification' 'Amino-acid backbone' 'Any position' ? ? ? ?
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+MK8 C C 8.799 0.291 1
+MK8 N N 6.201 -1.209 2
+MK8 O O 10.098 -0.459 3
+MK8 CA C 7.500 -0.459 4
+MK8 CB C 6.750 0.840 5
+MK8 CD C 4.500 2.139 6
+MK8 CE C 3.000 2.139 7
+MK8 CG C 5.250 0.840 8
+MK8 CB1 C 8.250 -1.758 9
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+MK8 C CA SINGLE NONE 1
+MK8 O C DOUBLE NONE 3
+MK8 CA N SINGLE NONE 4
+MK8 CA CB SINGLE NONE 5
+MK8 CD CG SINGLE NONE 6
+MK8 CE CD SINGLE NONE 7
+MK8 CG CB SINGLE NONE 8
+MK8 CA CB1 SINGLE BEGINDASH 9
+#
+_pdbe_chem_comp_substructure.comp_id MK8
+_pdbe_chem_comp_substructure.substructure_name peptide
+_pdbe_chem_comp_substructure.id F1
+_pdbe_chem_comp_substructure.substructure_type fragment
+_pdbe_chem_comp_substructure.substructure_smiles NCC=O
+_pdbe_chem_comp_substructure.substructure_inchis InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2
+_pdbe_chem_comp_substructure.substructure_inchikeys LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+MK8 O F1 1
+MK8 C F1 1
+MK8 CA F1 1
+MK8 N F1 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id MK8
+_pdbe_chem_comp_rdkit_properties.exactmw 145.110
+_pdbe_chem_comp_rdkit_properties.amw 145.202
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 3
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 7
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 10
+_pdbe_chem_comp_rdkit_properties.NumAtoms 25
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.857
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 82.502
+_pdbe_chem_comp_rdkit_properties.tpsa 63.320
+_pdbe_chem_comp_rdkit_properties.CrippenClogP 0.979
+_pdbe_chem_comp_rdkit_properties.CrippenMR 39.753
+_pdbe_chem_comp_rdkit_properties.chi0v 4.764
+_pdbe_chem_comp_rdkit_properties.chi1v 2.132
+_pdbe_chem_comp_rdkit_properties.chi2v 0.601
+_pdbe_chem_comp_rdkit_properties.chi3v 0.601
+_pdbe_chem_comp_rdkit_properties.chi4v 0.173
+_pdbe_chem_comp_rdkit_properties.chi0n 19.764
+_pdbe_chem_comp_rdkit_properties.chi1n 9.435
+_pdbe_chem_comp_rdkit_properties.chi2n 0.601
+_pdbe_chem_comp_rdkit_properties.chi3n 0.601
+_pdbe_chem_comp_rdkit_properties.chi4n 0.173
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 1.221
+_pdbe_chem_comp_rdkit_properties.kappa2 3.562
+_pdbe_chem_comp_rdkit_properties.kappa3 2.824
+_pdbe_chem_comp_rdkit_properties.Phi 0.435
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+MK8 UniChem ZINC ZINC000017288888
+MK8 UniChem SureChEMBL SCHEMBL162337
+MK8 UniChem Nikkaji J995.325F
+MK8 UniChem 'PubChem TPHARMA' 16007668
+MK8 UniChem PubChem 10953650
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+MK8 C 2.270 0.394 -1.032 ETKDGv3 1
+MK8 N 1.716 0.305 1.333 ETKDGv3 2
+MK8 O 2.431 -0.153 -2.158 ETKDGv3 3
+MK8 CA 1.375 -0.246 0.012 ETKDGv3 4
+MK8 CB -0.092 0.116 -0.356 ETKDGv3 5
+MK8 CD -2.591 -0.142 0.138 ETKDGv3 6
+MK8 CE -2.973 1.338 0.150 ETKDGv3 7
+MK8 CG -1.159 -0.393 0.636 ETKDGv3 8
+MK8 CB1 1.602 -1.777 0.007 ETKDGv3 9
+MK8 H 1.201 -0.214 2.080 ETKDGv3 11
+MK8 H2 2.732 0.141 1.522 ETKDGv3 12
+MK8 HB -0.171 1.223 -0.418 ETKDGv3 13
+MK8 HBA -0.322 -0.290 -1.367 ETKDGv3 14
+MK8 HD -3.294 -0.687 0.804 ETKDGv3 15
+MK8 HDA -2.717 -0.551 -0.888 ETKDGv3 16
+MK8 HE -4.051 1.443 -0.095 ETKDGv3 17
+MK8 HEA -2.391 1.901 -0.610 ETKDGv3 18
+MK8 HEB -2.795 1.778 1.154 ETKDGv3 19
+MK8 HG -1.047 -1.488 0.775 ETKDGv3 20
+MK8 HGA -1.030 0.093 1.627 ETKDGv3 21
+MK8 HB1 2.686 -2.005 0.102 ETKDGv3 22
+MK8 HB1A 1.087 -2.265 0.860 ETKDGv3 23
+MK8 HB1B 1.228 -2.230 -0.937 ETKDGv3 24
+MK8 HXT 3.443 2.079 -1.480 ETKDGv3 25
+#

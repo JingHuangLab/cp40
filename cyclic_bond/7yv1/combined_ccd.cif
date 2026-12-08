@@ -1,0 +1,618 @@
+data_7VN-WO-OXT
+#
+_chem_comp.id 7VN-WO-OXT
+_chem_comp.name '(2S)-2-cyclopentyl-2-(methylamino)ethanoic acid'
+_chem_comp.type 'L-peptide linking'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C8 H15 N O'
+_chem_comp.mon_nstd_parent_comp_id ALA
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 2021-10-29
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 157.210
+_chem_comp.one_letter_code A
+_chem_comp.three_letter_code 7VN
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code 7VO3
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site PDBJ
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+7VN N N N 0 1 N N N Y Y N -19.111 -11.954 41.654 -1.273 1.489 0.296 N 7VN 1
+7VN C C C 0 1 N N N Y N Y -19.682 -13.891 43.094 -1.460 -0.919 0.032 C 7VN 2
+7VN O O O 0 1 N N N Y N Y -19.867 -13.671 44.288 -2.540 -0.793 0.558 O 7VN 3
+7VN CA CA C 0 1 N N S Y N N -18.581 -13.134 42.345 -0.589 0.288 -0.201 CA 7VN 4
+7VN CB CB C 0 1 N N N N N N -17.416 -12.806 43.278 0.737 0.112 0.542 CB 7VN 5
+7VN CG1 CG1 C 0 1 N N N N N N -16.767 -14.020 43.967 1.465 -1.143 0.031 CG1 7VN 6
+7VN CG2 CG2 C 0 1 N N N N N N -16.263 -12.057 42.592 1.667 1.309 0.255 CG2 7VN 7
+7VN CD1 CD1 C 0 1 N N N N N N -15.324 -14.038 43.448 2.812 -0.665 -0.549 CD1 7VN 8
+7VN CD2 CD2 C 0 1 N N N N N N -15.017 -12.574 43.276 3.080 0.680 0.170 CD2 7VN 9
+7VN CN CN C 0 1 N N N N N N -19.750 -10.959 42.519 -2.188 2.032 -0.717 CN 7VN 10
+7VN H H H 0 1 N Y N Y Y N -18.353 -11.508 41.177 -1.762 1.296 1.158 H1 7VN 11
+7VN HA H4 H 0 1 N N N Y N N -18.191 -13.819 41.578 -0.395 0.396 -1.268 H4 7VN 12
+7VN H5 H5 H 0 1 N N N N N N -17.805 -12.151 44.071 0.555 0.028 1.614 H5 7VN 13
+7VN H6 H6 H 0 1 N N N N N N -16.784 -13.900 45.060 1.638 -1.836 0.854 H6 7VN 14
+7VN H7 H7 H 0 1 N N N N N N -17.290 -14.948 43.691 0.874 -1.627 -0.746 H7 7VN 15
+7VN H8 H8 H 0 1 N N N N N N -16.364 -10.971 42.736 1.401 1.780 -0.691 H8 7VN 16
+7VN H9 H9 H 0 1 N N N N N N -16.238 -12.283 41.516 1.620 2.033 1.069 H9 7VN 17
+7VN H10 H10 H 0 1 N N N N N N -15.254 -14.573 42.490 3.601 -1.383 -0.322 H10 7VN 18
+7VN H11 H11 H 0 1 N N N N N N -14.645 -14.503 44.178 2.732 -0.516 -1.626 H11 7VN 19
+7VN H12 H12 H 0 1 N N N N N N -14.127 -12.426 42.647 3.747 1.308 -0.421 H12 7VN 20
+7VN H13 H13 H 0 1 N N N N N N -14.864 -12.083 44.248 3.488 0.511 1.166 H13 7VN 21
+7VN H14 H14 H 0 1 N N N N N N -20.111 -10.119 41.908 -1.624 2.296 -1.611 H14 7VN 22
+7VN H15 H15 H 0 1 N N N N N N -20.598 -11.421 43.045 -2.937 1.281 -0.969 H15 7VN 23
+7VN H16 H16 H 0 1 N N N N N N -19.020 -10.590 43.254 -2.681 2.920 -0.323 H16 7VN 24
+7VN HXT HXT H 0 1 N Y N Y N Y -21.054 -15.194 43.005 -1.629 -2.880 -0.175 H17 7VN 26
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+7VN N CA SING N N 1
+7VN N CN SING N N 2
+7VN CA C SING N N 3
+7VN CA CB SING N N 4
+7VN CG2 CD2 SING N N 5
+7VN CG2 CB SING N N 6
+7VN C O DOUB N N 7
+7VN CD2 CD1 SING N N 8
+7VN CB CG1 SING N N 9
+7VN CD1 CG1 SING N N 10
+7VN N H SING N N 11
+7VN CA HA SING N N 12
+7VN CB H5 SING N N 13
+7VN CG1 H6 SING N N 14
+7VN CG1 H7 SING N N 15
+7VN CG2 H8 SING N N 16
+7VN CG2 H9 SING N N 17
+7VN CD1 H10 SING N N 18
+7VN CD1 H11 SING N N 19
+7VN CD2 H12 SING N N 20
+7VN CD2 H13 SING N N 21
+7VN CN H14 SING N N 22
+7VN CN H15 SING N N 23
+7VN CN H16 SING N N 24
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+7VN InChI InChI 1.03 'InChI=1S/C8H15NO2/c1-9-7(8(10)11)6-4-2-3-5-6/h6-7,9H,2-5H2,1H3,(H,10,11)/t7-/m0/s1'
+7VN InChIKey InChI 1.03 WPRPSYRCLINFTF-ZETCQYMHSA-N
+7VN SMILES_CANONICAL CACTVS 3.385 'CN[C@@H](C1CCCC1)C(O)=O'
+7VN SMILES CACTVS 3.385 'CN[CH](C1CCCC1)C(O)=O'
+7VN SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CN[C@@H](C1CCCC1)C(=O)O'
+7VN SMILES 'OpenEye OEToolkits' 2.0.7 'CNC(C1CCCC1)C(=O)O'
+#
+_pdbx_chem_comp_identifier.comp_id 7VN
+_pdbx_chem_comp_identifier.type 'SYSTEMATIC NAME'
+_pdbx_chem_comp_identifier.program 'OpenEye OEToolkits'
+_pdbx_chem_comp_identifier.program_version 2.0.7
+_pdbx_chem_comp_identifier.identifier '(2~{S})-2-cyclopentyl-2-(methylamino)ethanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+7VN 'Create component' 2021-10-29 PDBJ
+7VN 'Initial release' 2023-07-26 RCSB
+7VN 'Modify backbone' 2023-11-03 PDBE
+7VN 'Modify PCM' 2024-09-27 PDBE
+#
+_pdbx_chem_comp_pcm.pcm_id 1
+_pdbx_chem_comp_pcm.comp_id 7VN
+_pdbx_chem_comp_pcm.modified_residue_id ?
+_pdbx_chem_comp_pcm.type None
+_pdbx_chem_comp_pcm.category 'Non-standard residue'
+_pdbx_chem_comp_pcm.position 'Amino-acid side chain and backbone'
+_pdbx_chem_comp_pcm.polypeptide_position 'Any position'
+_pdbx_chem_comp_pcm.comp_id_linking_atom ?
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom ?
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession ?
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession ?
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+7VN N N 3.805 1.297 1
+7VN C C 6.404 1.297 2
+7VN O O 6.404 2.797 3
+7VN CA C 5.104 0.547 4
+7VN CB C 5.104 -0.953 5
+7VN CG1 C 6.318 -1.835 6
+7VN CG2 C 3.891 -1.835 7
+7VN CD1 C 5.854 -3.262 8
+7VN CD2 C 4.354 -3.262 9
+7VN CN C 3.805 2.797 10
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+7VN CA N SINGLE BEGINDASH 1
+7VN N CN SINGLE NONE 2
+7VN CA C SINGLE NONE 3
+7VN CA CB SINGLE NONE 4
+7VN CG2 CD2 SINGLE NONE 5
+7VN CG2 CB SINGLE NONE 6
+7VN C O DOUBLE NONE 7
+7VN CD2 CD1 SINGLE NONE 8
+7VN CB CG1 SINGLE NONE 9
+7VN CD1 CG1 SINGLE NONE 10
+#
+loop_
+_pdbe_chem_comp_substructure.comp_id
+_pdbe_chem_comp_substructure.substructure_name
+_pdbe_chem_comp_substructure.id
+_pdbe_chem_comp_substructure.substructure_type
+_pdbe_chem_comp_substructure.substructure_smiles
+_pdbe_chem_comp_substructure.substructure_inchis
+_pdbe_chem_comp_substructure.substructure_inchikeys
+7VN MurckoScaffold S1 scaffold C1CCCC1 InChI=1S/C5H10/c1-2-4-5-3-1/h1-5H2 RGSFGYAAUTVSQA-UHFFFAOYSA-N
+7VN cyclopentane F1 fragment C1CCCC1 InChI=1S/C5H10/c1-2-4-5-3-1/h1-5H2 RGSFGYAAUTVSQA-UHFFFAOYSA-N
+7VN peptide F2 fragment NCC=O InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2 LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+7VN CB S1 1
+7VN CG1 S1 1
+7VN CG2 S1 1
+7VN CD1 S1 1
+7VN CD2 S1 1
+7VN CB F1 1
+7VN CG2 F1 1
+7VN CD2 F1 1
+7VN CD1 F1 1
+7VN CG1 F1 1
+7VN O F2 1
+7VN C F2 1
+7VN CA F2 1
+7VN N F2 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id 7VN
+_pdbe_chem_comp_rdkit_properties.exactmw 157.110
+_pdbe_chem_comp_rdkit_properties.amw 157.213
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 3
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 2
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 4
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 3
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 11
+_pdbe_chem_comp_rdkit_properties.NumAtoms 26
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 3
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 0
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.875
+_pdbe_chem_comp_rdkit_properties.NumRings 1
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 1
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 1
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 88.013
+_pdbe_chem_comp_rdkit_properties.tpsa 49.330
+_pdbe_chem_comp_rdkit_properties.CrippenClogP 0.849
+_pdbe_chem_comp_rdkit_properties.CrippenMR 42.442
+_pdbe_chem_comp_rdkit_properties.chi0v 5.264
+_pdbe_chem_comp_rdkit_properties.chi1v 2.605
+_pdbe_chem_comp_rdkit_properties.chi2v 0.979
+_pdbe_chem_comp_rdkit_properties.chi3v 0.979
+_pdbe_chem_comp_rdkit_properties.chi4v 0.541
+_pdbe_chem_comp_rdkit_properties.chi0n 20.264
+_pdbe_chem_comp_rdkit_properties.chi1n 9.961
+_pdbe_chem_comp_rdkit_properties.chi2n 0.979
+_pdbe_chem_comp_rdkit_properties.chi3n 0.979
+_pdbe_chem_comp_rdkit_properties.chi4n 0.541
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -0.570
+_pdbe_chem_comp_rdkit_properties.kappa1 1.434
+_pdbe_chem_comp_rdkit_properties.kappa2 3.715
+_pdbe_chem_comp_rdkit_properties.kappa3 1.928
+_pdbe_chem_comp_rdkit_properties.Phi 0.484
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+7VN UniChem SureChEMBL SCHEMBL5679173
+7VN UniChem PubChem 23589229
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+7VN N 1.666 -0.549 -0.010 ETKDGv3 1
+7VN C 1.217 1.831 0.507 ETKDGv3 2
+7VN O 1.302 1.738 1.762 ETKDGv3 3
+7VN CA 0.837 0.633 -0.330 ETKDGv3 4
+7VN CB -0.676 0.321 -0.196 ETKDGv3 5
+7VN CG1 -1.130 -0.147 1.185 ETKDGv3 6
+7VN CG2 -1.148 -0.774 -1.148 ETKDGv3 7
+7VN CD1 -2.433 -0.896 0.941 ETKDGv3 8
+7VN CD2 -2.410 -1.355 -0.517 ETKDGv3 9
+7VN CN 2.998 -0.450 -0.612 ETKDGv3 10
+7VN H 1.791 -0.640 1.026 ETKDGv3 11
+7VN HA 0.994 0.912 -1.398 ETKDGv3 12
+7VN H5 -1.244 1.248 -0.444 ETKDGv3 13
+7VN H6 -1.285 0.712 1.873 ETKDGv3 14
+7VN H7 -0.397 -0.848 1.636 ETKDGv3 15
+7VN H8 -1.357 -0.361 -2.160 ETKDGv3 16
+7VN H9 -0.385 -1.578 -1.240 ETKDGv3 17
+7VN H10 -2.527 -1.761 1.632 ETKDGv3 18
+7VN H11 -3.294 -0.211 1.105 ETKDGv3 19
+7VN H12 -3.311 -0.977 -1.049 ETKDGv3 20
+7VN H13 -2.399 -2.465 -0.580 ETKDGv3 21
+7VN H14 2.919 -0.427 -1.720 ETKDGv3 22
+7VN H15 3.531 0.457 -0.253 ETKDGv3 23
+7VN H16 3.595 -1.344 -0.333 ETKDGv3 24
+7VN HXT 1.696 3.874 0.434 ETKDGv3 26
+#
+
+data_7WC-WO-OD2
+#
+_chem_comp.id 7WC-WO-OD2
+_chem_comp.name '(3S)-4-(dimethylamino)-3-(methylamino)-4-oxidanylidene-butanoic acid'
+_chem_comp.type 'L-gamma-peptide, C-delta linking'
+_chem_comp.pdbx_type ATOMP
+_chem_comp.formula 'C7 H14 N2 O2'
+_chem_comp.mon_nstd_parent_comp_id ?
+_chem_comp.pdbx_synonyms ?
+_chem_comp.pdbx_formal_charge 0
+_chem_comp.pdbx_initial_date 2021-10-29
+_chem_comp.pdbx_modified_date 2024-09-27
+_chem_comp.pdbx_ambiguous_flag N
+_chem_comp.pdbx_release_status REL
+_chem_comp.pdbx_replaced_by ?
+_chem_comp.pdbx_replaces ?
+_chem_comp.formula_weight 174.198
+_chem_comp.one_letter_code ?
+_chem_comp.three_letter_code 7WC
+_chem_comp.pdbx_model_coordinates_details ?
+_chem_comp.pdbx_model_coordinates_missing_flag N
+_chem_comp.pdbx_ideal_coordinates_details Corina
+_chem_comp.pdbx_ideal_coordinates_missing_flag N
+_chem_comp.pdbx_model_coordinates_db_code 7VO3
+_chem_comp.pdbx_subcomponent_list ?
+_chem_comp.pdbx_processing_site PDBJ
+_chem_comp.pdbx_pcm Y
+#
+loop_
+_chem_comp_atom.comp_id
+_chem_comp_atom.atom_id
+_chem_comp_atom.alt_atom_id
+_chem_comp_atom.type_symbol
+_chem_comp_atom.charge
+_chem_comp_atom.pdbx_align
+_chem_comp_atom.pdbx_aromatic_flag
+_chem_comp_atom.pdbx_leaving_atom_flag
+_chem_comp_atom.pdbx_stereo_config
+_chem_comp_atom.pdbx_backbone_atom_flag
+_chem_comp_atom.pdbx_n_terminal_atom_flag
+_chem_comp_atom.pdbx_c_terminal_atom_flag
+_chem_comp_atom.model_Cartn_x
+_chem_comp_atom.model_Cartn_y
+_chem_comp_atom.model_Cartn_z
+_chem_comp_atom.pdbx_model_Cartn_x_ideal
+_chem_comp_atom.pdbx_model_Cartn_y_ideal
+_chem_comp_atom.pdbx_model_Cartn_z_ideal
+_chem_comp_atom.pdbx_component_atom_id
+_chem_comp_atom.pdbx_component_comp_id
+_chem_comp_atom.pdbx_ordinal
+7WC N N N 0 1 N N N Y Y N -20.421 -14.799 42.417 0.562 1.696 0.268 N 7WC 1
+7WC C C C 0 1 N N N Y N Y -21.310 -17.038 42.866 -1.363 0.215 0.332 C 7WC 2
+7WC O O O 0 1 N N N Y N Y -22.217 -17.606 42.254 -1.816 0.939 1.193 O 7WC 3
+7WC CA CA C 0 1 N N S Y N N -21.439 -15.543 43.179 0.076 0.357 -0.092 CA 7WC 4
+7WC CB CB C 0 1 N N N N N N -22.837 -15.007 42.876 0.923 -0.701 0.617 CB 7WC 5
+7WC CG CG C 0 1 N N N N N N -22.909 -13.529 43.196 2.338 -0.639 0.102 CG 7WC 6
+7WC OD1 OD1 O 0 1 N N N N N N -22.618 -12.697 42.335 2.638 0.168 -0.746 OD1 7WC 7
+7WC CN CN C 0 1 N N N N N N -20.451 -14.954 40.955 0.265 2.667 -0.794 CN 7WC 8
+7WC N1 N1 N 0 1 N N N N N N -20.231 -17.729 43.305 -2.147 -0.718 -0.245 N1 7WC 9
+7WC C2 C2 C 0 1 N N N N N N -20.146 -19.160 43.031 -1.600 -1.593 -1.284 C2 7WC 10
+7WC C3 C3 C 0 1 N N N N N N -19.127 -17.169 44.080 -3.546 -0.856 0.167 C3 7WC 11
+7WC H H H 0 1 N Y N Y Y N -19.522 -15.101 42.736 1.549 1.678 0.476 H1 7WC 12
+7WC HA H3 H 0 1 N N N Y N N -21.247 -15.404 44.253 0.152 0.221 -1.171 H3 7WC 13
+7WC H4 H4 H 0 1 N N N N N N -23.062 -15.160 41.810 0.919 -0.511 1.690 H4 7WC 14
+7WC H5 H5 H 0 1 N N N N N N -23.574 -15.548 43.487 0.508 -1.690 0.421 H5 7WC 15
+7WC H7 H7 H 0 1 N N N N N N -19.647 -14.353 40.505 0.681 2.312 -1.737 H7 7WC 16
+7WC H8 H8 H 0 1 N N N N N N -20.306 -16.013 40.696 -0.815 2.779 -0.892 H8 7WC 17
+7WC H9 H9 H 0 1 N N N N N N -21.423 -14.612 40.570 0.709 3.629 -0.541 H9 7WC 18
+7WC H10 H10 H 0 1 N N N N N N -19.213 -19.560 43.455 -1.185 -2.489 -0.823 H10 7WC 19
+7WC H11 H11 H 0 1 N N N N N N -21.006 -19.672 43.488 -2.393 -1.875 -1.977 H11 7WC 20
+7WC H12 H12 H 0 1 N N N N N N -20.156 -19.326 41.944 -0.814 -1.066 -1.826 H12 7WC 21
+7WC H13 H13 H 0 1 N N N N N N -18.393 -17.959 44.297 -4.073 0.080 -0.015 H13 7WC 22
+7WC H14 H14 H 0 1 N N N N N N -18.643 -16.367 43.503 -4.016 -1.655 -0.405 H14 7WC 23
+7WC H15 H15 H 0 1 N N N N N N -19.513 -16.759 45.025 -3.590 -1.096 1.230 H15 7WC 24
+7WC HD2 HXT H 0 1 N Y N N N N -23.310 -12.210 44.504 4.159 -1.404 0.223 H16 7WC 26
+#
+loop_
+_chem_comp_bond.comp_id
+_chem_comp_bond.atom_id_1
+_chem_comp_bond.atom_id_2
+_chem_comp_bond.value_order
+_chem_comp_bond.pdbx_aromatic_flag
+_chem_comp_bond.pdbx_stereo_config
+_chem_comp_bond.pdbx_ordinal
+7WC CN N SING N N 1
+7WC O C DOUB N N 2
+7WC OD1 CG DOUB N N 3
+7WC N CA SING N N 4
+7WC C CA SING N N 5
+7WC C N1 SING N N 6
+7WC CB CA SING N N 7
+7WC CB CG SING N N 8
+7WC C2 N1 SING N N 9
+7WC N1 C3 SING N N 10
+7WC N H SING N N 11
+7WC CA HA SING N N 12
+7WC CB H4 SING N N 13
+7WC CB H5 SING N N 14
+7WC CN H7 SING N N 15
+7WC CN H8 SING N N 16
+7WC CN H9 SING N N 17
+7WC C2 H10 SING N N 18
+7WC C2 H11 SING N N 19
+7WC C2 H12 SING N N 20
+7WC C3 H13 SING N N 21
+7WC C3 H14 SING N N 22
+7WC C3 H15 SING N N 23
+#
+loop_
+_pdbx_chem_comp_descriptor.comp_id
+_pdbx_chem_comp_descriptor.type
+_pdbx_chem_comp_descriptor.program
+_pdbx_chem_comp_descriptor.program_version
+_pdbx_chem_comp_descriptor.descriptor
+7WC InChI InChI 1.03 'InChI=1S/C7H14N2O3/c1-8-5(4-6(10)11)7(12)9(2)3/h5,8H,4H2,1-3H3,(H,10,11)/t5-/m0/s1'
+7WC InChIKey InChI 1.03 WKRJPGKRIIJGQE-YFKPBYRVSA-N
+7WC SMILES_CANONICAL CACTVS 3.385 'CN[C@@H](CC(O)=O)C(=O)N(C)C'
+7WC SMILES CACTVS 3.385 'CN[CH](CC(O)=O)C(=O)N(C)C'
+7WC SMILES_CANONICAL 'OpenEye OEToolkits' 2.0.7 'CN[C@@H](CC(=O)O)C(=O)N(C)C'
+7WC SMILES 'OpenEye OEToolkits' 2.0.7 'CNC(CC(=O)O)C(=O)N(C)C'
+#
+_pdbx_chem_comp_identifier.comp_id 7WC
+_pdbx_chem_comp_identifier.type 'SYSTEMATIC NAME'
+_pdbx_chem_comp_identifier.program 'OpenEye OEToolkits'
+_pdbx_chem_comp_identifier.program_version 2.0.7
+_pdbx_chem_comp_identifier.identifier '(3~{S})-4-(dimethylamino)-3-(methylamino)-4-oxidanylidene-butanoic acid'
+#
+loop_
+_pdbx_chem_comp_audit.comp_id
+_pdbx_chem_comp_audit.action_type
+_pdbx_chem_comp_audit.date
+_pdbx_chem_comp_audit.processing_site
+7WC 'Create component' 2021-10-29 PDBJ
+7WC 'Initial release' 2023-07-26 RCSB
+7WC 'Modify backbone' 2023-11-03 PDBE
+7WC 'Modify PCM' 2024-09-27 PDBE
+#
+_pdbx_chem_comp_pcm.pcm_id 1
+_pdbx_chem_comp_pcm.comp_id 7WC
+_pdbx_chem_comp_pcm.modified_residue_id ASP
+_pdbx_chem_comp_pcm.type None
+_pdbx_chem_comp_pcm.category 'Non-standard residue'
+_pdbx_chem_comp_pcm.position 'Amino-acid backbone'
+_pdbx_chem_comp_pcm.polypeptide_position C-terminal
+_pdbx_chem_comp_pcm.comp_id_linking_atom ?
+_pdbx_chem_comp_pcm.modified_residue_id_linking_atom ?
+_pdbx_chem_comp_pcm.uniprot_specific_ptm_accession ?
+_pdbx_chem_comp_pcm.uniprot_generic_ptm_accession ?
+#
+loop_
+_software.name
+_software.version
+_software.description
+rdkit 2025.03.3 'Core functionality.'
+pdbeccdutils 1.0.0 'Wrapper to provide 2D templates and molecular fragments.'
+#
+loop_
+_pdbe_chem_comp_atom_depiction.comp_id
+_pdbe_chem_comp_atom_depiction.atom_id
+_pdbe_chem_comp_atom_depiction.element
+_pdbe_chem_comp_atom_depiction.model_Cartn_x
+_pdbe_chem_comp_atom_depiction.model_Cartn_y
+_pdbe_chem_comp_atom_depiction.pdbx_ordinal
+7WC N N 7.702 -1.500 1
+7WC C C 9.002 0.750 2
+7WC O O 9.002 2.250 3
+7WC CA C 7.702 0.000 4
+7WC CB C 6.404 0.750 5
+7WC CG C 5.104 0.000 6
+7WC OD1 O 3.805 0.750 7
+7WC CN C 6.404 -2.250 8
+7WC N1 N 10.301 0.000 9
+7WC C2 C 11.600 0.750 10
+7WC C3 C 10.301 -1.500 11
+#
+loop_
+_pdbe_chem_comp_bond_depiction.comp_id
+_pdbe_chem_comp_bond_depiction.atom_id_1
+_pdbe_chem_comp_bond_depiction.atom_id_2
+_pdbe_chem_comp_bond_depiction.value_order
+_pdbe_chem_comp_bond_depiction.bond_dir
+_pdbe_chem_comp_bond_depiction.pdbx_ordinal
+7WC CN N SINGLE NONE 1
+7WC O C DOUBLE NONE 2
+7WC OD1 CG DOUBLE NONE 3
+7WC N CA SINGLE NONE 4
+7WC C CA SINGLE NONE 5
+7WC C N1 SINGLE NONE 6
+7WC CA CB SINGLE BEGINWEDGE 7
+7WC CB CG SINGLE NONE 8
+7WC C2 N1 SINGLE NONE 9
+7WC N1 C3 SINGLE NONE 10
+#
+loop_
+_pdbe_chem_comp_substructure.comp_id
+_pdbe_chem_comp_substructure.substructure_name
+_pdbe_chem_comp_substructure.id
+_pdbe_chem_comp_substructure.substructure_type
+_pdbe_chem_comp_substructure.substructure_smiles
+_pdbe_chem_comp_substructure.substructure_inchis
+_pdbe_chem_comp_substructure.substructure_inchikeys
+7WC amide F1 fragment CC(N)=O InChI=1S/C2H5NO/c1-2(3)4/h1H3,(H2,3,4) DLFVBJFMPXGRIB-UHFFFAOYSA-N
+7WC peptide F2 fragment NCC=O InChI=1S/C2H5NO/c3-1-2-4/h2H,1,3H2 LYIIBVSRGJSHAV-UHFFFAOYSA-N
+#
+loop_
+_pdbe_chem_comp_substructure_mapping.comp_id
+_pdbe_chem_comp_substructure_mapping.atom_id
+_pdbe_chem_comp_substructure_mapping.substructure_id
+_pdbe_chem_comp_substructure_mapping.substructure_ordinal
+7WC N1 F1 1
+7WC C F1 1
+7WC O F1 1
+7WC CA F1 1
+7WC O F2 1
+7WC C F2 1
+7WC CA F2 1
+7WC N F2 1
+#
+_pdbe_chem_comp_rdkit_properties.comp_id 7WC
+_pdbe_chem_comp_rdkit_properties.exactmw 174.100
+_pdbe_chem_comp_rdkit_properties.amw 174.200
+_pdbe_chem_comp_rdkit_properties.lipinskiHBA 5
+_pdbe_chem_comp_rdkit_properties.lipinskiHBD 2
+_pdbe_chem_comp_rdkit_properties.NumRotatableBonds 7
+_pdbe_chem_comp_rdkit_properties.NumHBD 2
+_pdbe_chem_comp_rdkit_properties.NumHBA 4
+_pdbe_chem_comp_rdkit_properties.NumHeavyAtoms 12
+_pdbe_chem_comp_rdkit_properties.NumAtoms 26
+_pdbe_chem_comp_rdkit_properties.NumHeteroatoms 5
+_pdbe_chem_comp_rdkit_properties.NumAmideBonds 1
+_pdbe_chem_comp_rdkit_properties.FractionCSP3 0.714
+_pdbe_chem_comp_rdkit_properties.NumRings 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticRings 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedRings 0
+_pdbe_chem_comp_rdkit_properties.NumHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAromaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSaturatedHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumAliphaticHeterocycles 0
+_pdbe_chem_comp_rdkit_properties.NumSpiroAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumBridgeheadAtoms 0
+_pdbe_chem_comp_rdkit_properties.NumAtomStereoCenters 1
+_pdbe_chem_comp_rdkit_properties.NumUnspecifiedAtomStereoCenters 0
+_pdbe_chem_comp_rdkit_properties.labuteASA 91.170
+_pdbe_chem_comp_rdkit_properties.tpsa 69.640
+_pdbe_chem_comp_rdkit_properties.CrippenClogP -0.863
+_pdbe_chem_comp_rdkit_properties.CrippenMR 43.795
+_pdbe_chem_comp_rdkit_properties.chi0v 5.619
+_pdbe_chem_comp_rdkit_properties.chi1v 2.480
+_pdbe_chem_comp_rdkit_properties.chi2v 0.738
+_pdbe_chem_comp_rdkit_properties.chi3v 0.738
+_pdbe_chem_comp_rdkit_properties.chi4v 0.332
+_pdbe_chem_comp_rdkit_properties.chi0n 19.619
+_pdbe_chem_comp_rdkit_properties.chi1n 9.336
+_pdbe_chem_comp_rdkit_properties.chi2n 0.738
+_pdbe_chem_comp_rdkit_properties.chi3n 0.738
+_pdbe_chem_comp_rdkit_properties.chi4n 0.332
+_pdbe_chem_comp_rdkit_properties.hallKierAlpha -1.100
+_pdbe_chem_comp_rdkit_properties.kappa1 1.870
+_pdbe_chem_comp_rdkit_properties.kappa2 4.712
+_pdbe_chem_comp_rdkit_properties.kappa3 3.338
+_pdbe_chem_comp_rdkit_properties.Phi 0.734
+#
+loop_
+_pdbe_chem_comp_external_mappings.comp_id
+_pdbe_chem_comp_external_mappings.source
+_pdbe_chem_comp_external_mappings.resource
+_pdbe_chem_comp_external_mappings.resource_id
+7WC UniChem SureChEMBL SCHEMBL24579458
+7WC UniChem PubChem 165174477
+#
+loop_
+_pdbe_chem_comp_rdkit_conformer.comp_id
+_pdbe_chem_comp_rdkit_conformer.atom_id
+_pdbe_chem_comp_rdkit_conformer.Cartn_x_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_y_rdkit
+_pdbe_chem_comp_rdkit_conformer.Cartn_z_rdkit
+_pdbe_chem_comp_rdkit_conformer.rdkit_method
+_pdbe_chem_comp_rdkit_conformer.rdkit_ordinal
+7WC N 1.346 -1.085 -1.028 ETKDGv3 1
+7WC C -0.816 0.005 -0.658 ETKDGv3 2
+7WC O -0.747 0.478 -1.827 ETKDGv3 3
+7WC CA 0.459 -0.494 -0.004 ETKDGv3 4
+7WC CB 1.136 0.641 0.807 ETKDGv3 5
+7WC CG 1.637 1.770 -0.044 ETKDGv3 6
+7WC OD1 0.857 2.698 -0.387 ETKDGv3 7
+7WC CN 2.424 -1.890 -0.446 ETKDGv3 8
+7WC N1 -2.086 0.020 0.035 ETKDGv3 9
+7WC C2 -2.261 -0.651 1.329 ETKDGv3 10
+7WC C3 -3.222 0.705 -0.589 ETKDGv3 11
+7WC H 1.772 -0.341 -1.627 ETKDGv3 12
+7WC HA 0.184 -1.295 0.714 ETKDGv3 13
+7WC H4 1.980 0.231 1.400 ETKDGv3 14
+7WC H5 0.413 1.048 1.546 ETKDGv3 15
+7WC H7 2.953 -2.430 -1.259 ETKDGv3 16
+7WC H8 3.164 -1.247 0.076 ETKDGv3 17
+7WC H9 2.018 -2.649 0.257 ETKDGv3 18
+7WC H10 -3.294 -0.534 1.718 ETKDGv3 19
+7WC H11 -2.064 -1.738 1.217 ETKDGv3 20
+7WC H12 -1.568 -0.220 2.080 ETKDGv3 21
+7WC H13 -4.135 0.657 0.042 ETKDGv3 22
+7WC H14 -3.454 0.233 -1.567 ETKDGv3 23
+7WC H15 -2.971 1.775 -0.750 ETKDGv3 24
+7WC HD2 3.312 2.532 -1.055 ETKDGv3 26
+#
