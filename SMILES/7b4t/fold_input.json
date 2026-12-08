@@ -1,0 +1,26 @@
+{
+  "name": "7B4T",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "GPGSDLGKKLLEAARAGQDDEVRILMANGADVNADDNTGETPLHLAAYEGHLEIVEVLLKTGADVNAEDMMGFTPLHLAAAWGHLEIVEVLLKHGADVNAQDNQGVTPLHLAAYEGHLEFVEVLLKHGADVNAQDKFGKTPFDLAIDNGNEDIAEVLQKAAKLN"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "CCC(C)C1NC(=O)C(CCCNC(=[N+])N)NC(=O)C(C(C)CC)NC(=O)C(CO)NC(=O)C(CCCC[N+])NC(=O)C2CCCN2C(=O)C2CCCN2C(=O)C(C)NC(=O)C(Cc2ccc(O)cc2)NC(=O)C(Cc2ccccc2)NC(=O)C(C)NC(=O)C(CCC(N)=O)NC(=O)CNC(=O)C2CCCN2C(=O)CNC1=O"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "name": "9CDZ",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "QIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDAAQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVNQQESSDSGTSVSEN"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "CSCC[C@@H]1NC(=O)[C@H](CO)NC(=O)[C@H](CCC(=O)[O-])NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](CC(=O)[O-])NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)[O-])NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC1=O)Cc1c[nH]c2c1cccc2)CCCNC(=[NH2+])N)CC(C)C)[C@H](CC)C)CC(=O)[O-])[C@H](O)C)[C@H](O)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

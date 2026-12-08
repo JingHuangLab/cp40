@@ -1,0 +1,26 @@
+{
+  "name": "9GFE",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "TPEVGELIEKVRKAHQETFPALCQLGKYTTNNSSEQRVSLDIDLWDKFSELSTKCIIKTVEFAKQLPGFTTLTIADQITLLKAACLDILILRICTRYTPEQDTMTFSDGLTLNRTQMHNAGFGPLTDLVFAFANQLLPLEMDDAETGLLSAICLICGDRQDLEQPDRVDMLQEPLLEALKVYVRKRRPSRPHMFPKMLMKITDLRSISAKGAERVITLKMEIPGSMPPLIQEMLE"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "CC[C@@H]([C@@H]1NC(=O)[C@H](CCCCN[C@@H](N)NCCCC[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC1=O)CC(C)C)Cc1nc[nH]c1)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)[O-])C)CC(C)C)CC(C)C)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)C)C)Cc1nc[nH]c1)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

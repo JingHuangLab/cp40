@@ -1,0 +1,26 @@
+{
+  "name": "8JJS",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "GSSGGSTEYKLVVVGADGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEKMSKDG"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "CC[C@@H]([C@@H]1NC(=O)[C@H](C)N(C)C(=O)C[C@H](NC(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](Cc2ccccc2)N(C)C(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)CN(C(=O)[C@@H](N(C(=O)CN(C(=O)CN(C1=O)C)C)C)Cc1ccc(cc1)Cl)C)CCc1ccc(cc1)C(F)(F)F)C(=O)N1CCCC1)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

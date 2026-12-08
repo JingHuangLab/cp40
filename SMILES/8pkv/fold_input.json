@@ -1,0 +1,26 @@
+{
+  "name": "8PKV",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "B"
+        ],
+        "sequence": "GHMKPTQVMPSRAPKVGRLIYTAGGYFRQSLSYLEAYNPSDGTWLRLADLQVPRSGLAGCVVGGLLYAVGGRNNSPDGNTDSSALDCYNPMTNQWSPCAPMSVPRNRIGVGVIDGHIYAVGGSHGCIHHNSVERYEPERDEWHLVAPMLTRRIGVGVAVLNRLLYAVGGFDGTNRLNSAECYYPERNEWRMITAMNTIRSGAGVCVLHNCIYAAGGYDGQDQLNSVERYDVATATWTFVAPMKHRRSALGITVHQGRIYVLGGYDGHTFLDSVECYDPDTDTWSEVTRMTSGRSGVGVAVTMEPSRKQIDQQNSTS"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "C"
+        ],
+        "smiles": "[O-]C(=O)CCC1NC(=O)C2CCCN2C(=O)C(CC(=O)[O-])NC(=O)C(CSCc2ccccc2CSCC(NC(=O)C(NC(=O)CNC(=O)C(NC1=O)C(O)C)CCC(=O)[O-])C(=O)N)NC(=O)C(NC(=O)C(NC(=O)C)C)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

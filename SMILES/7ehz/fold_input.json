@@ -1,0 +1,26 @@
+{
+  "name": "7EHZ",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "GSGFTSKDTYLSHFNPRDYLEKYYKFGSRHSAESQILKHLLKNLFKIFCLDGVKGDLLIDIGSGPTIYQLLSACESFKEIVVTDYSDQNLQELEKWLKKEPAAFDWSPVVTYVCDLEGNRVKGPEKEEKLRQAVKQVLKCDVTQSQPLGAVPLPPADCVLSTLCLDAACPDLPTYCRALRNLGSLLKPGGFLVIMDALKSSYYMIGEQKFSSLPLGREAVEAAVKEAGYTIEWFEVISQSYSSTMANNEGLFSLVARKL"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "O=CC1CSCC(=O)N(C)C(Cc2ccccc2)C(=O)N2CCCC2C(=O)NC(Cc2ccc(cc2)O)C(=O)NC(C(=O)N2C(C(=O)N3C(C(=O)NC(C(=O)N1)Cc1ccc(cc1)C(=O)N)Cc1ccccc1C3)CCC2)CCCNC(=[NH2+])N"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

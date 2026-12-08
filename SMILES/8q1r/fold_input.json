@@ -1,0 +1,26 @@
+{
+  "name": "8Q1R",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "PKVGRLIYTAGGYFRQSLSYLEAYNPSNGSWLRLADLQVPRSGLAGCVVGGLLYAVGGRNNSPDGNTDSSALDCYNPMTNQWSPCASMSVPRNRIGVGVIDGHIYAVGGSHGCIHHSSVERYEPERDEWHLVAPMLTRRIGVGVAVLNRLLYAVGGFDGTNRLNSAECYYPERNEWRMITPMNTIRSGAGVCVLHNCIYAAGGYDGQDQLNSVERYDVETETWTFVAPMRHHRSALGITVHQGKIYVLGGYDGHTFLDSVECYDPDSDTWSEVTRMTSGRSGVGVAVTMEPCRKQIDQQNCTC"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "CCOC(=O)CN(c1nc2CCSC[C@H](NC(=O)C)C(=O)N[C@@H](CC(=O)[O-])C(=O)N3CCC[C@H]3C(=O)N[C@@H](CCC(=O)[O-])C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](CSCCc(n1)c2)C(=O)N[C@H](C(=O)N)CC(C)C)CCC(=O)[O-])[C@H](O)C)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

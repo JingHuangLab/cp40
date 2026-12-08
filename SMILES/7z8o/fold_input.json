@@ -1,0 +1,26 @@
+{
+  "name": "7Z8O",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "GSGTNLCPFGEVFNATRFASVYAWNRKRISNCVADYSVLYNSASFSTFKCYGVSPTKLNDLCFTNVYADSFVIRGDEVRQIAPGQTGKIADYNYKLPDDFTGCVIAWNSNNLDSKVGGNYNYLYRLFRKSNLKPFERDISTEIYQAGSTPCNGVEGFNCYFPLQSYGFQPTNGVGYQPYRVVVLSFELLHAPATVCGP"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "Oc1ccc(cc1)CC1NC(=O)C2CCCN2C(=O)C(CSCc2nc3CSCC(NC(=O)C(NC(=O)C(NC(=O)C([NH2+]C(=O)CNC(=O)C(NC(=O)C(NC1=O)C(C)C)C)CCNC(=[NH2+])N)C)C(O)C)C(=O)NC(CC(C)C)C(=O)NC(C(=O)NC(CSCc(n2)n3)C(=O)N)CC(C)(C)C)NC(=O)C"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

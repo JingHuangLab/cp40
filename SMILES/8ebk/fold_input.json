@@ -1,0 +1,26 @@
+{
+  "name": "8EBK",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "MHHHHHHDDDDKRTTSFSTSAQCSTSDSACRILPGEGTQVHPRAPLLQILKVAGAQEEVFTVKEVMHYLGQYIMMKQLYDKQRQHIVHCHDDPLGELLEVGSFSVKNPSPLYEMLKRNLVILATATTDAAQ"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "Clc1ccc(C2=NC(CC(=O)NCCOCCOCCOCCOCCC(=O)NC(CC(C)C)C(=O)NC(C(O)C)C(=O)NC(Cc3ccccc3)C(=O)NC3(C)C(=O)NC(CCC(=O)[O-])C(=O)NC(Cc4ccc(O)cc4)C(=O)NC(Cc4c[nH]c5ccccc45)C(=O)NC(C)C(=O)NC(CCC(=O)N)C(=O)NC(CC(C)C)C(=O)NC(C)(C(=O)NC(CO)C(=O)NC(C)C(=O)NC(C)C(=O)[O-])CCCC=CCCCCCC3)c3n(c(C)nn3)-c3sc(C)c(C)c23)cc1"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

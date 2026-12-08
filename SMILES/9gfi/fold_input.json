@@ -1,0 +1,26 @@
+{
+  "name": "9GFI",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "LTPEVGELIEKVRKAHQETFPALCQLGKYTTNNSSEQRVSLDIDLWDKFSELSTKCIIKTVEFAKQLPGFTTLTIADQITLLKAACLDILILRICTRYTPEQDTMTFSDGLTLNRTQMHNAGFGPLTDLVFAFANQLLPLEMDDAETGLLSAICLICGDRQDLEQPDRVDMLQEPLLEALKVYVRKRRPSRPHMFPKMLMKITDLRSISAKGAERVITLKMEIPGSMPPLIQEMLE"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "[NH3+]CCCCC(C(=O)NC(C(=O)NC(C(=O)NC1CCCCNC(=N)NCCCCC(NC(=O)C(NC(=O)C(NC(=O)C(NC1=O)CCCNC(=N)N)CC(C)C)CC(C)C)C(=O)NC(C(=O)NC)CC[C-](O)O)CC(C)C)C(CC)C)NC(=O)C(Cc1c[nH]cn1)N"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

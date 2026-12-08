@@ -1,0 +1,26 @@
+{
+  "name": "8DNQ",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "B"
+        ],
+        "sequence": "GPLGSEVSNPKKPGRVTNQLQYLHKVVMKALWKHQFAWPFRQPVDAVKLGLPDYHKIIKQPMDMGTIKRRLENNYYWAASECMQDFNTMFTNCYIYNKPTDDIVLMAQTLEKIFLQKVASMPQEEQELVVTIPKN"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "C"
+        ],
+        "smiles": "[NH3+]CCCC[C@@H]1NC(=O)[C@H](CCCCNC(=O)C)NC(=O)[C@H](CO)NC(=O)[C@H](Cc2ccc(cc2)O)NC(=O)[C@@H](NC(=O)CSC[C@H](NC(=O)[C@@H]2CCCN2C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC1=O)Cc1ccc(cc1)O)C)CCCCNC(=O)C)Cc1c[nH]c2c1cccc2)Cc1c[nH]c2c1cccc2)[C@H](O)C)C(C)C)Cc1ccc(cc1)O)C(=O)N)Cc1c[nH]c2c1cccc2"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

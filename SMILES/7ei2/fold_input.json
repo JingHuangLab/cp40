@@ -1,0 +1,26 @@
+{
+  "name": "7EI2",
+  "sequences": [
+    {
+      "protein": {
+        "id": [
+          "A"
+        ],
+        "sequence": "GSGFTSKDTYLSHFNPRDYLEKYYKFGSRHSAESQILKHLLKNLFKIFCLDGVKGDLLIDIGSGPTIYQLLSACESFKEIVVTDYSDQNLQELEKWLKKEPAAFDWSPVVTYVCDLEGNRVKGPEKEEKLRQAVKQVLKCDVTQSQPLGAVPLPPADCVLSTLCLDAACPDLPTYCRALRNLGSLLKPGGFLVIMDALKSSYYMIGEQKFSSLPLGREAVEAAVKEAGYTIEWFEVISQSYSSTMANNEGLFSLVARKL"
+      }
+    },
+    {
+      "ligand": {
+        "id": [
+          "B"
+        ],
+        "smiles": "[NH3+]CCCCC1NC(=O)C(Cc2ccc(cc2)O)NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)N(C)C(=O)CSCC(NC(=O)C(NC(=O)C2N(C(=O)C3N(C1=O)CCC3)Cc1ccccc1C2)Cc1ccc(cc1)C(=O)N)C=O"
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}
