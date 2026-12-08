@@ -1,0 +1,88 @@
+{
+  "dialect": "alphafold3",
+  "version": 3,
+  "name": "8BN1",
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GSTIEEQAKTFLDKFNHEAEDLFYQSSLASWNYNTNITEENVQNMNNAGDKWSAFLKEQSTLAQMYPLQEIQNLTVKLQLQALQQNGSSVLSEDKSKRLNTILNTMSTIYSTGKVCNPDNPQECLLLEPGLNEIMANSLDYNERLWAWESWRSEVGKQLRPLYEEYVVLKNEMARANHYEDYGDYWRGDYEVNGVDGYDYSRGQLIEDVEHTFEEIKPLYEHLHAYVRAKLMNAYPSYISPIGCLPAHLLGDMWGRFWTNLYSLTVPFGQKPNIDVTDAMVDQAWDAQRIFKEAEKFFVSVGLPNMTQGFWENSMLTDPGNVQKAVCHPTAWDLGKGDFRILMCTKVTMDDFLTAHHEMGHIQYDMAYAAQPFLLRNGANEGFHEAVGEIMSLSAATPKHLKSIGLLSPDFQEDNETEINFLLKQALTIVGTLPFTYMLEKWRWMVFKGEIPKDQWMKKWWEMKREIVGVVEPVPHDETYCDPASLFHVSNDYSFIRYYTRTLYQFQFQEALCQAAKHEGPLHKCDISNSTEAGQKLFNMLRLGKSEPWTLALENVVGAKNMNVRPLLNYFEPLFTWLKDQNKNSFVGWSTDWSPYADSSPHHHHHHHH",
+        "modifications": []
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "ACVRSFCSSLLPRIHCAXX",
+        "modifications": [
+          {
+            "ptmType": "4PH",
+            "ptmPosition": 6
+          },
+          {
+            "ptmType": "NH2",
+            "ptmPosition": 18
+          },
+          {
+            "ptmType": "LFI-WO-BR",
+            "ptmPosition": 19
+          }
+        ],
+        "unpairedMsa": ">Original query\nACVRSFCSSLLPRIHCAXX\n",
+        "pairedMsa": ">Original query\nACVRSFCSSLLPRIHCAXX\n",
+        "templates": [
+          {
+            "mmcifPath": "/storage/huanglab/niuky/cyclic/af3_work_dir/alphafold_3.0.1/af3_inputs_peptides_modifications_template_smiles_nomsa_atomworks/cyclic/8bn1/8bn1_template_smiles_chain_D_atomworks.cif",
+            "queryIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "templateIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "bondedAtomPairs": null,
+  "userCCDPath": "LFI-WO-BR.cif"
+}

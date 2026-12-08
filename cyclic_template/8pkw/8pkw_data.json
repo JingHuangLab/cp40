@@ -1,0 +1,80 @@
+{
+  "dialect": "alphafold3",
+  "version": 3,
+  "name": "8PKW",
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GHMKPTQVMPSRAPKVGRLIYTAGGYFRQSLSYLEAYNPSDGTWLRLADLQVPRSGLAGCVVGGLLYAVGGRNNSPDGNTDSSALDCYNPMTNQWSPCAPMSVPRNRIGVGVIDGHIYAVGGSHGCIHHNSVERYEPERDEWHLVAPMLTRRIGVGVAVLNRLLYAVGGFDGTNRLNSAECYYPERNEWRMITAMNTIRSGAGVCVLHNCIYAAGGYDGQDQLNSVERYDVATATWTFVAPMKHRRSALGITVHQGRIYVLGGYDGHTFLDSVECYDPDTDTWSEVTRMTSGRSGVGVAVTMEPSRKQIDQQNSTS",
+        "modifications": []
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "XWRCDPETAECXX",
+        "modifications": [
+          {
+            "ptmType": "ACE",
+            "ptmPosition": 1
+          },
+          {
+            "ptmType": "DAL",
+            "ptmPosition": 9
+          },
+          {
+            "ptmType": "NH2",
+            "ptmPosition": 12
+          },
+          {
+            "ptmType": "ZK2-WO-O1",
+            "ptmPosition": 13
+          }
+        ],
+        "unpairedMsa": ">Original query\nXWRCDPETAECXX\n",
+        "pairedMsa": ">Original query\nXWRCDPETAECXX\n",
+        "templates": [
+          {
+            "mmcif": "data_8pkw_template_smiles_chain_C_atomworks.cif\n#\n_entry.id       8pkw_template_smiles_chain_C_atomworks.cif\n_entry.author   af3_pred_smiles\n_entry.date     2025-10-21\n_entry.time     22:22:09\n#\n_entity_poly.entity_id                      1\n_entity_poly.type                           polypeptide(L)\n_entity_poly.nstd_linkage                   no\n_entity_poly.nstd_monomer                   yes\n_entity_poly.pdbx_seq_one_letter_code       XWRCDPETXECX\n_entity_poly.pdbx_seq_one_letter_code_can   XWRCDPETAECX\n_entity_poly.pdbx_strand_id                 C\n_entity_poly.pdbx_target_identifier         ?\n#\nloop_\n_struct_conn.id \n_struct_conn.conn_type_id \n_struct_conn.pdbx_value_order \n_struct_conn.ptnr1_label_asym_id \n_struct_conn.ptnr2_label_asym_id \n_struct_conn.ptnr1_label_comp_id \n_struct_conn.ptnr2_label_comp_id \n_struct_conn.ptnr1_label_seq_id \n_struct_conn.ptnr2_label_seq_id \n_struct_conn.ptnr1_label_atom_id \n_struct_conn.ptnr2_label_atom_id \n_struct_conn.pdbx_ptnr1_PDB_ins_code \n_struct_conn.pdbx_ptnr2_PDB_ins_code \n1 covale sing C C ACE TRP 1  2  C  N  . .\n2 covale sing C C THR DAL 8  9  C  N  . .\n3 covale sing C C DAL GLU 9  10 C  N  . .\n4 covale sing C C CYS NH2 11 12 C  N  . .\n5 covale sing C C CYS ZK2 4  13 SG C1 . .\n6 covale sing C C CYS ZK2 11 13 SG C8 . .\n#\nloop_\n_chem_comp_bond.pdbx_ordinal \n_chem_comp_bond.comp_id \n_chem_comp_bond.atom_id_1 \n_chem_comp_bond.atom_id_2 \n_chem_comp_bond.value_order \n_chem_comp_bond.pdbx_aromatic_flag \n_chem_comp_bond.pdbx_stereo_config \n1  ACE C  O   DOUB N ?\n2  ACE C  CH3 SING N ?\n3  TRP N  CA  SING N ?\n4  TRP CA C   SING N ?\n5  TRP CA CB  SING N ?\n6  TRP C  O   DOUB N ?\n7  ARG N  CA  SING N ?\n8  ARG CA C   SING N ?\n9  ARG CA CB  SING N ?\n10 ARG C  O   DOUB N ?\n11 ARG CB CG  SING N ?\n12 ARG CG CD  SING N ?\n13 ARG CD NE  SING N ?\n14 ARG NE CZ  SING N ?\n15 ARG CZ NH1 SING N ?\n16 ARG CZ NH2 DOUB N ?\n17 CYS N  CA  SING N ?\n18 CYS CA C   SING N ?\n19 CYS CA CB  SING N ?\n20 CYS C  O   DOUB N ?\n21 CYS CB SG  SING N ?\n22 ASP N  CA  SING N ?\n23 ASP CA C   SING N ?\n24 ASP CA CB  SING N ?\n25 ASP C  O   DOUB N ?\n26 ASP CB CG  SING N ?\n27 ASP CG OD1 DOUB N ?\n28 ASP CG OD2 SING N ?\n29 PRO N  CA  SING N ?\n30 PRO N  CD  SING N ?\n31 PRO CA C   SING N ?\n32 PRO CA CB  SING N ?\n33 PRO C  O   DOUB N ?\n34 PRO CB CG  SING N ?\n35 PRO CG CD  SING N ?\n36 GLU N  CA  SING N ?\n37 GLU CA C   SING N ?\n38 GLU CA CB  SING N ?\n39 GLU C  O   DOUB N ?\n40 GLU CB CG  SING N ?\n41 GLU CG CD  SING N ?\n42 GLU CD OE1 DOUB N ?\n43 GLU CD OE2 SING N ?\n44 THR N  CA  SING N ?\n45 THR CA C   SING N ?\n46 THR CA CB  SING N ?\n47 THR C  O   DOUB N ?\n48 THR CB OG1 SING N ?\n49 THR CB CG2 SING N ?\n50 DAL N  CA  SING N ?\n51 DAL CA CB  SING N ?\n52 DAL CA C   SING N ?\n53 DAL C  O   DOUB N ?\n54 ZK2 C3 C4  DOUB Y ?\n55 ZK2 C2 C3  SING Y ?\n56 ZK2 C4 C5  SING Y ?\n57 ZK2 C1 C2  SING N ?\n58 ZK2 C2 C7  DOUB Y ?\n59 ZK2 C5 C6  DOUB Y ?\n60 ZK2 C6 C7  SING Y ?\n61 ZK2 C7 C8  SING N ?\n#\nloop_\n_atom_site.group_PDB \n_atom_site.type_symbol \n_atom_site.label_atom_id \n_atom_site.label_alt_id \n_atom_site.label_comp_id \n_atom_site.label_asym_id \n_atom_site.label_entity_id \n_atom_site.label_seq_id \n_atom_site.pdbx_PDB_ins_code \n_atom_site.auth_seq_id \n_atom_site.auth_comp_id \n_atom_site.auth_asym_id \n_atom_site.auth_atom_id \n_atom_site.B_iso_or_equiv \n_atom_site.occupancy \n_atom_site.pdbx_formal_charge \n_atom_site.Cartn_x \n_atom_site.Cartn_y \n_atom_site.Cartn_z \n_atom_site.pdbx_PDB_model_num \n_atom_site.id \nHETATM C C   . ACE C 1 1  . 1  ACE C C   79.50431 1.0 +1 -47.8646 29.6622 64.3941 1 1\nHETATM O O   . ACE C 1 1  . 1  ACE C O   80.99675 1.0 ?  -47.7119 28.5179 64.5705 1 2\nHETATM C CH3 . ACE C 1 1  . 1  ACE C CH3 76.65728 1.0 ?  -49.2486 30.2202 64.2471 1 3\nATOM   N N   . TRP C 1 2  . 2  TRP C N   82.50376 1.0 ?  -46.866  30.5379 64.3188 1 4\nATOM   C CA  . TRP C 1 2  . 2  TRP C CA  81.37841 1.0 ?  -45.5706 30.4851 64.8521 1 5\nATOM   C C   . TRP C 1 2  . 2  TRP C C   75.68897 1.0 ?  -44.6005 29.3712 64.5101 1 6\nATOM   O O   . TRP C 1 2  . 2  TRP C O   78.80397 1.0 ?  -43.4405 29.6179 64.5678 1 7\nATOM   C CB  . TRP C 1 2  . 2  TRP C CB  82.29614 1.0 ?  -44.9586 31.8548 64.4946 1 8\nATOM   N N   . ARG C 1 3  . 3  ARG C N   69.84087 1.0 ?  -45.0036 28.1259 64.2336 1 9\nATOM   C CA  . ARG C 1 3  . 3  ARG C CA  62.45546 1.0 ?  -44.0763 27.101  63.9878 1 10\nATOM   C C   . ARG C 1 3  . 3  ARG C C   57.24517 1.0 ?  -44.3482 26.4216 62.6893 1 11\nATOM   O O   . ARG C 1 3  . 3  ARG C O   54.84906 1.0 ?  -45.4573 26.1113 62.4481 1 12\nATOM   C CB  . ARG C 1 3  . 3  ARG C CB  65.98378 1.0 ?  -44.0904 25.9285 64.973  1 13\nATOM   C CG  . ARG C 1 3  . 3  ARG C CG  71.60221 1.0 ?  -44.2994 26.1685 66.3871 1 14\nATOM   C CD  . ARG C 1 3  . 3  ARG C CD  76.27548 1.0 ?  -43.9535 24.9041 67.1165 1 15\nATOM   N NE  . ARG C 1 3  . 3  ARG C NE  76.67421 1.0 ?  -44.6036 24.7494 68.3692 1 16\nATOM   C CZ  . ARG C 1 3  . 3  ARG C CZ  76.34121 1.0 ?  -44.523  23.6308 69.0371 1 17\nATOM   N NH1 . ARG C 1 3  . 3  ARG C NH1 76.2661  1.0 ?  -43.8224 22.5996 68.6456 1 18\nATOM   N NH2 . ARG C 1 3  . 3  ARG C NH2 74.98828 1.0 +1 -45.2125 23.5642 70.1985 1 19\nATOM   N N   . CYS C 1 4  . 4  CYS C N   52.83758 1.0 ?  -43.3084 26.1661 61.9027 1 20\nATOM   C CA  . CYS C 1 4  . 4  CYS C CA  50.74118 1.0 ?  -43.4522 25.4092 60.6964 1 21\nATOM   C C   . CYS C 1 4  . 4  CYS C C   47.24145 1.0 ?  -43.9217 23.9932 61.0145 1 22\nATOM   O O   . CYS C 1 4  . 4  CYS C O   51.27549 1.0 ?  -43.2847 23.3264 61.7506 1 23\nATOM   C CB  . CYS C 1 4  . 4  CYS C CB  55.14279 1.0 ?  -42.1398 25.3416 59.9083 1 24\nATOM   S SG  . CYS C 1 4  . 4  CYS C SG  63.52525 1.0 ?  -42.2806 24.632  58.2945 1 25\nATOM   N N   . ASP C 1 5  . 5  ASP C N   41.84643 1.0 ?  -45.044  23.6022 60.5061 1 26\nATOM   C CA  . ASP C 1 5  . 5  ASP C CA  40.50199 1.0 ?  -45.7172 22.3622 60.6301 1 27\nATOM   C C   . ASP C 1 5  . 5  ASP C C   40.71791 1.0 ?  -45.2393 21.5121 61.8059 1 28\nATOM   O O   . ASP C 1 5  . 5  ASP C O   38.98738 1.0 ?  -44.4718 20.5961 61.6644 1 29\nATOM   C CB  . ASP C 1 5  . 5  ASP C CB  37.64704 1.0 ?  -45.5671 21.7116 59.288  1 30\nATOM   C CG  . ASP C 1 5  . 5  ASP C CG  39.1503  1.0 ?  -46.2859 20.4277 59.1205 1 31\nATOM   O OD1 . ASP C 1 5  . 5  ASP C OD1 40.56099 1.0 ?  -45.7804 19.6266 58.3124 1 32\nATOM   O OD2 . ASP C 1 5  . 5  ASP C OD2 39.36211 1.0 ?  -47.3145 20.2374 59.7583 1 33\nATOM   N N   . PRO C 1 6  . 6  PRO C N   43.87699 1.0 ?  -45.6832 21.8024 63.0529 1 34\nATOM   C CA  . PRO C 1 6  . 6  PRO C CA  43.74039 1.0 ?  -45.3376 20.9684 64.2502 1 35\nATOM   C C   . PRO C 1 6  . 6  PRO C C   46.06079 1.0 ?  -43.9635 21.2598 64.8834 1 36\nATOM   O O   . PRO C 1 6  . 6  PRO C O   47.29558 1.0 ?  -43.5772 20.6871 65.8704 1 37\nATOM   C CB  . PRO C 1 6  . 6  PRO C CB  41.63499 1.0 ?  -46.4154 21.3524 65.2291 1 38\nATOM   C CG  . PRO C 1 6  . 6  PRO C CG  43.76832 1.0 ?  -46.7587 22.8206 64.8557 1 39\nATOM   C CD  . PRO C 1 6  . 6  PRO C CD  43.90562 1.0 ?  -46.5767 22.9    63.3799 1 40\nATOM   N N   . GLU C 1 7  . 7  GLU C N   41.42555 1.0 ?  -43.163  22.1644 64.4093 1 41\nATOM   C CA  . GLU C 1 7  . 7  GLU C CA  40.78736 1.0 ?  -41.8911 22.5904 64.9336 1 42\nATOM   C C   . GLU C 1 7  . 7  GLU C C   39.73349 1.0 ?  -40.8499 21.5064 64.9546 1 43\nATOM   O O   . GLU C 1 7  . 7  GLU C O   43.2183  1.0 ?  -40.5018 20.9584 63.9578 1 44\nATOM   C CB  . GLU C 1 7  . 7  GLU C CB  40.66287 1.0 ?  -41.3942 23.773  64.1081 1 45\nATOM   C CG  . GLU C 1 7  . 7  GLU C CG  49.78678 1.0 ?  -40.22   24.4709 64.7046 1 46\nATOM   C CD  . GLU C 1 7  . 7  GLU C CD  48.60188 1.0 ?  -39.7612 25.6372 63.8872 1 47\nATOM   O OE1 . GLU C 1 7  . 7  GLU C OE1 48.66214 1.0 ?  -38.7358 26.1964 64.2561 1 48\nATOM   O OE2 . GLU C 1 7  . 7  GLU C OE2 49.2217  1.0 ?  -40.3985 25.9901 62.8919 1 49\nATOM   N N   . THR C 1 8  . 8  THR C N   36.56145 1.0 ?  -40.3095 21.2464 66.1801 1 50\nATOM   C CA  . THR C 1 8  . 8  THR C CA  36.48492 1.0 ?  -39.2923 20.2442 66.3739 1 51\nATOM   C C   . THR C 1 8  . 8  THR C C   39.46252 1.0 ?  -37.9367 20.756  65.9768 1 52\nATOM   O O   . THR C 1 8  . 8  THR C O   41.58873 1.0 ?  -37.087  20.0073 65.6098 1 53\nATOM   C CB  . THR C 1 8  . 8  THR C CB  33.88746 1.0 ?  -39.2078 19.7307 67.8139 1 54\nATOM   O OG1 . THR C 1 8  . 8  THR C OG1 32.86695 1.0 ?  -40.1782 20.2732 68.6036 1 55\nATOM   C CG2 . THR C 1 8  . 8  THR C CG2 33.66841 1.0 ?  -39.2611 18.2279 67.8364 1 56\nHETATM N N   . DAL C 1 9  . 9  DAL C N   37.2624  1.0 ?  -37.6963 22.0743 66.0457 1 57\nHETATM C CA  . DAL C 1 9  . 9  DAL C CA  39.89512 1.0 ?  -36.4503 22.6951 65.6135 1 58\nHETATM C CB  . DAL C 1 9  . 9  DAL C CB  39.54584 1.0 ?  -36.3864 24.1256 66.1551 1 59\nHETATM C C   . DAL C 1 9  . 9  DAL C C   38.41996 1.0 ?  -36.2453 22.6976 64.0928 1 60\nHETATM O O   . DAL C 1 9  . 9  DAL C O   43.06103 1.0 ?  -35.2953 23.1708 63.5479 1 61\nATOM   N N   . GLU C 1 10 . 10 GLU C N   37.7528  1.0 ?  -37.1388 22.1215 63.2746 1 62\nATOM   C CA  . GLU C 1 10 . 10 GLU C CA  38.31586 1.0 ?  -37.0285 21.9771 61.8214 1 63\nATOM   C C   . GLU C 1 10 . 10 GLU C C   40.57699 1.0 ?  -37.9692 22.9337 61.1172 1 64\nATOM   O O   . GLU C 1 10 . 10 GLU C O   39.77267 1.0 ?  -39.1532 22.9202 61.2629 1 65\nATOM   C CB  . GLU C 1 10 . 10 GLU C CB  32.92733 1.0 ?  -37.3331 20.5727 61.3446 1 66\nATOM   C CG  . GLU C 1 10 . 10 GLU C CG  32.45991 1.0 ?  -36.21   19.9143 60.6061 1 67\nATOM   C CD  . GLU C 1 10 . 10 GLU C CD  36.64032 1.0 ?  -35.4817 20.8116 59.6299 1 68\nATOM   O OE1 . GLU C 1 10 . 10 GLU C OE1 38.72975 1.0 ?  -35.7942 20.7587 58.4551 1 69\nATOM   O OE2 . GLU C 1 10 . 10 GLU C OE2 36.69237 1.0 ?  -34.5749 21.5527 60.0558 1 70\nATOM   N N   . CYS C 1 11 . 11 CYS C N   41.53965 0.5 ?  -37.4187 23.7741 60.2742 1 71\nATOM   C CA  . CYS C 1 11 . 11 CYS C CA  44.72295 0.5 ?  -38.0906 24.709  59.3834 1 72\nATOM   C C   . CYS C 1 11 . 11 CYS C C   46.8938  0.5 ?  -37.9352 26.1232 59.8335 1 73\nATOM   O O   . CYS C 1 11 . 11 CYS C O   45.91191 0.5 ?  -38.1724 27.0417 59.0983 1 74\nATOM   C CB  . CYS C 1 11 . 11 CYS C CB  48.42183 0.5 ?  -37.5027 24.4474 57.9961 1 75\nATOM   S SG  . CYS C 1 11 . 11 CYS C SG  53.13485 0.5 ?  -38.4634 23.5891 56.7413 1 76\nHETATM N N   . NH2 C 1 12 . 12 NH2 C N   47.49816 1.0 ?  -37.5621 26.34   61.1023 1 77\nHETATM C C1  . ZK2 C 1 13 . 13 ZK2 C C1  68.54248 1.0 ?  -41.8153 22.9687 58.5585 1 78\nHETATM C C2  . ZK2 C 1 13 . 13 ZK2 C C2  72.47768 1.0 ?  -41.7174 22.1806 57.3289 1 79\nHETATM C C3  . ZK2 C 1 13 . 13 ZK2 C C3  76.4082  1.0 ?  -42.8894 21.7775 56.6834 1 80\nHETATM C C4  . ZK2 C 1 13 . 13 ZK2 C C4  78.6102  1.0 ?  -42.8558 21.0812 55.5066 1 81\nHETATM C C5  . ZK2 C 1 13 . 13 ZK2 C C5  78.75332 1.0 ?  -41.5882 20.7627 54.9424 1 82\nHETATM C C6  . ZK2 C 1 13 . 13 ZK2 C C6  76.89759 1.0 ?  -40.4207 21.1457 55.5869 1 83\nHETATM C C7  . ZK2 C 1 13 . 13 ZK2 C C7  71.75159 1.0 ?  -40.4656 21.8396 56.7965 1 84\nHETATM C C8  . ZK2 C 1 13 . 13 ZK2 C C8  63.44045 1.0 +1 -39.1556 22.1988 57.4786 1 85\n#\n_pdbx_audit_revision_history.revision_date   2021-08-03\n#\n",
+            "queryIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "templateIndices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "modelSeeds": [
+    1
+  ],
+  "bondedAtomPairs": null,
+  "userCCDPath": "ZK2-WO-O1.cif"
+}

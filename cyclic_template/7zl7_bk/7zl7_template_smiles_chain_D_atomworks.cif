@@ -1,0 +1,274 @@
+data_7zl7_template_smiles_chain_D_atomworks.cif
+#
+_entry.id       7zl7_template_smiles_chain_D_atomworks.cif
+_entry.author   af3_pred_smiles
+_entry.date     2025-09-26
+_entry.time     10:38:29
+#
+_entity_poly.entity_id                      1
+_entity_poly.type                           polypeptide(L)
+_entity_poly.nstd_linkage                   no
+_entity_poly.nstd_monomer                   yes
+_entity_poly.pdbx_seq_one_letter_code       XDACYTWEXLAWPXX
+_entity_poly.pdbx_seq_one_letter_code_can   XDACYTWEXLAWPXX
+_entity_poly.pdbx_strand_id                 D
+_entity_poly.pdbx_target_identifier         ?
+#
+loop_
+_struct_conn.id 
+_struct_conn.conn_type_id 
+_struct_conn.pdbx_value_order 
+_struct_conn.ptnr1_label_asym_id 
+_struct_conn.ptnr2_label_asym_id 
+_struct_conn.ptnr1_label_comp_id 
+_struct_conn.ptnr2_label_comp_id 
+_struct_conn.ptnr1_label_seq_id 
+_struct_conn.ptnr2_label_seq_id 
+_struct_conn.ptnr1_label_atom_id 
+_struct_conn.ptnr2_label_atom_id 
+_struct_conn.pdbx_ptnr1_PDB_ins_code 
+_struct_conn.pdbx_ptnr2_PDB_ins_code 
+1 covale sing D D ACE ASP 1  2   C  N     . .
+2 covale sing D D GLU LE1 8  9   C  N     . .
+3 covale sing D D LE1 LEU 9  10  C  N     . .
+4 covale sing D D PRO NH2 13 14  C  N     . .
+5 covale sing D O CYS OXE 4  101 SG "C2'" . .
+6 covale sing D O LE1 OXE 9  101 SG "C1'" . .
+#
+loop_
+_chem_comp_bond.pdbx_ordinal 
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+1  ACE C   O     DOUB N ?
+2  ACE C   CH3   SING N ?
+3  ASP N   CA    SING N ?
+4  ASP CA  C     SING N ?
+5  ASP CA  CB    SING N ?
+6  ASP C   O     DOUB N ?
+7  ASP CB  CG    SING N ?
+8  ASP CG  OD1   DOUB N ?
+9  ASP CG  OD2   SING N ?
+10 ALA N   CA    SING N ?
+11 ALA CA  C     SING N ?
+12 ALA CA  CB    SING N ?
+13 ALA C   O     DOUB N ?
+14 CYS N   CA    SING N ?
+15 CYS CA  C     SING N ?
+16 CYS CA  CB    SING N ?
+17 CYS C   O     DOUB N ?
+18 CYS CB  SG    SING N ?
+19 TYR N   CA    SING N ?
+20 TYR CA  C     SING N ?
+21 TYR CA  CB    SING N ?
+22 TYR C   O     DOUB N ?
+23 TYR CB  CG    SING N ?
+24 TYR CG  CD1   DOUB Y ?
+25 TYR CG  CD2   SING Y ?
+26 TYR CD1 CE1   SING Y ?
+27 TYR CD2 CE2   DOUB Y ?
+28 TYR CE1 CZ    DOUB Y ?
+29 TYR CE2 CZ    SING Y ?
+30 TYR CZ  OH    SING N ?
+31 THR N   CA    SING N ?
+32 THR CA  C     SING N ?
+33 THR CA  CB    SING N ?
+34 THR C   O     DOUB N ?
+35 THR CB  OG1   SING N ?
+36 THR CB  CG2   SING N ?
+37 TRP N   CA    SING N ?
+38 TRP CA  C     SING N ?
+39 TRP CA  CB    SING N ?
+40 TRP C   O     DOUB N ?
+41 TRP CB  CG    SING N ?
+42 TRP CG  CD1   DOUB Y ?
+43 TRP CG  CD2   SING Y ?
+44 TRP CD1 NE1   SING Y ?
+45 TRP CD2 CE2   DOUB Y ?
+46 TRP CD2 CE3   SING Y ?
+47 TRP NE1 CE2   SING Y ?
+48 TRP CE2 CZ2   SING Y ?
+49 TRP CE3 CZ3   DOUB Y ?
+50 TRP CZ2 CH2   DOUB Y ?
+51 TRP CZ3 CH2   SING Y ?
+52 GLU N   CA    SING N ?
+53 GLU CA  C     SING N ?
+54 GLU CA  CB    SING N ?
+55 GLU C   O     DOUB N ?
+56 GLU CB  CG    SING N ?
+57 GLU CG  CD    SING N ?
+58 GLU CD  OE1   DOUB N ?
+59 GLU CD  OE2   SING N ?
+60 LE1 O   C     DOUB N ?
+61 LE1 C   CA    SING N ?
+62 LE1 CA  CB    SING N ?
+63 LE1 CA  N     SING N ?
+64 LE1 CB  C9    SING N ?
+65 LE1 CB  C8    SING N ?
+66 LE1 CB  SG    SING N ?
+67 LEU N   CA    SING N ?
+68 LEU CA  C     SING N ?
+69 LEU CA  CB    SING N ?
+70 LEU C   O     DOUB N ?
+71 LEU CB  CG    SING N ?
+72 LEU CG  CD1   SING N ?
+73 LEU CG  CD2   SING N ?
+74 PRO N   CA    SING N ?
+75 PRO N   CD    SING N ?
+76 PRO CA  C     SING N ?
+77 PRO CA  CB    SING N ?
+78 PRO C   O     DOUB N ?
+79 PRO CB  CG    SING N ?
+80 PRO CG  CD    SING N ?
+81 OXE C1  C2    DOUB Y ?
+82 OXE C1  C6    SING Y ?
+83 OXE C1  "C1'" SING N ?
+84 OXE C2  C3    SING Y ?
+85 OXE C2  "C2'" SING N ?
+86 OXE C3  C4    DOUB Y ?
+87 OXE C4  C5    SING Y ?
+88 OXE C5  C6    DOUB Y ?
+#
+loop_
+_atom_site.group_PDB 
+_atom_site.type_symbol 
+_atom_site.label_atom_id 
+_atom_site.label_alt_id 
+_atom_site.label_comp_id 
+_atom_site.label_asym_id 
+_atom_site.label_entity_id 
+_atom_site.label_seq_id 
+_atom_site.pdbx_PDB_ins_code 
+_atom_site.auth_seq_id 
+_atom_site.auth_comp_id 
+_atom_site.auth_asym_id 
+_atom_site.auth_atom_id 
+_atom_site.B_iso_or_equiv 
+_atom_site.occupancy 
+_atom_site.pdbx_formal_charge 
+_atom_site.Cartn_x 
+_atom_site.Cartn_y 
+_atom_site.Cartn_z 
+_atom_site.pdbx_PDB_model_num 
+_atom_site.id 
+HETATM C C     . ACE D 1 1   . 1   ACE D C     28.01807 1.0 +1 21.3485 86.9746 5.1058  1 1
+HETATM O O     . ACE D 1 1   . 1   ACE D O     30.81736 1.0 ?  20.2398 86.8785 4.7335  1 2
+HETATM C CH3   . ACE D 1 1   . 1   ACE D CH3   30.83512 1.0 ?  22.5045 87.1552 4.1392  1 3
+ATOM   N N     . ASP D 1 2   . 2   ASP D N     27.48547 1.0 ?  21.6365 86.9077 6.398   1 4
+ATOM   C CA    . ASP D 1 2   . 2   ASP D CA    25.49707 1.0 ?  20.6524 86.8134 7.4606  1 5
+ATOM   C C     . ASP D 1 2   . 2   ASP D C     34.1016  1.0 ?  20.2585 85.3745 7.7897  1 6
+ATOM   O O     . ASP D 1 2   . 2   ASP D O     40.19886 1.0 ?  20.9453 84.4568 7.4318  1 7
+ATOM   C CB    . ASP D 1 2   . 2   ASP D CB    25.75583 1.0 ?  21.17   87.5304 8.6965  1 8
+ATOM   C CG    . ASP D 1 2   . 2   ASP D CG    40.47601 1.0 ?  20.5975 88.925  8.8381  1 9
+ATOM   O OD1   . ASP D 1 2   . 2   ASP D OD1   43.59197 1.0 ?  19.9523 89.4362 7.9137  1 10
+ATOM   O OD2   . ASP D 1 2   . 2   ASP D OD2   40.37641 1.0 ?  20.8097 89.5265 9.9074  1 11
+ATOM   N N     . ALA D 1 3   . 3   ALA D N     28.60848 1.0 ?  19.1052 85.1838 8.4868  1 12
+ATOM   C CA    . ALA D 1 3   . 3   ALA D CA    32.94146 1.0 ?  18.5956 83.8226 8.7673  1 13
+ATOM   C C     . ALA D 1 3   . 3   ALA D C     35.69242 1.0 ?  17.8217 83.3849 7.5666  1 14
+ATOM   O O     . ALA D 1 3   . 3   ALA D O     27.28439 1.0 ?  16.8423 84.0232 7.2746  1 15
+ATOM   C CB    . ALA D 1 3   . 3   ALA D CB    40.63762 1.0 ?  17.753  83.8184 10.0177 1 16
+ATOM   N N     . CYS D 1 4   . 4   CYS D N     25.43891 1.0 ?  18.2577 82.317  6.8701  1 17
+ATOM   C CA    . CYS D 1 4   . 4   CYS D CA    27.12312 1.0 ?  17.9085 82.0841 5.5333  1 18
+ATOM   C C     . CYS D 1 4   . 4   CYS D C     24.42042 1.0 ?  19.2027 81.5551 4.9159  1 19
+ATOM   O O     . CYS D 1 4   . 4   CYS D O     25.35352 1.0 ?  19.3236 80.4518 4.5194  1 20
+ATOM   C CB    . CYS D 1 4   . 4   CYS D CB    21.40852 1.0 ?  16.7073 81.3169 5.0458  1 21
+ATOM   S SG    . CYS D 1 4   . 4   CYS D SG    28.07622 1.0 ?  16.2336 79.7641 5.8788  1 22
+ATOM   N N     . TYR D 1 5   . 5   TYR D N     26.67749 1.0 ?  20.1904 82.4493 4.8844  1 23
+ATOM   C CA    . TYR D 1 5   . 5   TYR D CA    27.56963 1.0 ?  21.4315 82.2081 4.1627  1 24
+ATOM   C C     . TYR D 1 5   . 5   TYR D C     34.43302 1.0 ?  22.2236 81.0435 4.718   1 25
+ATOM   O O     . TYR D 1 5   . 5   TYR D O     27.94959 1.0 ?  22.627  81.055  5.8578  1 26
+ATOM   C CB    . TYR D 1 5   . 5   TYR D CB    23.86658 1.0 ?  22.2811 83.4844 4.1976  1 27
+ATOM   C CG    . TYR D 1 5   . 5   TYR D CG    24.61703 1.0 ?  23.345  83.3821 3.2041  1 28
+ATOM   C CD1   . TYR D 1 5   . 5   TYR D CD1   27.77524 1.0 ?  23.0474 83.4585 1.8474  1 29
+ATOM   C CD2   . TYR D 1 5   . 5   TYR D CD2   32.01173 1.0 ?  24.6636 83.1904 3.6034  1 30
+ATOM   C CE1   . TYR D 1 5   . 5   TYR D CE1   31.46368 1.0 ?  24.0392 83.3193 0.907   1 31
+ATOM   C CE2   . TYR D 1 5   . 5   TYR D CE2   32.15176 1.0 ?  25.6684 83.0533 2.6582  1 32
+ATOM   C CZ    . TYR D 1 5   . 5   TYR D CZ    29.02928 1.0 ?  25.3578 83.1211 1.2959  1 33
+ATOM   O OH    . TYR D 1 5   . 5   TYR D OH    28.95145 1.0 ?  26.3205 82.9784 0.3453  1 34
+ATOM   N N     . THR D 1 6   . 6   THR D N     27.97693 1.0 ?  22.3762 80.0165 3.889   1 35
+ATOM   C CA    . THR D 1 6   . 6   THR D CA    22.43109 1.0 ?  23.1505 78.8506 4.1872  1 36
+ATOM   C C     . THR D 1 6   . 6   THR D C     22.44589 1.0 ?  22.3685 77.7092 4.8434  1 37
+ATOM   O O     . THR D 1 6   . 6   THR D O     26.78652 1.0 ?  22.931  76.6771 5.1102  1 38
+ATOM   C CB    . THR D 1 6   . 6   THR D CB    25.57728 1.0 ?  23.7533 78.3442 2.8675  1 39
+ATOM   O OG1   . THR D 1 6   . 6   THR D OG1   29.8997  1.0 ?  22.7121 78.0075 1.9915  1 40
+ATOM   C CG2   . THR D 1 6   . 6   THR D CG2   28.01787 1.0 ?  24.6867 79.3647 2.253   1 41
+ATOM   N N     . TRP D 1 7   . 7   TRP D N     17.98275 1.0 ?  21.071  77.9163 5.1111  1 42
+ATOM   C CA    . TRP D 1 7   . 7   TRP D CA    17.49196 1.0 ?  20.2717 76.8899 5.7986  1 43
+ATOM   C C     . TRP D 1 7   . 7   TRP D C     19.05342 1.0 ?  19.493  76.0423 4.7931  1 44
+ATOM   O O     . TRP D 1 7   . 7   TRP D O     19.11626 1.0 ?  18.7537 76.5419 4.0104  1 45
+ATOM   C CB    . TRP D 1 7   . 7   TRP D CB    17.32516 1.0 ?  19.2542 77.5309 6.7503  1 46
+ATOM   C CG    . TRP D 1 7   . 7   TRP D CG    16.92333 1.0 ?  19.9583 78.1538 7.8913  1 47
+ATOM   C CD1   . TRP D 1 7   . 7   TRP D CD1   18.20626 1.0 ?  20.3589 79.4549 7.9796  1 48
+ATOM   C CD2   . TRP D 1 7   . 7   TRP D CD2   20.57019 1.0 ?  20.3624 77.5134 9.038   1 49
+ATOM   N NE1   . TRP D 1 7   . 7   TRP D NE1   19.95719 1.0 ?  20.9876 79.6511 9.1507  1 50
+ATOM   C CE2   . TRP D 1 7   . 7   TRP D CE2   16.85743 1.0 ?  21.0011 78.4826 9.8163  1 51
+ATOM   C CE3   . TRP D 1 7   . 7   TRP D CE3   18.53683 1.0 ?  20.2402 76.1995 9.4834  1 52
+ATOM   C CZ2   . TRP D 1 7   . 7   TRP D CZ2   17.64757 1.0 ?  21.5198 78.1461 11.0712 1 53
+ATOM   C CZ3   . TRP D 1 7   . 7   TRP D CZ3   17.28586 1.0 ?  20.7725 75.8669 10.7193 1 54
+ATOM   C CH2   . TRP D 1 7   . 7   TRP D CH2   15.3709  1.0 ?  21.4066 76.8321 11.5122 1 55
+ATOM   N N     . GLU D 1 8   . 8   GLU D N     17.36661 1.0 ?  19.6492 74.712  4.8759  1 56
+ATOM   C CA    . GLU D 1 8   . 8   GLU D CA    17.56755 1.0 ?  18.9551 73.7737 4.0265  1 57
+ATOM   C C     . GLU D 1 8   . 8   GLU D C     17.23087 1.0 ?  17.7059 73.3264 4.7853  1 58
+ATOM   O O     . GLU D 1 8   . 8   GLU D O     18.29879 1.0 ?  17.7876 72.7353 5.8343  1 59
+ATOM   C CB    . GLU D 1 8   . 8   GLU D CB    19.47152 1.0 ?  19.8402 72.6019 3.6826  1 60
+ATOM   C CG    . GLU D 1 8   . 8   GLU D CG    17.55193 1.0 ?  19.1866 71.5989 2.7639  1 61
+ATOM   C CD    . GLU D 1 8   . 8   GLU D CD    33.08624 1.0 ?  19.092  72.082  1.3353  1 62
+ATOM   O OE1   . GLU D 1 8   . 8   GLU D OE1   38.29965 1.0 ?  19.7478 73.0731 0.9771  1 63
+ATOM   O OE2   . GLU D 1 8   . 8   GLU D OE2   28.2772  1.0 ?  18.3603 71.4366 0.5752  1 64
+HETATM O O     . LE1 D 1 9   . 9   LE1 D O     19.5792  1.0 ?  15.1633 71.353  3.3877  1 65
+HETATM C C     . LE1 D 1 9   . 9   LE1 D C     20.48149 1.0 ?  15.0222 71.7811 4.4986  1 66
+HETATM C CA    . LE1 D 1 9   . 9   LE1 D CA    18.29015 1.0 ?  15.257  73.2324 4.7852  1 67
+HETATM N N     . LE1 D 1 9   . 9   LE1 D N     17.63009 1.0 ?  16.5079 73.6208 4.1961  1 68
+HETATM C CB    . LE1 D 1 9   . 9   LE1 D CB    23.73101 1.0 ?  14.0875 74.1438 4.277   1 69
+HETATM C C9    . LE1 D 1 9   . 9   LE1 D C9    24.8964  1.0 ?  13.7176 73.818  2.8329  1 70
+HETATM C C8    . LE1 D 1 9   . 9   LE1 D C8    22.13218 1.0 ?  12.8799 73.9121 5.1642  1 71
+HETATM S SG    . LE1 D 1 9   . 9   LE1 D SG    22.00474 1.0 ?  14.6364 75.8482 4.3457  1 72
+ATOM   N N     . LEU D 1 10  . 10  LEU D N     18.31247 1.0 ?  14.6912 70.9912 5.56    1 73
+ATOM   C CA    . LEU D 1 10  . 10  LEU D CA    18.0146  1.0 ?  14.3454 69.588  5.3702  1 74
+ATOM   C C     . LEU D 1 10  . 10  LEU D C     21.44405 1.0 ?  12.8855 69.4333 5.5368  1 75
+ATOM   O O     . LEU D 1 10  . 10  LEU D O     19.86749 1.0 ?  12.2772 70.0516 6.3849  1 76
+ATOM   C CB    . LEU D 1 10  . 10  LEU D CB    18.62204 1.0 ?  15.0608 68.6621 6.3572  1 77
+ATOM   C CG    . LEU D 1 10  . 10  LEU D CG    17.8335  1.0 ?  16.5679 68.6243 6.2217  1 78
+ATOM   C CD1   . LEU D 1 10  . 10  LEU D CD1   20.14304 1.0 ?  17.1477 67.6304 7.2015  1 79
+ATOM   C CD2   . LEU D 1 10  . 10  LEU D CD2   19.80233 1.0 ?  17.0158 68.2444 4.7729  1 80
+ATOM   N N     . ALA D 1 11  . 11  ALA D N     20.57741 1.0 ?  12.2877 68.5408 4.7625  1 81
+ATOM   C CA    . ALA D 1 11  . 11  ALA D CA    18.92257 1.0 ?  10.884  68.2313 4.826   1 82
+ATOM   C C     . ALA D 1 11  . 11  ALA D C     16.94974 1.0 ?  10.7451 66.787  4.5154  1 83
+ATOM   O O     . ALA D 1 11  . 11  ALA D O     16.72768 1.0 ?  11.4106 66.2555 3.6507  1 84
+ATOM   C CB    . ALA D 1 11  . 11  ALA D CB    21.31405 1.0 ?  10.1299 69.093  3.8061  1 85
+ATOM   N N     . TRP D 1 12  . 12  TRP D N     18.31763 1.0 ?  9.844   66.111  5.2227  1 86
+ATOM   C CA    . TRP D 1 12  . 12  TRP D CA    18.61088 1.0 ?  9.5643  64.7223 4.9741  1 87
+ATOM   C C     . TRP D 1 12  . 12  TRP D C     26.39119 1.0 ?  8.5161  64.6058 3.8893  1 88
+ATOM   O O     . TRP D 1 12  . 12  TRP D O     28.91534 1.0 ?  7.4637  65.2326 3.9984  1 89
+ATOM   C CB    . TRP D 1 12  . 12  TRP D CB    21.24052 1.0 ?  9.0944  64.0699 6.2638  1 90
+ATOM   C CG    . TRP D 1 12  . 12  TRP D CG    18.66422 1.0 ?  8.864   62.6191 6.0568  1 91
+ATOM   C CD1   . TRP D 1 12  . 12  TRP D CD1   29.64488 1.0 ?  7.6196  62.03   5.9738  1 92
+ATOM   C CD2   . TRP D 1 12  . 12  TRP D CD2   18.94784 1.0 ?  9.8057  61.6255 5.8897  1 93
+ATOM   N NE1   . TRP D 1 12  . 12  TRP D NE1   21.32849 1.0 ?  7.7773  60.7045 5.7804  1 94
+ATOM   C CE2   . TRP D 1 12  . 12  TRP D CE2   21.99423 1.0 ?  9.0954  60.4186 5.7252  1 95
+ATOM   C CE3   . TRP D 1 12  . 12  TRP D CE3   20.88603 1.0 ?  11.196  61.649  5.852   1 96
+ATOM   C CZ2   . TRP D 1 12  . 12  TRP D CZ2   22.78863 1.0 ?  9.7776  59.2215 5.5229  1 97
+ATOM   C CZ3   . TRP D 1 12  . 12  TRP D CZ3   19.73346 1.0 ?  11.8673 60.4281 5.6625  1 98
+ATOM   C CH2   . TRP D 1 12  . 12  TRP D CH2   24.59045 1.0 ?  11.1569 59.2357 5.5016  1 99
+ATOM   N N     . PRO D 1 13  . 13  PRO D N     23.38418 1.0 ?  8.7156  63.8081 2.8283  1 100
+ATOM   C CA    . PRO D 1 13  . 13  PRO D CA    25.5469  1.0 ?  7.7025  63.5884 1.8045  1 101
+ATOM   C C     . PRO D 1 13  . 13  PRO D C     45.4231  1.0 ?  7.6368  64.7581 0.855   1 102
+ATOM   O O     . PRO D 1 13  . 13  PRO D O     52.62309 1.0 ?  8.5414  65.5465 0.7774  1 103
+ATOM   C CB    . PRO D 1 13  . 13  PRO D CB    34.38416 1.0 ?  8.1137  62.335  1.1349  1 104
+ATOM   C CG    . PRO D 1 13  . 13  PRO D CG    35.37427 1.0 ?  9.5644  62.1554 1.4306  1 105
+ATOM   C CD    . PRO D 1 13  . 13  PRO D CD    27.78319 1.0 ?  9.9074  63.0528 2.569   1 106
+HETATM N N     . NH2 D 1 14  . 14  NH2 D N     41.47819 1.0 ?  6.5189  64.8788 0.1254  1 107
+HETATM C C1    . OXE D 1 15  . 15  OXE D C1    23.51469 1.0 ?  13.2203 77.7746 5.7371  1 108
+HETATM C C2    . OXE D 1 15  . 15  OXE D C2    19.73703 1.0 ?  13.6093 78.9568 4.9764  1 109
+HETATM C C3    . OXE D 1 15  . 15  OXE D C3    21.78914 1.0 ?  12.6691 79.9126 4.6006  1 110
+HETATM C C4    . OXE D 1 15  . 15  OXE D C4    20.41548 1.0 ?  11.3549 79.7977 5.1236  1 111
+HETATM C C5    . OXE D 1 15  . 15  OXE D C5    20.37956 1.0 ?  11.0071 78.7349 6.0168  1 112
+HETATM C C6    . OXE D 1 15  . 15  OXE D C6    19.82664 1.0 ?  11.9444 77.7233 6.3326  1 113
+HETATM C "C1'" . OXE D 1 15  . 15  OXE D "C1'" 25.56899 1.0 +1 14.1861 76.5927 5.9105  1 114
+HETATM C "C2'" . OXE D 1 15  . 15  OXE D "C2'" 21.48612 1.0 +1 15.08   79.1083 4.531   1 115
+#
+_pdbx_audit_revision_history.revision_date   2023-08-03
+#
